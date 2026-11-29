@@ -1,0 +1,197 @@
+[
+  {
+    "post_id": "8wa730",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Politiek: Rutte heeft Brussel 'aan zijn voeten'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "1qu74x8",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Nieuws over filmpje in azc.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "8uk2pg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Minimalistische hardloper krijgt hielpijn (PF); twijfelt door tegenstrijdige info of normale schoenen de oorzaak zijn.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running",
+        "sport"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "kuitstretches",
+        "massage",
+        "compressiesokken",
+        "nachtspalk"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Nachtspalk",
+          "category": "night_splint",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Lijkt te helpen",
+          "source_id": "post"
+        },
+        {
+          "solution": "Barefoot/minimalistisch",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'cured my pf' (anekdotisch)",
+          "source_id": "e1g26r0"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Columbia"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "there's so much conflicting info out there",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Er is zoveel tegenstrijdige informatie."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer 'tegenstrijdige info': helderheid en eerlijkheid zijn waardevol."
+    }
+  },
+  {
+    "post_id": "18ilweu",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "7 jaar oude Red Wing-boots, 4x verzoold, gebarsten inlegzolen vervangen; schoenmaker als BIFL-partner.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Red Wing 875 laten verzolen + nieuwe inlegzolen",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Elk jaar comfortabeler",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "If my feet, knees and back are happy at the end of a work day, I'll spend money on that all day long.",
+          "source_id": "kdefsyx",
+          "kind": "buying_trigger",
+          "nl_meaning": "Als mijn voeten, knieën en rug blij zijn aan het eind van de werkdag, geef ik daar graag geld aan uit."
+        },
+        {
+          "text": "Sadly shoemaker in my town costs more than actually buying another cheap pair",
+          "source_id": "kdeetq4",
+          "kind": "objection",
+          "nl_meaning": "Helaas kost de schoenmaker hier meer dan een nieuw goedkoop paar."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Voeten, knieën en rug blij aan het eind van de dag' is een krachtige koperbelofte. Vervangbare zool past bij BIFL-boots."
+    }
+  }
+]

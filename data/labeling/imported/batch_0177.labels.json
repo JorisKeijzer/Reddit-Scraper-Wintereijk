@@ -1,0 +1,245 @@
+[
+  {
+    "post_id": "1le97jl",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "25-jarige terug bij Amazon met zoveel voetpijn dat hij na werk niet kan lopen; collega's slapen hun vrije dagen uit van de pijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon warehouse",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Inlegzolen van Amazon-credit",
+          "category": "otc_insole",
+          "brand_or_product": "Amazon credit",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'your feet will never stop hurting'",
+          "source_id": "myefpqy"
+        },
+        {
+          "solution": "Veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Neuropathie ontwikkeld",
+          "source_id": "myfzzhi"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The first 3 weeks will always be the worst",
+          "source_id": "myefpqy",
+          "kind": "impact_on_life",
+          "nl_meaning": "De eerste drie weken zijn altijd het ergst."
+        },
+        {
+          "text": "DO NOT use the insoles they offer the credit for your feet will never stop hurting",
+          "source_id": "myefpqy",
+          "kind": "fails",
+          "nl_meaning": "Gebruik NIET de inlegzolen waarvoor ze credit geven, je voeten stoppen nooit met pijn doen."
+        },
+        {
+          "text": "overslept every single off day",
+          "source_id": "myefxg1",
+          "kind": "impact_on_life",
+          "nl_meaning": "Elke vrije dag uitgeslapen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgever-zolen worden actief afgeraden: ruimte voor een beter alternatief. 'Eerste drie weken' = startersmoment."
+    }
+  },
+  {
+    "post_id": "zn0jx2",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Elektriciens over kabelhaspels zonder 'feet left'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match (eenheid)."
+    }
+  },
+  {
+    "post_id": "s5amu3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Postbode met dienstschoenen en twee paar sokken heeft ijskoude tenen.",
+      "regions": [
+        "toes"
+      ],
+      "conditions": [
+        "cold feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "mail carrier",
+      "situations": [
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Teenwarmers",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Oké, maar extra spul in de schoen",
+          "source_id": "hsw7vv6"
+        },
+        {
+          "solution": "Merino/wollen sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil",
+          "source_id": "hsw6f6l"
+        },
+        {
+          "solution": "Schoenen niet te strak",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Zwelling knelt doorbloeding af",
+          "source_id": "hsw9gfh"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet are freezing",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten bevriezen."
+        },
+        {
+          "text": "I don’t want extra stuff in my shoes. My feet get claustrophobic.",
+          "source_id": "hsw7vv6",
+          "kind": "objection",
+          "nl_meaning": "Ik wil geen extra spullen in mijn schoenen; mijn voeten worden claustrofobisch."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bezwaar 'extra spul in de schoen': de zool moet dun zijn en het origineel vervangen, niet erbovenop."
+    }
+  },
+  {
+    "post_id": "qmvuf0",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Beveiliger met dresscode (zwarte schoenen/sneakers) draagt Puma-trainers met inlegzolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "security guard",
+      "situations": [
+        "standing_work",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "inlegzolen in Puma-trainers"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "5.11 ATAC-boots",
+          "category": "shoes",
+          "brand_or_product": "5.11",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Als toegestaan",
+          "source_id": "hjca111"
+        }
+      ],
+      "brands_mentioned": [
+        "Puma",
+        "5.11"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "get the best quality boots (in your case, shoes) they could afford",
+          "source_id": "hjce9xw",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop de beste schoenen die je je kunt veroorloven."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beveiligers: dresscode beperkt schoenkeuze - zool is de vrije variabele."
+    }
+  }
+]

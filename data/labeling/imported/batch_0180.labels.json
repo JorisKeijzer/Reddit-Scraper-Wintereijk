@@ -1,0 +1,345 @@
+[
+  {
+    "post_id": "62zzh2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Apotheker staat 9 uur; hielpijn door verhoogde hak van nette schoenen (sneakers niet toegestaan).",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "pharmacist",
+      "situations": [
+        "standing_work",
+        "healthcare_shift",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heel_too_high"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Ecco",
+          "category": "shoes",
+          "brand_or_product": "Ecco",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'life saver', 2 jaar dagelijks",
+          "source_id": "dfqey3d"
+        },
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Benen en voeten voelen geweldig later",
+          "source_id": "dfqpqt0"
+        },
+        {
+          "solution": "Oxfords met inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Op werk",
+          "source_id": "dfqubro"
+        }
+      ],
+      "brands_mentioned": [
+        "Ecco",
+        "Clarks",
+        "Asics",
+        "Adidas Yeezy"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My biggest issue is heel pain with dress shoes because of the raised heel",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn grootste probleem is hielpijn in nette schoenen door de verhoogde hak."
+        },
+        {
+          "text": "I stick to oxfords with insoles at work",
+          "source_id": "dfqubro",
+          "kind": "works",
+          "nl_meaning": "Op het werk houd ik het bij oxfords met inlegzolen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nette schoen + zool: dunne zool voor oxfords/nette schoenen bij apothekers en balies."
+    }
+  },
+  {
+    "post_id": "1g2gjd7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Verkoopmedewerker, net naar 9-uursdiensten: voeten 'HORRIBLE' na de dag.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "retail associate",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Epsom-zout + dure inlegzolen + vaker schoenen kopen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Specialistische winkel",
+          "source_id": "lro1eqe"
+        },
+        {
+          "solution": "Arnica-roller",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Sceptisch want homeopathisch, 'but it really works'",
+          "source_id": "lro65vv"
+        },
+        {
+          "solution": "Dr. Scholl's boogsteun",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Hielp vroeger; nu hiel ook pijnlijk",
+          "source_id": "lrodmid"
+        },
+        {
+          "solution": "Ochtend/middag schoen wisselen",
+          "category": "shoes",
+          "brand_or_product": "Skechers, Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'total cinderella moment'",
+          "source_id": "lroyqz1"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Dr. Scholl's",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet feel HORRIBLE after walking the shop floor all day",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten voelen vreselijk na een hele dag over de winkelvloer lopen."
+        },
+        {
+          "text": "I was skeptical at first because it's homeopathic,  but it really works.",
+          "source_id": "lro65vv",
+          "kind": "works",
+          "nl_meaning": "Ik was eerst sceptisch omdat het homeopathisch is, maar het werkt echt."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Retail-publiek staat open voor 'sceptisch maar werkt'-verhalen; ervaringsverhalen > claims."
+    }
+  },
+  {
+    "post_id": "1o6jnib",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe Target-medewerker: dacht goede wandelschoenen te hebben, 'boy was I wrong'.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Target associate",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Voeten laten meten in hardloopwinkel",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'This is the only advice you need'",
+          "source_id": "njgxsjk"
+        },
+        {
+          "solution": "Dr. Scholl's + compressiesokken",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Combinatie",
+          "source_id": "njgw6gw"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Hoka",
+        "Skechers",
+        "Dr. Scholl's",
+        "Jordan"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I thought I had good walking shoes, boy was I wrong!",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik dacht dat ik goede wandelschoenen had, wat had ik het mis!"
+        },
+        {
+          "text": "Dr Scholls insoles + compression socks",
+          "source_id": "njgw6gw",
+          "kind": "works",
+          "nl_meaning": "Dr. Scholl's-zolen plus compressiesokken."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Startweek in retail: 'boy was I wrong' moment. Zool + sok-combinatie wordt spontaan genoemd."
+    }
+  },
+  {
+    "post_id": "1h0g9j9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nachtvuller bij Walmart: beton 'killing me' na een jaar; Heydudes hebben geen boogsteun, inserts passen niet in krappe schoenen.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Walmart overnight stocker",
+      "situations": [
+        "retail",
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_low",
+        "sizing_trimming"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Gelinlegzolen",
+          "category": "heel_cup_gel_pad",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Beter op de voeten",
+          "source_id": "lz3kgn7"
+        },
+        {
+          "solution": "Diabetische schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Extra ruimte bij zwelling",
+          "source_id": "lz3lh99"
+        },
+        {
+          "solution": "Schoenen elke 3-5 maanden vervangen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Voeten nog wat pijnlijk",
+          "source_id": "lz3lk8c"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Adidas",
+        "Heydude"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the concrete is killing me",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het beton sloopt me."
+        },
+        {
+          "text": "the shoes are too tight to have inserts till you stretch them out",
+          "source_id": "lz3kwwz",
+          "kind": "fails",
+          "nl_meaning": "De schoenen zijn te krap voor inlegzolen tot je ze oprekt."
+        },
+        {
+          "text": "Dude buy the inserts and take them with you to try on shoes.",
+          "source_id": "lz3ptnp",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop de zolen en neem ze mee als je schoenen past."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dunne zool die past zonder op te rekken; 'neem je zool mee bij het passen' als tip in communicatie."
+    }
+  }
+]

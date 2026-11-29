@@ -1,0 +1,423 @@
+[
+  {
+    "post_id": "1398qvu",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Apotheker kan het niet meer aan; compressiesokken hielpen lang, zoekt zwarte nette schoen tegen pijn.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "pharmacist",
+      "situations": [
+        "standing_work",
+        "healthcare_shift",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "compressiesokken"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "'did the trick for a long time'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Postbodeschoen $120",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Voeten deden nog steeds pijn",
+          "source_id": "jj1p8dr"
+        },
+        {
+          "solution": "Kruk pakken",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Niemand verplicht 12 uur staan",
+          "source_id": "jj1u45s"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$120"
+      ],
+      "quotes": [
+        {
+          "text": "My feet can't take it anymore.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten kunnen het niet meer aan."
+        },
+        {
+          "text": "I got such bad plantar fasciitis when I was standing all day behind the counter",
+          "source_id": "jj20kww",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik kreeg zo'n erge fasciitis door de hele dag achter de balie te staan."
+        },
+        {
+          "text": "At $120 a pair and my feet still hurt",
+          "source_id": "jj1p8dr",
+          "kind": "fails",
+          "nl_meaning": "Voor $120 per paar en mijn voeten deden nog steeds pijn."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode (zwarte nette schoen) + lang staan: een dunne zool die in nette schoenen past is precies de vraag."
+    }
+  },
+  {
+    "post_id": "17my4r8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Zorgassistent met hoge voetboog en oude rugblessure zoekt schoenen/zolen voor 8-12 uur.",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "CNA",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Nooit pijnlijke voeten na inlopen",
+          "source_id": "k7o3j5c"
+        },
+        {
+          "solution": "Asics + compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": "Asics",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meeste verpleegkundigen",
+          "source_id": "k7o5ao2"
+        },
+        {
+          "solution": "Hoka Bondi 8",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'I love them'",
+          "source_id": "k7oe2nk"
+        }
+      ],
+      "brands_mentioned": [
+        "Under Armour",
+        "Adidas",
+        "Asics",
+        "Crocs",
+        "Hoka",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Compression socks are life!!!",
+          "source_id": "k7pkpd7",
+          "kind": "works",
+          "nl_meaning": "Compressiesokken zijn alles!"
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zorg: compressiesok is standaard; koperen compressiesok + zool past."
+    }
+  },
+  {
+    "post_id": "17snprf",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Ambulancemedewerker: na een dienst in laarzen stinken de voeten enorm.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [
+        "foot odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "EMT",
+      "situations": [
+        "work_boots",
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Wollen sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Meest gestemd advies",
+          "source_id": "k8qzv3c"
+        },
+        {
+          "solution": "Schoendroger",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Plus warme tenen in de winter",
+          "source_id": "k8r3cqh"
+        },
+        {
+          "solution": "Puimsteen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voeten 'basically have no odor now'",
+          "source_id": "k8r8d6u"
+        },
+        {
+          "solution": "Voetantitranspirant",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies",
+          "source_id": "k8r47kq"
+        }
+      ],
+      "brands_mentioned": [
+        "Lume"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "After a full shift my foot smell is capable of killing a full grown moose.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na een volle dienst kan mijn voetgeur een volwassen eland vellen."
+        },
+        {
+          "text": "Dead layers of skin hold onto the stinky bacteria fed by sweat",
+          "source_id": "k8r8d6u",
+          "kind": "desire",
+          "nl_meaning": "Dode huidlagen houden de stinkende bacteriën vast die zich voeden met zweet."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geur in werklaarzen (hulpdiensten) is een terugkerend thema; antibacterieel materiaal is relevant."
+    }
+  },
+  {
+    "post_id": "19e6i09",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok met 60+ uur per week vraagt welke inlegzolen werken.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "cook",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Maatwerkzolen via podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies bij 60+ uur",
+          "source_id": "kjamr64"
+        },
+        {
+          "solution": "Dr. Scholl's plantar fasciitis-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Houden voeten pijnvrij; ~$12",
+          "source_id": "kjao9oc"
+        },
+        {
+          "solution": "Skechers werkschoenen",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Goed bij brede voeten",
+          "source_id": "kjaz576"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Skechers",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$12",
+        "$220 maatwerk"
+      ],
+      "quotes": [
+        {
+          "text": "they are like 12 bucks on amazon so even if they don't work for u it's not like you just dropped 220 on some crazy customs",
+          "source_id": "kjaojo2",
+          "kind": "objection",
+          "nl_meaning": "Ze kosten zo'n 12 dollar op Amazon, dus als ze niet werken heb je niet 220 uitgegeven aan maatwerk."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsankers: $12 (drogist) vs $220 (maatwerk). Middensegment met proefgarantie verlaagt risico."
+    }
+  },
+  {
+    "post_id": "1kznpfj",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Restaurantmedewerker al 3 jaar met pijnlijke voeten na elke dienst in antislip-Crocs.",
+      "regions": [
+        "arch",
+        "forefoot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "cook",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_low"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Antislip-Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Weinig boogsteun; 'deformed the ball of my foot'",
+          "source_id": "mv7dcna"
+        },
+        {
+          "solution": "Birkenstock (Super Birki)",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'really saved my dawgs'",
+          "source_id": "mv6vfoi"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet hurt like a motherfucker after every shift",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen na elke dienst ontzettend pijn."
+        },
+        {
+          "text": "Crocs have really poor arch support, even though they feel cushy as fuck.",
+          "source_id": "mv6vfoi",
+          "kind": "fails",
+          "nl_meaning": "Crocs hebben slechte boogsteun, ook al voelen ze superzacht."
+        },
+        {
+          "text": "the Culinary crocs deformed the ball of my foot, hurt so much.",
+          "source_id": "mv7dcna",
+          "kind": "fails",
+          "nl_meaning": "De keuken-Crocs vervormden mijn voorvoet, het deed zo'n pijn."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bevestigt 'zacht is niet steun': cushy voelt fijn maar faalt. Stevigheid als boodschap."
+    }
+  }
+]

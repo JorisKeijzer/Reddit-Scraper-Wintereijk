@@ -1,0 +1,133 @@
+[
+  {
+    "post_id": "1idesyt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Wandelaar (31) op minimalistische sandalen krijgt peesontsteking/flare-up aan buitenkant voet; wil zero-drop niet opgeven.",
+      "regions": [
+        "midfoot",
+        "forefoot"
+      ],
+      "conditions": [
+        "tendonitis",
+        "bunion"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking",
+        "after_injury"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Altra Olympus",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Hele dag zonder pijn, werk en wandelen",
+          "source_id": "m9zbfls"
+        },
+        {
+          "solution": "Podotherapeut",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies",
+          "source_id": "m9ylsog"
+        }
+      ],
+      "brands_mentioned": [
+        "Bedrock",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I don’t want to be done with zero drop and minimal footwear at such a young age.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik wil op zo'n jonge leeftijd niet stoppen met zero-drop en minimalistische schoenen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Minimalisten willen geen hak/steun; niet de kerndoelgroep."
+    }
+  },
+  {
+    "post_id": "ha4uep",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Solo autorijden op 18.000 feet hoogte.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match (eenheid)."
+    }
+  },
+  {
+    "post_id": "pjkdfm",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Moeder (70+) met brandende voeten door diabetische neuropathie; reacties: arts, bloedsuiker, gabapentine.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medisch; geen comfortclaim mogelijk."
+    }
+  }
+]

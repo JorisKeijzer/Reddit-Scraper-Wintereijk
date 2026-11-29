@@ -1,0 +1,280 @@
+[
+  {
+    "post_id": "1303wlw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok met pijnlijke voeten na 12 uur zoekt antislipschoen; vroeger 20 uur zonder pijn, nu na 8.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "cook",
+      "situations": [
+        "hospitality",
+        "standing_work",
+        "aging"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Halverwege dienst schoen wisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meerdere bevestigen",
+          "source_id": "jhuylv6"
+        },
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Nodig bij 12 uur",
+          "source_id": "jhv75ua"
+        },
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Favoriet na 15 jaar alles proberen",
+          "source_id": "jhv3k9d"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Keen",
+        "Birkenstock",
+        "Hoka",
+        "Allbirds"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "there is not a shoe in existence that will keep your feet from hurting after 12 hours",
+          "source_id": "jhuylv6",
+          "kind": "objection",
+          "nl_meaning": "Er bestaat geen schoen die je voeten na 12 uur pijnvrij houdt."
+        },
+        {
+          "text": "In my younger days I could work 20 hours in Walmart boots without pain but now at about 8 they start hurting.",
+          "source_id": "jhv5cmv",
+          "kind": "impact_on_life",
+          "nl_meaning": "Vroeger kon ik 20 uur werken zonder pijn, nu begint het na 8 uur."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Realistische belofte: 'minder pijn na een lange dienst', geen pijnvrij. Ouder wordende horecawerkers als doelgroep."
+    }
+  },
+  {
+    "post_id": "175ksoi",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster wisselde 2 jaar Walmart-antislip met middelmatige zolen; werkgever betaalt nu half bij Shoes for Crews.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "server",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "Walmart-antislipschoenen",
+        "middelmatige inlegzolen"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko en Hoka afwisselen",
+          "category": "shoes",
+          "brand_or_product": "Dansko, Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'never been happier'",
+          "source_id": "k4gl2bt"
+        },
+        {
+          "solution": "Voeten laten meten",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'huge difference'",
+          "source_id": "k4ghhpo"
+        },
+        {
+          "solution": "Birkenstock antislip-sneakers",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige aanrader na veel proberen",
+          "source_id": "k4gdbru"
+        }
+      ],
+      "brands_mentioned": [
+        "Shoes for Crews",
+        "Walmart",
+        "New Balance",
+        "Dansko",
+        "Hoka",
+        "Crocs",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "They’re not great but it was what I could afford.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ze zijn niet geweldig, maar het was wat ik kon betalen."
+        },
+        {
+          "text": "my job is doing a nice thing and paying half for any shoes we get from shoes for crews",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn werk betaalt de helft van schoenen bij Shoes for Crews."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgeversbijdrage (Shoes for Crews) is ook in de horeca een kanaal - B2B-partnerschap."
+    }
+  },
+  {
+    "post_id": "u9x8od",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bartender deelt bon met fooi; post verwijderd, reacties over prijzen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetinhoud."
+    }
+  },
+  {
+    "post_id": "1lvz0oe",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker hinkt door stalen veiligheidsschoenen; elke avond Epsom-zout.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon warehouse",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight",
+        "sizing_trimming"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Epsom-zoutbad",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Verzacht tijdelijk",
+          "source_id": "post"
+        },
+        {
+          "solution": "Maat groter / wide + insole",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Ruimte en zool erin",
+          "source_id": "n2aioht"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m limping because my shoes hurt my feet so bad",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik hink omdat mijn schoenen zoveel pijn doen."
+        },
+        {
+          "text": "Fuck safety shoes!",
+          "source_id": "n2a7d2w",
+          "kind": "objection",
+          "nl_meaning": "Weg met veiligheidsschoenen!"
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Stalen neus + verkeerde maat: een zool voor veiligheidsschoenen moet rekening houden met beperkte ruimte (dun)."
+    }
+  }
+]
