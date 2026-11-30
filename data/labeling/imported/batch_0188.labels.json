@@ -1,0 +1,193 @@
+[
+  {
+    "post_id": "d7b5k0",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Hardloper met milde PF sinds februari wil blijven lopen en herstellen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": "7 maanden",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Nachtspalk / Strassburg-sok",
+          "category": "night_splint",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "$20, 'Immediate results'",
+          "source_id": "f0yylaj"
+        },
+        {
+          "solution": "Rust + fysio na scheurtje",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "6 maanden rust",
+          "source_id": "f0yusdg"
+        },
+        {
+          "solution": "Overstappen op fietsen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "2-3 maanden, tempo omlaag",
+          "source_id": "f0yvoul"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Night splint eliminated the pain for me.",
+          "source_id": "f0yylaj",
+          "kind": "works",
+          "nl_meaning": "Een nachtspalk haalde de pijn bij mij weg."
+        },
+        {
+          "text": "whenever I sat down and got up or first thing in the morning it was crippling",
+          "source_id": "f0yzxpc",
+          "kind": "pain",
+          "nl_meaning": "Telkens als ik opstond na zitten of 's ochtends vroeg was het verlammend."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlopers lossen PF op met spalk/rust; zool is bijzaak. Ochtendpijn is het herkenbare symptoom."
+    }
+  },
+  {
+    "post_id": "1grkx9v",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Krap budget ($150-200) voor één paar dat als wandel- én werkschoen (half magazijn, half retail) moet dienen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "walking_work",
+        "retail",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance 880 / outlet vorig model",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "$140 of $90 outlet",
+          "source_id": "lx6vndf"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "'hurt my feet so bad'",
+          "source_id": "lx7g0eh"
+        },
+        {
+          "solution": "Brooks via Amazon",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "$50, 'wonderful'",
+          "source_id": "lx6u7ia"
+        }
+      ],
+      "brands_mentioned": [
+        "Walmart",
+        "Hoka",
+        "New Balance",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150-$200",
+        "$140",
+        "$90",
+        "$50"
+      ],
+      "quotes": [
+        {
+          "text": "I usually get whatever is on the clearance rack at Walmart",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Meestal koop ik wat er in de uitverkoop bij Walmart ligt."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Budgetkopers: één schoen voor alles. Een zool die een goedkope schoen opwaardeert past bij dit budget."
+    }
+  },
+  {
+    "post_id": "1ul4jzl",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hielprik bij baby.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  }
+]

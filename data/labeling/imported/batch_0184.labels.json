@@ -1,0 +1,299 @@
+[
+  {
+    "post_id": "wauovd",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Meme van Amazon-medewerker over pijnlijke voeten en daten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grap zonder inhoud."
+    }
+  },
+  {
+    "post_id": "1e1csl9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker heeft 4 merken inlegzolen geprobeerd zonder succes; memory foam het best, wil 'super squishy'.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon warehouse",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "4 merken inlegzolen",
+        "memory foam"
+      ],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zappos-zolen ($65), dubbel",
+          "category": "otc_insole",
+          "brand_or_product": "Zappos",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Bij platvoeten dubbel leggen",
+          "source_id": "lct7z10"
+        },
+        {
+          "solution": "T100-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "T100",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Slechter dan de standaardzolen",
+          "source_id": "lctbdjw"
+        },
+        {
+          "solution": "Dr. Scholl's plantar fasciitis",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Na inlopen; nu niets anders meer",
+          "source_id": "lctio91"
+        },
+        {
+          "solution": "Superfeet Green",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Super dun maar goed gevormd",
+          "source_id": "lcu0llw"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "T100",
+        "Protalus",
+        "Dr. Scholl's",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$65"
+      ],
+      "quotes": [
+        {
+          "text": "I'm about 4 brands in and can't find a decent pair",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik ben al vier merken verder en vind geen fatsoenlijk paar."
+        },
+        {
+          "text": "if u have flat feet there is no hope for you",
+          "source_id": "lct7z10",
+          "kind": "objection",
+          "nl_meaning": "Als je platvoeten hebt, is er geen hoop voor je."
+        },
+        {
+          "text": "They are super thin but are shaped correctly to relieve pain.",
+          "source_id": "lcu0llw",
+          "kind": "works",
+          "nl_meaning": "Ze zijn superdun maar goed gevormd om pijn te verlichten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Merkhoppers: 4 merken zonder succes. 'Super thin but shaped correctly' bevestigt: dun + juiste vorm wint van zacht. Jaarlijkse Zappos-credit = koopmoment."
+    }
+  },
+  {
+    "post_id": "q9pmin",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bouwvakkers: welke inlegzolen maken goedkope werkschoenen beter?",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "construction worker",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet in Thorogoods",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Highly recommend the insoles upgrade'",
+          "source_id": "hgy1jlj"
+        },
+        {
+          "solution": "Good Feet Store-steunen",
+          "category": "otc_insole",
+          "brand_or_product": "Good Feet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "$200+, 7 jaar, pijn volledig weg",
+          "source_id": "hgy884o"
+        },
+        {
+          "solution": "Timberland Boondock-zolen los kopen",
+          "category": "otc_insole",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zo goed dat hij ze apart koopt",
+          "source_id": "hgy5i2x"
+        }
+      ],
+      "brands_mentioned": [
+        "Thorogood",
+        "Superfeet",
+        "Red Wing",
+        "Timberland",
+        "Good Feet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$200+"
+      ],
+      "quotes": [
+        {
+          "text": "what are a good pair of Insoles to make our cheap boots a little nicer?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Welke inlegzolen maken onze goedkope werkschoenen wat beter?"
+        },
+        {
+          "text": "They’re are really pricey, like over $200 but I’ve had for 7 years and they totally resolved my foot pain",
+          "source_id": "hgy884o",
+          "kind": "works",
+          "nl_meaning": "Ze zijn echt duur, meer dan $200, maar ik heb ze 7 jaar en mijn voetpijn is helemaal weg."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kernpositie: 'maak je goedkope werkschoen beter'. Levensduur (7 jaar) rechtvaardigt prijs - duurzaamheid tonen."
+    }
+  },
+  {
+    "post_id": "150kk1z",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Klant wil haar kapper comfortabele schoenen geven; zijn voeten doen pijn door slechte demping.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "barber",
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Kan geen staand werk meer zonder",
+          "source_id": "js4h6e8"
+        },
+        {
+          "solution": "Red Wing-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'like walking on clouds'",
+          "source_id": "js3tlgn"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Crocs",
+        "Hoka",
+        "Adidas",
+        "Vans",
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Could never do any job that involves standing again without them.",
+          "source_id": "js4h6e8",
+          "kind": "works",
+          "nl_meaning": "Ik zou nooit meer een staand beroep kunnen doen zonder ze."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeau-aankoop voor staande beroepen (kappers): giftbare verpakking/cadeaubon."
+    }
+  }
+]

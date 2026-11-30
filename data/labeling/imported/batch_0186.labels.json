@@ -1,0 +1,306 @@
+[
+  {
+    "post_id": "1343ul0",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Nieuws: machetemoord in Wenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "1e73cwe",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe float-CNA in nachtdiensten van 12 uur zoekt comfortabele schoenen.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "CNA",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'amazing difference'; goedkoop werkt even goed",
+          "source_id": "ldyamiv"
+        },
+        {
+          "solution": "Hoka Bondi 8",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Boogpijn; 'they were terrible'",
+          "source_id": "ldxhbha"
+        },
+        {
+          "solution": "New Balance Fresh Foam",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'the real deal'",
+          "source_id": "ldxq6a4"
+        }
+      ],
+      "brands_mentioned": [
+        "ASICS",
+        "New Balance",
+        "Hoka",
+        "Brooks",
+        "Crocs",
+        "Fleet Feet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Don't forget compression socks! They make an amazing difference.",
+          "source_id": "ldyamiv",
+          "kind": "works",
+          "nl_meaning": "Vergeet compressiesokken niet! Ze maken een enorm verschil."
+        },
+        {
+          "text": "I didn't see a noticeable difference between the expensive kind I got at a pharmacy versus the cheaper kind",
+          "source_id": "ldyamiv",
+          "kind": "objection",
+          "nl_meaning": "Ik zag geen verschil tussen de dure van de apotheek en de goedkopere."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Compressiesok-prijs is commodity: koperen sok moet zich onderscheiden op geur/comfort, niet op compressie alleen. Hoka werkt niet voor iedereen."
+    }
+  },
+  {
+    "post_id": "1ipidhw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Kok (16+ jaar) krijgt in Bistro Crocs voor het eerst extreem zweetvoeten, geur en pijnlijk eczeem na 13-uursdagen.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [
+        "sweaty feet",
+        "eczema",
+        "foot odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "chef",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat",
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Bistro Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Knieën beter, maar extreem zweten en eczeem",
+          "source_id": "post"
+        },
+        {
+          "solution": "Sokken halverwege wisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "OP: 'hasn't worked for me'",
+          "source_id": "mcs3lzs"
+        },
+        {
+          "solution": "Wollen sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Changed my life'",
+          "source_id": "mcs2whl"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "it looks like my feet have been soaking in a tub all day",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het lijkt alsof mijn voeten de hele dag in bad hebben gelegen."
+        },
+        {
+          "text": "It's gross, it smells bad and I'm having huge eczema breakouts which are painful and irritating.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Het is goor, het stinkt en ik heb pijnlijke, irriterende eczeemuitbraken."
+        },
+        {
+          "text": "Do the crocs breath the same as your clogs?",
+          "source_id": "mcs3l84",
+          "kind": "objection",
+          "nl_meaning": "Ademen de Crocs net zo goed als je klompen?"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Afsluitende werkschoenen + 13 uur = zweet/geur/huid. Ventilerende, geurremmende zool is de belofte."
+    }
+  },
+  {
+    "post_id": "11lscj9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster is 'dead on my feet' zonder haar dure On-schoenen; zoekt alternatief.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [
+        "wide feet",
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "server",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive",
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers met goede inlegzool",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Extra comfort",
+          "source_id": "jbdztpx"
+        },
+        {
+          "solution": "Thera-fit",
+          "category": "shoes",
+          "brand_or_product": "Thera-fit",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "$150-175, beste ooit bij PF",
+          "source_id": "jbeb9a5"
+        },
+        {
+          "solution": "Crocs antislip",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'absolutely love'",
+          "source_id": "jbf7yj5"
+        }
+      ],
+      "brands_mentioned": [
+        "On",
+        "Doc Martens",
+        "Vans",
+        "Skechers",
+        "Shoes for Crews",
+        "Crocs",
+        "Thera-fit"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150-$175"
+      ],
+      "quotes": [
+        {
+          "text": "if I wear anything other than my Ons I’m dead on my feet",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Als ik iets anders draag dan mijn On's, ben ik kapot."
+        },
+        {
+          "text": "I love my Skechers with a good insole too for extra comfort!",
+          "source_id": "jbdztpx",
+          "kind": "works",
+          "nl_meaning": "Ik ben dol op mijn Skechers met een goede inlegzool voor extra comfort."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Goedkope schoen + goede zool als alternatief voor dure merkschoen."
+    }
+  }
+]

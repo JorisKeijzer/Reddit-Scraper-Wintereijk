@@ -1,0 +1,181 @@
+[
+  {
+    "post_id": "1vzdelp",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bartender moest trainee vragen schoenen aan te houden.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Etiquette/veiligheid."
+    }
+  },
+  {
+    "post_id": "184awn2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Target-orderpicker gaat van 100 naar 15.000 stappen per dag; voeten doen erg pijn na 8 uur.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Target fulfillment",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Vans",
+          "category": "shoes",
+          "brand_or_product": "Vans",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Geen demping of steun",
+          "source_id": "kauft1f"
+        },
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'helped a ton'",
+          "source_id": "kau6m87"
+        },
+        {
+          "solution": "Gewichtsverlies",
+          "category": "weight_loss",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "80 pond kwijt, pijn komt veel later",
+          "source_id": "kav9155"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "going from 100 steps a day to 15,000 steps a day is killing me",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Van 100 naar 15.000 stappen per dag sloopt me."
+        },
+        {
+          "text": "You can't avoid it, you just make it hurt less and get used to it.",
+          "source_id": "kau91y5",
+          "kind": "objection",
+          "nl_meaning": "Je kunt het niet vermijden, alleen minder pijnlijk maken en eraan wennen."
+        },
+        {
+          "text": "about a month is average",
+          "source_id": "kau8s8v",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ongeveer een maand is gemiddeld."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'De eerste maand' is de pijnperiode bij nieuwe banen: starterspakket 'je eerste maand op je voeten'."
+    }
+  },
+  {
+    "post_id": "leatrp",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Meme over OnlyFans-voetfoto's.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "1d13m32",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bouwvakkers over meten in feet/inches.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match (eenheid)."
+    }
+  }
+]

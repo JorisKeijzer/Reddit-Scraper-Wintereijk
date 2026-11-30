@@ -1,0 +1,222 @@
+[
+  {
+    "post_id": "1tpj6et",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Hypermobiel, brede voeten, hoge boog; draagt Converse/Docs, fysio zegt: meer steun. Wil wel zwart/alternatieve stijl.",
+      "regions": [
+        "arch",
+        "ankle"
+      ],
+      "conditions": [
+        "hypermobility",
+        "wide feet",
+        "high arches"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Inlegzool in Docs/Vans high tops",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Martens, Vans",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'made a world of difference'",
+          "source_id": "oo96kn0"
+        },
+        {
+          "solution": "Barefootschoenen",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Bij hypermobiliteit",
+          "source_id": "ooa5m0i"
+        }
+      ],
+      "brands_mentioned": [
+        "Converse",
+        "Dr. Martens",
+        "Vans",
+        "Adidas Terrex"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Good luck with finding supportive AND stylish shoes lol. Adding insoles to your favorite styles",
+          "source_id": "oo9wunt",
+          "kind": "desire",
+          "nl_meaning": "Succes met steunende én stijlvolle schoenen. Voeg inlegzolen toe aan je favoriete stijl."
+        },
+        {
+          "text": "I found that adding the insole in my boots has made a world of difference!",
+          "source_id": "oo96kn0",
+          "kind": "works",
+          "nl_meaning": "Een inlegzool in mijn boots maakte een wereld van verschil."
+        },
+        {
+          "text": "I'd be willing to wear a wrist brace why am I so agaisnt foot support?",
+          "source_id": "oobin9r",
+          "kind": "objection",
+          "nl_meaning": "Ik zou een polsbrace dragen, waarom ben ik dan zo tegen voetsteun?"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Houd je eigen stijl, voeg een zool toe': sterke propositie voor stijlbewuste jongeren."
+    }
+  },
+  {
+    "post_id": "1hsq85x",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefootlopers over de 'boogsteun' in goedkope minimalistische zolen: cosmetisch, eruit halen.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zool eruit / platte Splay-zool",
+          "category": "barefoot_minimal",
+          "brand_or_product": "Splay",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Goedkoop en plat",
+          "source_id": "m57m7xx"
+        }
+      ],
+      "brands_mentioned": [
+        "Splay",
+        "Whitin"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The thin foam insole is shaped like an arch support, but doesn't actually provide any arch support. It's cosmetic, imo.",
+          "source_id": "m57jx8r",
+          "kind": "fails",
+          "nl_meaning": "De dunne schuimzool lijkt op boogsteun, maar geeft geen echte steun. Cosmetisch."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dunne schuimzolen worden als 'cosmetisch' gezien: dunne zool moet aantoonbaar vormvast zijn."
+    }
+  },
+  {
+    "post_id": "1nzz23g",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw zoekt waterdichte winterlaarzen met boogsteun; vrouwenversies slechter dan mannenversies; huilde in de auto.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "overpronation"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_low",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Lands' End duck boots",
+          "category": "shoes",
+          "brand_or_product": "Lands' End",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'zero arch support pain-in-every-step'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Sorel Joan of Arctic",
+          "category": "shoes",
+          "brand_or_product": "Sorel",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meer dan 10 jaar",
+          "source_id": "ni67hg9"
+        }
+      ],
+      "brands_mentioned": [
+        "Oboz",
+        "Keen",
+        "Lands' End",
+        "Baffin",
+        "Xtratuf",
+        "Sorel",
+        "Bogs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$200"
+      ],
+      "quotes": [
+        {
+          "text": "I just had a cry in my car because the women's oboz bridgers are substantially worse than the men's",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik heb net in mijn auto gehuild omdat de vrouwenversie veel slechter is dan de mannenversie."
+        },
+        {
+          "text": "zero arch support pain-in-every-step lands end duck boots",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Lands' End-laarzen zonder boogsteun, pijn bij elke stap."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Winterlaarzen missen boogsteun: wintercampagne 'maak je laarzen draagbaar' met een zool."
+    }
+  }
+]
