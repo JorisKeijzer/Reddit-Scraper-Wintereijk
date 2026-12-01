@@ -35,7 +35,14 @@ Elke ochtend start er een nieuwe sessie die deze stappen volgt. Werkbranch:
    - de stats-telling en hoeveel posts er vandaag bij kwamen,
    - de 3-5 opvallendste nieuwe inzichten uit de gelabelde threads van vandaag (pijnpunten,
      wat werkt / niet werkt, alles over koper), met letterlijke citaten en links,
+   - een kopje **Advertorial-materiaal** met wat vandaag bruikbaar is voor advertorials:
+     één sterke opening (pijn of impact in de woorden van de klant), één mislukte oplossing,
+     één bezwaar dat een advertorial moet weerleggen, en zo mogelijk een kopidee. Alleen
+     letterlijke citaten met link; geen medische of "healing"-claims,
    - problemen (mislukte zoekopdrachten, time-outs).
+
+   Werk daarna `reports/advertorial-hoeken.md` bij als er een nieuwe hoek, een sterker citaat
+   of een nieuw bezwaar bij kwam (cijfers en datum bovenaan ook bijwerken).
 7. **Opslaan**
    ```bash
    scripts/data.sh save

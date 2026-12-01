@@ -1,0 +1,84 @@
+# Advertorial-hoeken uit de Reddit-VOC
+
+*Stand: 1 december 2026, op basis van 685 gelabelde threads, waarvan 442 relevant, en 876 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+
+## Wat een goede advertorial hier moet doen
+
+Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, en niet als een advertentie. De data laat zien welke bouwstenen bij deze markt passen:
+
+1. **Herkenbare opening in de woorden van de klant.** Pijn (176 citaten) en impact op het leven (81) zijn het talrijkst. Begin met een moment, niet met een product: *"by the time I get home I'm waddling from my truck into my house"*.
+2. **De mislukte oplossingen benoemen.** Er zijn 121 citaten over wat níet werkte. De lezer heeft al dingen geprobeerd, en een advertorial die dat erkent, wint vertrouwen. Voorbeelden: *"I'm about 4 brands in and can't find a decent pair"* en *"I even use Power Step insoles and they (my feet) still hurt after several hours"*.
+3. **Een geloofwaardig mechanisme, geen wonder.** Het sterkste mechanisme in de data is **stevig in plaats van zacht**: *"soft squishy soles feel great for an hour"* (47 upvotes) en *"Crocs have really poor arch support, even though they feel cushy as fuck"*. Koper hoort hier als **materiaal** bij (tegen geur en voor frisheid), niet als geneesmiddel.
+4. **De bezwaren vóór zijn.** Er zijn 140 bezwaar-citaten. De vaakste:
+   - "Past niet in mijn schoen": *"the shoes are too tight to have inserts"*.
+   - "Extra spul in mijn schoen": *"My feet get claustrophobic"*.
+   - De prijs naast een gratis werkschoen: *"the insoles are like half the price of the shoes"*.
+   - "Levenslang zolen maakt mijn voeten zwak".
+5. **Een realistische belofte.** Lezers prikken door "pijnvrij" heen: *"there is not a shoe in existence that will keep your feet from hurting after 12 hours"*. Beloof "minder pijn aan het eind van je dienst".
+6. **Bewijs van mensen zoals zij.** "Collega's", "verpleegkundigen op mijn afdeling" en "na 15 jaar alles geprobeerd" overtuigen meer dan claims. Een garantie of proefperiode verlaagt het risico. Darn Tough-sokken worden geprezen om hun levenslange garantie.
+
+## Vijf advertorial-hoeken, gerangschikt op bewijs in de data
+
+### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+*Staand werk komt voor in 138 relevante threads, werk met veel lopen in 73 en magazijn of fabriek in 49.*
+- **Kopideeën:** "Waarom je voeten na 8 uur op beton meer pijn doen dan na 20 km wandelen" en "De magazijnmedewerker die 40.000 stappen per dag zet, en waarom zachte zolen hem niet hielpen".
+- **Opening (citaat):** *"als ik na mn werk de volgende ochtend wakker wordt kan ik oprecht niet rechtop staan"* (NL, magazijn).
+- **Mislukte oplossingen:** zachte memory-foamzolen, gratis veiligheidsschoenen, en *"DO NOT use the insoles they offer the credit for"*.
+- **Mechanisme:** stevig en vormvast, dun genoeg voor werkschoenen. *"They are super thin but are shaped correctly to relieve pain."*
+- **Bezwaar om te weerleggen:** *"Eight hours on concrete is a different problem than what insoles fix"*. Leg uit dat een stevige zool het zacht-wegzakken oplost.
+
+### 2. "Je eerste maand op je voeten": starters in retail, horeca en zorg
+- **Haakje:** *"going from 100 steps a day to 15,000 steps a day is killing me"*, *"about a month is average"* en *"The first 3 weeks will always be the worst"*.
+- **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
+- **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
+
+### 3. "Frisse voeten na een lange dienst": zorg, keuken, hulpdiensten (koperhoek)
+*Er zijn 26 klachten over warmte en zweet en 19 over geur. Koper scoort in de data het best bij geur in werkschoenen.*
+- **Opening:** *"After 10–14 hours in shoes, the odor is rough—even with clean socks and daily showers."* Een arts in opleiding vraagt zelf naar *"materials"*.
+- **Mislukte oplossingen:** Odor Eaters (*"these didn't"* [help]), wassen en voetenbad, en *"it looks like my feet have been soaking in a tub all day"*.
+- **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
+- **Waarschuwing:** een ambulancemedewerker met een koperen zoolvoering zag *"not making much of a difference"* tegen zweet, waarna direct de reactie *"scam"* volgde. Beloof dus frisheid, geen droge voeten.
+
+### 4. "De schoen die je mooi vindt, de zool doet het werk": dresscode-beroepen
+*Apothekers (12 threads), beveiligers, leraren, en stijlbewuste jongeren met Docs of Converse.*
+- **Letterlijke koopvraag:** *"Should I go for a pair of inserts and just buy whatever pair I like?"*
+- **Opening:** *"My biggest issue is heel pain with dress shoes because of the raised heel"*.
+- **Kopidee:** "Nette schoenen, 9 uur achter de balie: wat apothekers in hun schoenen stoppen".
+- **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
+
+### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)
+*Compressiesokken staan op 46 keer "werkt" tegen 1 keer "geen effect". Het is de meest geprezen hulp naast schoenen.*
+- **Verhaal:** een bartender met fasciitis: *"I want to keep bartending without destroying my body"*. Het antwoord van een collega: Hoka, Powerstep, een massageapparaat *"and now I've just added in copper compression socks"* en daarna *"Now I can walk anywhere and work"*.
+- **Kopidee:** "Na 9 jaar achter de bar dacht ze dat haar voeten het opgaven. Dit setje hield haar aan het werk."
+- **Let op:** compressie zelf is inmiddels gewoon handelswaar (*"no noticeable difference"* tussen duur en goedkoop). Onderscheid je dus met geur en comfort, niet met compressie alleen.
+
+## Wat je níet moet doen (claims)
+
+- **Geen "healing"-, magneet-, ontstekings- of reumataal.** Koper bij reuma geldt als *"copper bracelet BS"* en *"snake oil"*. Magneten worden weggezet als *"magnetic healing" bullshit*.
+- **Niet koppelen aan grounding, doorbloeding of energie.** Daar reageert men met *"Apparently they all want magic pills"*.
+- **Geen "levenslang" en geen "corrigeert je voet".** Lezers vrezen zwakkere voeten. Positioneer de zool als hulp voor lange werkdagen.
+- **Geen "pijnvrij".** Beloof "minder pijn aan het eind van je dienst".
+
+## Wat de cijfers zeggen
+
+| Thema | Aantal relevante threads |
+|---|---|
+| Staand werk | 138 |
+| Dagelijks lopen | 77 |
+| Werk met veel lopen | 73 |
+| Werkschoenen / veiligheidsschoenen | 59 |
+| Horeca | 51 |
+| Magazijn / fabriek | 49 |
+| Zorgdiensten | 36 |
+| Retail | 32 |
+
+| Productklacht | Aantal |
+|---|---|
+| Ingezakt / versleten | 40 |
+| Te krap in de teen | 38 |
+| Geen effect | 31 |
+| Warmte / zweet | 26 |
+| Te duur | 25 |
+| Geur | 19 |
+
+**Koper:** van de 442 relevante threads noemen er 35 koper. Daarvan zijn er 7 positief, 9 negatief, 7 sceptisch, 7 neutraal en 5 gemengd. Positief is het vooral bij geur in werkschoenen en bij koperen compressiesokken. Negatief is het bij reuma, armbanden en magneten.
