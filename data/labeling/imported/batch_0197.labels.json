@@ -1,0 +1,261 @@
+[
+  {
+    "post_id": "1qypxnr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bouwopzichter draagt comfortabele Salomon-wandelschoenen zonder neus; zoekt comfortabele veiligheidsschoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "construction supervisor",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Red Wing Traction Tred Lite",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'most comfortable boots'",
+          "source_id": "o460tkx"
+        },
+        {
+          "solution": "New Balance veiligheidsschoen",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabel en duurzaam op beton",
+          "source_id": "o45h02x"
+        }
+      ],
+      "brands_mentioned": [
+        "Salomon",
+        "Caterpillar",
+        "Reebok",
+        "Thorogood",
+        "Red Wing",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "if you need comfortable work boots I'd recommend buying them from a company known for their work boots and not sneakers",
+          "source_id": "o45d9ze",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop comfortabele werklaarzen van een merk dat bekend staat om werklaarzen, niet om sneakers."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkdoelgroep vertrouwt specialisten: positioneer als werk-specialist, niet als lifestyle."
+    }
+  },
+  {
+    "post_id": "1owg1fz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Arts in opleiding: na 10-14 uur in schoenen stinken voeten ondanks schone sokken en dagelijks douchen.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [
+        "foot odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "resident physician",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Extra sokken + babydoekjes",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Bij 24-uursdiensten",
+          "source_id": "noptvon"
+        },
+        {
+          "solution": "Wollen Darn Tough-sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": "Darn Tough",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Helped a ton'",
+          "source_id": "nopufg2"
+        },
+        {
+          "solution": "Schoenen dagelijks afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'cuts odor drastically'",
+          "source_id": "noq5nzq"
+        },
+        {
+          "solution": "Benzoylperoxide-wasmiddel",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "≥4%",
+          "source_id": "nopxiu6"
+        }
+      ],
+      "brands_mentioned": [
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "After 10–14 hours in shoes, the odor is rough—even with clean socks and daily showers.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na 10-14 uur in schoenen is de geur heftig, zelfs met schone sokken en dagelijks douchen."
+        },
+        {
+          "text": "Breathable shoes, materials, powders?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ademende schoenen, materialen, poeders?"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Artsen vragen expliciet naar 'materials' tegen geur: koper als geurremmend materiaal sluit precies aan. Zorg = sterke geurdoelgroep."
+    }
+  },
+  {
+    "post_id": "cb2pv8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe apotheker (24) in retail; voeten erg vermoeid in 5 jaar oude nette Kohl's-schoenen; vraagt: inserts of schoenen?",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "pharmacist",
+      "situations": [
+        "standing_work",
+        "healthcare_shift",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen klachten",
+          "source_id": "etcmq8v"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "10-14 uur",
+          "source_id": "etcmw26"
+        },
+        {
+          "solution": "Compressiesokken 20-30 mmHg",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn weg binnen 2 dagen; $40 voor 6",
+          "source_id": "etd56rq"
+        },
+        {
+          "solution": "Ultraboost 19",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Te krap; $200 weggegooid",
+          "source_id": "etdfeh9"
+        }
+      ],
+      "brands_mentioned": [
+        "Kohl's",
+        "Adidas",
+        "Dansko",
+        "Crocs",
+        "Cole Haan",
+        "Allbirds"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$40 voor 6 paar",
+        "$200"
+      ],
+      "quotes": [
+        {
+          "text": "Should I go for a pair of inserts and just buy whatever pair I like?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Moet ik inlegzolen nemen en gewoon de schoen kopen die ik mooi vind?"
+        },
+        {
+          "text": "My leg, foot, and lower back pain disappeared within two days.",
+          "source_id": "etd56rq",
+          "kind": "works",
+          "nl_meaning": "Mijn been-, voet- en rugpijn verdween binnen twee dagen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Letterlijk de koopvraag: 'inserts + whatever shoe I like'. Kernboodschap: draag de schoen die je mooi vindt, de zool doet het werk."
+    }
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "post_id": "i31mh0",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bruiloftsverslag met Zoom-ceremonie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "ceuikz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Reumapatiënt sceptisch over grounding-deken van ouders; vergelijkt het met 'copper bracelet BS'.",
+      "regions": [],
+      "conditions": [
+        "rheumatoid arthritis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": true,
+        "sentiment": "negative",
+        "summary_nl": "Koperen armband geldt als referentie voor onzin: 'just some David Avocado copper bracelet BS'; reacties: 'Snake oil', 'hipster nonsense'."
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I feel like it’s just some David Avocado copper bracelet BS.",
+          "source_id": "post",
+          "kind": "copper",
+          "nl_meaning": "Het voelt als zo'n onzinnige koperen armband van David Avocado."
+        },
+        {
+          "text": "Snake oil.",
+          "source_id": "eu5dsxz",
+          "kind": "objection",
+          "nl_meaning": "Kwakzalverij."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Bij reuma is 'koperen armband' synoniem voor onzin. Koper nooit koppelen aan ontsteking of reuma."
+    }
+  },
+  {
+    "post_id": "vtf405",
+    "label": {
+      "relevant": true,
+      "language": "de",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Duitse ambachtsman heeft veel voetpijn op het werk; leidinggevenden zien het niet graag als je je voeten spaart.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Handwerker",
+      "situations": [
+        "construction",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Goede schoenen uit vakwinkel (geen Deichmann)",
+          "category": "shoes",
+          "brand_or_product": "Deichmann",
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "'das A und O'",
+          "source_id": "if6yqw9"
+        },
+        {
+          "solution": "Einlagen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Kunnen helpen 'schwere' voeten te ontlasten",
+          "source_id": "if6u55x"
+        }
+      ],
+      "brands_mentioned": [
+        "Deichmann"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "mich persönlich beeinträchtigen die schmerzen sehr bei der arbeit und der konzentration.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "De pijn hindert me erg bij het werk en mijn concentratie."
+        },
+        {
+          "text": "möchte mich auch nicht schlecht fühlen müssen weil ich meinen körper nicht zerstören möchte.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik wil me niet schuldig voelen omdat ik mijn lichaam niet wil slopen."
+        },
+        {
+          "text": "Vernuenftige Schuhe sind das A und O.",
+          "source_id": "if6tji6",
+          "kind": "buying_trigger",
+          "nl_meaning": "Fatsoenlijke schoenen zijn het belangrijkste."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "DE-markt: 'Einlagen' is het gangbare woord; werkcultuur ontmoedigt rust, dus oplossing moet tijdens het werk werken."
+    }
+  },
+  {
+    "post_id": "1bajno9",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Verpleegkundigen over bloedafname uit voeten van diabeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medische techniek."
+    }
+  }
+]

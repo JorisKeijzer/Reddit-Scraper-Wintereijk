@@ -1,0 +1,340 @@
+[
+  {
+    "post_id": "1wwqico",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Walmart-deurgroeter komt thuis met pijnlijke voeten na 8 uur staan, ondanks PowerStep-zolen.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "Walmart greeter",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "PowerStep-inlegzolen"
+      ],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "PowerStep-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "PowerStep",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Voeten doen nog pijn na uren",
+          "source_id": "post"
+        },
+        {
+          "solution": "Stijve schoen i.p.v. zacht",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Soft squishy voelt een uur goed",
+          "source_id": "pdmqk8y"
+        },
+        {
+          "solution": "Brooks na voetanalyse",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "90% PF weg in 1,5 week",
+          "source_id": "pdmvpc2"
+        },
+        {
+          "solution": "Twee paar afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Schoenen gaan jaren mee",
+          "source_id": "pdn92oi"
+        }
+      ],
+      "brands_mentioned": [
+        "PowerStep",
+        "Brooks",
+        "Red Wing",
+        "Nicks",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I even use Power Step insoles and they (my feet) still hurt after several hours.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik gebruik zelfs PowerStep-zolen en mijn voeten doen na een paar uur nog pijn."
+        },
+        {
+          "text": "soft squishy soles feel great for an hour and then your",
+          "source_id": "pdmqk8y",
+          "kind": "objection",
+          "nl_meaning": "Zachte, sponzige zolen voelen een uur geweldig en daarna..."
+        },
+        {
+          "text": "Eight hours on concrete is a different problem than what insoles fix",
+          "source_id": "pdmqk8y",
+          "kind": "objection",
+          "nl_meaning": "Acht uur op beton is een ander probleem dan wat inlegzolen oplossen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Top-reactie (47): stijf > zacht op beton. Ook bezwaar dat zolen beton niet oplossen - zool moet stevig zijn, niet zacht."
+    }
+  },
+  {
+    "post_id": "pu3juu",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vondst in winkel 'a few feet apart'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match (eenheid)."
+    }
+  },
+  {
+    "post_id": "rslv90",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Farmaciestudent op stage met dresscode; na 12 weken in nette schoenen 'killing me'.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "pharmacy student",
+      "situations": [
+        "standing_work",
+        "healthcare_shift",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Cole Haan ZeroGrand",
+          "category": "shoes",
+          "brand_or_product": "Cole Haan",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabel en stijlvol",
+          "source_id": "hqn9yk9"
+        },
+        {
+          "solution": "Zwarte sneakers",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Gewoon dragen ondanks dresscode",
+          "source_id": "hqob7p5"
+        }
+      ],
+      "brands_mentioned": [
+        "Cole Haan",
+        "Ecco",
+        "Adidas Yeezy"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "wearing normal dress shoes are killing me",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Gewone nette schoenen slopen me."
+        },
+        {
+          "text": "I’ve never met a pharmacy employee who wears dress shoes on the job. Unrealistic expectations.",
+          "source_id": "hqp4wdv",
+          "kind": "objection",
+          "nl_meaning": "Ik heb nooit een apotheekmedewerker gezien die nette schoenen draagt. Onrealistische verwachtingen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode-niche bevestigd (3e keer deze week): zool voor nette schoenen."
+    }
+  },
+  {
+    "post_id": "1qzbx0s",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Gedroogde kippenpoten als hondensnack.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "1uvxpd2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Eerste baan bij Target: Converse 'killing my feet'; vraagt naar schoenen, compressiesokken en kleding.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Target associate",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Converse",
+          "category": "shoes",
+          "brand_or_product": "Converse",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "'absolutely killing my feet'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Bondi 9",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Duur maar waard",
+          "source_id": "oxetas4"
+        },
+        {
+          "solution": "Compressiesokken + Skechers",
+          "category": "compression_socks",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'worth it'",
+          "source_id": "oxeve3m"
+        },
+        {
+          "solution": "Voeten omhoog na werk",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "30 minuten, eerste weken",
+          "source_id": "oxey6mv"
+        }
+      ],
+      "brands_mentioned": [
+        "Converse",
+        "Hoka",
+        "Skechers",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my Converse are absolutely killing my feet after my shifts",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn Converse slopen mijn voeten na mijn diensten."
+        },
+        {
+          "text": "Compression socks (are they actually worth it?)",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Compressiesokken: zijn ze het echt waard?"
+        },
+        {
+          "text": "It took my feet a few weeks to get accustomed to being on concrete slab for hours at a time.",
+          "source_id": "oxey6mv",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn voeten hadden een paar weken nodig om te wennen aan urenlang op beton."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste baan + beton: 'eerste weken' starterspakket opnieuw bevestigd (Gen Z retail)."
+    }
+  }
+]

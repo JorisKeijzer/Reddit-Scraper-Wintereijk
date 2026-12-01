@@ -1,0 +1,152 @@
+[
+  {
+    "post_id": "66boc3",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Motivatiepost over hardlopen bij depressie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1g0at9b",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardloper verbeterde vorm met carbonschoenen; heupklachten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "177s2vv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Disney-bezoeker met PF heeft 10 blaren na Epcot; New Balance Fresh Foam hielp niet.",
+      "regions": [
+        "heel",
+        "toes",
+        "skin"
+      ],
+      "conditions": [
+        "plantar fasciitis",
+        "blisters"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance Fresh Foam",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Liep mank door het park",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka + Oofos thuis",
+          "category": "shoes",
+          "brand_or_product": "Hoka, Oofos",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies ortho-medewerker",
+          "source_id": "k4v0ghe"
+        },
+        {
+          "solution": "Brooks uit Disney Springs",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Saved my vacation'",
+          "source_id": "k4vdsei"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Hoka",
+        "Oofos",
+        "Brooks",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have about 10 blisters on my toes and the bottoms of my feet",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb zo'n tien blaren op mijn tenen en voetzolen."
+        },
+        {
+          "text": "Saved my vacation.",
+          "source_id": "k4vdsei",
+          "kind": "works",
+          "nl_meaning": "Redde mijn vakantie."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Pretpark/stedentrip: 'red je vakantie' - reiskit (zool + blarenpleisters) voor de feestdagen."
+    }
+  }
+]

@@ -1,0 +1,295 @@
+[
+  {
+    "post_id": "179977l",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Zus zoekt cadeau-schoenen ($100-230) voor een CNA wiens versleten schoenen haar voeten aantasten.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "CNA",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi SR + compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'it's the compression socks that saved my feet'",
+          "source_id": "k557liq"
+        },
+        {
+          "solution": "Dansko + compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voeten minder pijnlijk",
+          "source_id": "k56635g"
+        },
+        {
+          "solution": "Clove",
+          "category": "shoes",
+          "brand_or_product": "Clove",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "3 jaar, afneembaar",
+          "source_id": "k55rumr"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Adidas",
+        "Hoka",
+        "Clove",
+        "On",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$100-$230"
+      ],
+      "quotes": [
+        {
+          "text": "really it's the compression socks that saved my feet lol I forgot to wear them once and it felt horrible after my shift",
+          "source_id": "k557liq",
+          "kind": "works",
+          "nl_meaning": "Eigenlijk hebben de compressiesokken mijn voeten gered; één keer vergeten en het voelde vreselijk na mijn dienst."
+        },
+        {
+          "text": "I can't wear anything with a soft footbed",
+          "source_id": "k55u94t",
+          "kind": "objection",
+          "nl_meaning": "Ik kan niets met een zacht voetbed dragen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeau voor zorgverlener; compressiesok wordt vaker als redder genoemd dan de schoen. 'Geen zacht voetbed' bevestigt stevig."
+    }
+  },
+  {
+    "post_id": "1d9pict",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "CNA-student met dresscode (zwart/wit, waterafstotend leer, antislip) zoekt comfortabele schoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "CNA student",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "squeaky"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn in 8 uur, maar piepen",
+          "source_id": "l7exmsl"
+        },
+        {
+          "solution": "Clove",
+          "category": "shoes",
+          "brand_or_product": "Clove",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Makkelijk schoon te maken",
+          "source_id": "l7fvbil"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Clove",
+        "On",
+        "Crocs",
+        "Asics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "just annoying because they squeak lol",
+          "source_id": "l7exmsl",
+          "kind": "fails",
+          "nl_meaning": "Alleen irritant omdat ze piepen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zorg-dresscode (zwart/wit, afneembaar): zool moet in Clove/Hoka-werkschoenen passen."
+    }
+  },
+  {
+    "post_id": "1uhfncl",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-meme over regiobericht; titel 'feet about to fall off'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grap zonder inhoud."
+    }
+  },
+  {
+    "post_id": "qkkbin",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker vindt de Zappos-schoenen zo oncomfortabel dat hij vroeg naar huis gaat.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon warehouse",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zappos-veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": "Zappos",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "'so effing uncomfortable'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Reebok-werkschoenen",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Eerste twee weken 'cinder blocks', daarna oké",
+          "source_id": "hixephq"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Reebok",
+        "Hoka",
+        "Merrell",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "These shoes are so effing uncomfortable not even joking, gonna leave early because my feet are in pain",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Deze schoenen zijn zo oncomfortabel, ik ga vroeg naar huis omdat mijn voeten pijn doen."
+        },
+        {
+          "text": "they were cinder blocks the first two weeks",
+          "source_id": "hixephq",
+          "kind": "fails",
+          "nl_meaning": "Ze waren de eerste twee weken betonblokken."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gratis veiligheidsschoen = slechte ervaring; vroeg naar huis gaan kost werkgever geld. B2B-argument: minder uitval."
+    }
+  },
+  {
+    "post_id": "1tz1fog",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Historische foto: Gateway Arch poetsen op 630 feet.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match (eenheid)."
+    }
+  }
+]

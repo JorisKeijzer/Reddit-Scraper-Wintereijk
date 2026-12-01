@@ -1,0 +1,215 @@
+[
+  {
+    "post_id": "u92foh",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe postbode heeft extreem veel blaren, zoekt betere sokken.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [
+        "blisters"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "mail carrier",
+      "situations": [
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Smartwool/Wigwam-sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen enkel probleem meer",
+          "source_id": "i5oy50g"
+        },
+        {
+          "solution": "Bombas-sokken + Hoka Bondi",
+          "category": "shoes",
+          "brand_or_product": "Bombas, Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "12 mijl route",
+          "source_id": "i5p1q35"
+        },
+        {
+          "solution": "Moleskin en lamswol",
+          "category": "taping",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eerste 4-5 maanden tot eelt",
+          "source_id": "i5oyefk"
+        }
+      ],
+      "brands_mentioned": [
+        "Smartwool",
+        "Wigwam",
+        "Bombas",
+        "Fox River",
+        "Nike",
+        "New Balance",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the blisters ion my feet are crazy",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "De blaren op mijn voeten zijn waanzinnig."
+        },
+        {
+          "text": "Bombas socks + Hoka Bondi did the trick for me. 12 mile walking route and I was *suffering*",
+          "source_id": "i5p1q35",
+          "kind": "works",
+          "nl_meaning": "Bombas-sokken en Hoka Bondi hielpen mij; 12 mijl lopen en ik leed."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Postbodes: sokken zijn de eerste oplossing - sok+zool bundel past."
+    }
+  },
+  {
+    "post_id": "5g97m9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardlopers delen hoe ze PF genazen: minder asfalt, yoga (Hero's Pose), stevige schoenen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Yoga + stevige schoenen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Schoen mag alleen bij teen buigen",
+          "source_id": "daqh4sj"
+        },
+        {
+          "solution": "Hero's Pose",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'PF is gone'",
+          "source_id": "daqgrh9"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "She said that they should not fold anywhere except the toe b",
+          "source_id": "daqh4sj",
+          "kind": "desire",
+          "nl_meaning": "Ze zei dat ze nergens mogen buigen behalve bij de tenen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Torsiestijfheid als test ('vouw de schoen'): zool kan dit demonstreren."
+    }
+  },
+  {
+    "post_id": "1193jym",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardloper met nieuwe maatwerkzolen die niet in zijn schoenen passen; voet-/enkelarts raadt langdurig gebruik af.",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "shin splints"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "sizing_trimming"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Maatwerkorthesen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Passen niet in schoenen; arts: alleen tijdelijk",
+          "source_id": "j9l3z8a"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "they don’t really fit in my current d",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ze passen niet echt in mijn huidige schoenen."
+        },
+        {
+          "text": "long-term orthotic use results in intrinsic muscle atrophy of the foot",
+          "source_id": "j9n2ibh",
+          "kind": "objection",
+          "nl_meaning": "Langdurig gebruik van orthesen leidt tot spierafname in de voet."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Bezwaar 'zolen maken voeten zwak' leeft; positioneer als comfort tijdens lange dagen, niet als permanente correctie."
+    }
+  }
+]

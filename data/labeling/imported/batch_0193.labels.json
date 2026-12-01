@@ -1,0 +1,177 @@
+[
+  {
+    "post_id": "1fnk3o3",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vrouw maakte foto's in NS-trein.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "1442dkv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Barefootloper met middenvoetpijn krijgt van arts te horen: platvoeten, levenslang inlegzolen; voelt zich ontmoedigd.",
+      "regions": [
+        "midfoot"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "running",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Levenslang inlegzolen (advies arts)",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "OP wil tweede mening",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstock tijdens herstel",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Plan",
+          "source_id": "jndhiad"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "must wear insoles at all times for the rest of my life",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Moet de rest van mijn leven altijd inlegzolen dragen."
+        },
+        {
+          "text": "These doctors really just want a paycheck forever",
+          "source_id": "jndcnm6",
+          "kind": "objection",
+          "nl_meaning": "Deze artsen willen gewoon voor altijd een salaris."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Levenslang' schrikt af; communiceer 'voor lange werkdagen', niet 'altijd en voor altijd'."
+    }
+  },
+  {
+    "post_id": "1mddth6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Beveiliger zoekt zwarte, leren, waterdichte laarzen voor de hele dag staan en lopen; Wolverine na 2 jaar kapot.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "security guard",
+      "situations": [
+        "standing_work",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Thorogood",
+          "category": "shoes",
+          "brand_or_product": "Thorogood",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'more comfortable than my sneakers'",
+          "source_id": "n61447b"
+        },
+        {
+          "solution": "Danner",
+          "category": "shoes",
+          "brand_or_product": "Danner",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'FAR more comfortable' dan Red Wing",
+          "source_id": "n612c9k"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing",
+        "Solovair",
+        "Thursday",
+        "Danner",
+        "White's",
+        "Wolverine",
+        "Thorogood"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$109.95",
+        "$200"
+      ],
+      "quotes": [
+        {
+          "text": "Some heels are not great for standing all day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Sommige hakken zijn niet goed om de hele dag op te staan."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "BIFL-laarzenkopers: comfort bij staan is criterium; zool als upgrade in dure laars."
+    }
+  }
+]
