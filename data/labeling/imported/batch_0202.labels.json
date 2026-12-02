@@ -1,0 +1,142 @@
+[
+  {
+    "post_id": "1szg1ak",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Vrouw die door wandelen herstelde van een burn-out krijgt PF terug en vreest maanden niet te kunnen wandelen; moet ook weer een actieve baan aannemen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Kuitstretches",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "3 dagen, groot effect",
+          "source_id": "oj1k5n5"
+        },
+        {
+          "solution": "Hoka + bevroren fles rollen",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Hokas were a lifesaver'",
+          "source_id": "oj1slyx"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "it destroyed my confidence in using my body for any kind of weight bearing exercise",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Het vernietigde mijn vertrouwen om mijn lichaam voor welke belastende beweging dan ook te gebruiken."
+        },
+        {
+          "text": "Walking changed my life and improved my mental and physical health so much.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Wandelen veranderde mijn leven en verbeterde mijn mentale en fysieke gezondheid enorm."
+        },
+        {
+          "text": "I really need the money so I have to take the job",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik heb het geld echt nodig, dus ik moet de baan aannemen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Emotioneel verhaal: wandelen als mentale redding, voetpijn bedreigt dat. Sterke advertorial-opening ('blijf doen wat je gezond houdt')."
+    }
+  },
+  {
+    "post_id": "1x2pxdj",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Biohacker staat elke ochtend op één been (balans).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "9in83l",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefootloper met pijn bovenop de voet na rust.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardloopblessure; geen doelgroep."
+    }
+  }
+]

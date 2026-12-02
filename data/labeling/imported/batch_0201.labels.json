@@ -1,0 +1,236 @@
+[
+  {
+    "post_id": "1dfx7ma",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Kok vraagt hoe je traint naast 20k stappen per dag.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Training, geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1gq2li3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kind zoekt cadeau-schoenen voor vader (kok) die na 16-uursdag pijnlijke rug en voeten heeft.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "chef",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Meerdere paren afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zolen moeten decomprimeren",
+          "source_id": "lwv5usy"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijn verschoof van voeten naar rug",
+          "source_id": "lwutzym"
+        },
+        {
+          "solution": "Super Birki",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Na 35 jaar de enige",
+          "source_id": "lwuyw79"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Dansko",
+        "Blundstone",
+        "Shoes for Crews",
+        "Birkenstock",
+        "Crocs",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "he came home from a 16 hour day",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Hij kwam thuis van een dag van 16 uur."
+        },
+        {
+          "text": "the soles compress over time and need time to decompress",
+          "source_id": "lwv5usy",
+          "kind": "fails",
+          "nl_meaning": "De zolen worden in de loop van de tijd ingedrukt en hebben tijd nodig om terug te veren."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeaukoper (kind voor vader): giftbaar. 'Zolen comprimeren' - vormvastheid als argument."
+    }
+  },
+  {
+    "post_id": "v9ebe9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Serveerster (7 uur, 5 dagen) heeft altijd pijnlijke voeten ondanks goede schoenen en meerdere zolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "server",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "goede schoenen",
+        "verschillende inlegzolen"
+      ],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "'won't fix the problem but they help'",
+          "source_id": "ibvxw71"
+        },
+        {
+          "solution": "Twee zolen gestapeld (goedkoop + Superfeet Green), schoen maat groter",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Feet don't hurt anymore'",
+          "source_id": "ibw67bp"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'ugly' maar helpt",
+          "source_id": "ibwqouk"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "Dansko",
+        "CVS"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve gotten good shoes and good insoles and tried different ones but nothing seems to help lol.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb goede schoenen en goede zolen, verschillende geprobeerd, maar niets lijkt te helpen."
+        },
+        {
+          "text": "As a nurse…. COMPRESSION STOCKINGS!! They’re your new best friend.",
+          "source_id": "ibwahth",
+          "kind": "works",
+          "nl_meaning": "Als verpleegkundige: compressiekousen! Je nieuwe beste vriend."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Mensen stapelen zolen om genoeg steun te krijgen: één zool die stevig én comfortabel is lost dat op."
+    }
+  },
+  {
+    "post_id": "504pnf",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Politie-meme over Narcan.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  }
+]

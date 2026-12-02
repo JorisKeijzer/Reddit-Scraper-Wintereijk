@@ -1,0 +1,267 @@
+[
+  {
+    "post_id": "1d7473f",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Privékok na decennia Birkenstock heeft meer steun nodig dan een klomp.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "private chef",
+      "situations": [
+        "hospitality",
+        "standing_work",
+        "aging"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Blundstone + Good Feet-zolen, jaarlijks vervangen",
+          "category": "otc_insole",
+          "brand_or_product": "Blundstone, Good Feet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Schoenen 5 jaar, zolen jaarlijks",
+          "source_id": "l6wspgp"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Game changing'",
+          "source_id": "l6wwowg"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Enkels verzwikt op gladde vloer",
+          "source_id": "l6wx32z"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Blundstone",
+        "Hoka",
+        "Vans",
+        "Timberland",
+        "Snibbs",
+        "Red Wing",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "after decades of my birki’s my feet just need more",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Na tientallen jaren Birkenstocks hebben mijn voeten gewoon meer nodig."
+        },
+        {
+          "text": "I replace the insoles about once a year and the shoes themselves have lasted me 5 years now.",
+          "source_id": "l6wspgp",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik vervang de zolen ongeveer jaarlijks; de schoenen gaan al 5 jaar mee."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Jaarlijkse zoolvervanging in een goede schoen: abonnements-/herhaalaankoopmodel."
+    }
+  },
+  {
+    "post_id": "1wa1zjl",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe runner in restaurant: voetpijn 'kills me every shift'; gaat het over?",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "back waiter",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance antislip",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'the difference was amazing' na 3 slechte paren",
+          "source_id": "p8f0w9r"
+        },
+        {
+          "solution": "Voetbad/voetspa",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'It does help'",
+          "source_id": "p8evl60"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "loving my job except for the foot pain it kills me every shift",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik vind mijn baan geweldig, behalve de voetpijn die me elke dienst sloopt."
+        },
+        {
+          "text": "2-5 weeks depending on you shoes/insoles",
+          "source_id": "p8euqzb",
+          "kind": "impact_on_life",
+          "nl_meaning": "2-5 weken, afhankelijk van je schoenen/zolen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer de 'eerste weken'-periode (2-5 weken): starterspakket-hoek bevestigd."
+    }
+  },
+  {
+    "post_id": "1ubqiys",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bartender moet van de dresscode 'sexier' schoenen dragen; plateaulaarzen waren vreselijk, zelfs met goede zolen.",
+      "regions": [
+        "arch",
+        "forefoot"
+      ],
+      "conditions": [
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dream Pairs plateaulaarzen + goede zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Dream Pairs",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'horrible'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Doc Martens",
+          "category": "shoes",
+          "brand_or_product": "Dr. Martens",
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies",
+          "source_id": "osy7s2w"
+        }
+      ],
+      "brands_mentioned": [
+        "Dream Pairs",
+        "Dr. Martens",
+        "Pleasers",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Only a predator would think I look sexy limping around.",
+          "source_id": "osxzdpz",
+          "kind": "objection",
+          "nl_meaning": "Alleen een roofdier zou mij sexy vinden terwijl ik rondhink."
+        },
+        {
+          "text": "I am getting older and struggling with sore feet because my bar is poorly designed with no mats.",
+          "source_id": "oszaqav",
+          "kind": "pain",
+          "nl_meaning": "Ik word ouder en worstel met pijnlijke voeten omdat mijn bar slecht ontworpen is, zonder matten."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode met hakken in de horeca: dunne zool voor laarzen met hak."
+    }
+  },
+  {
+    "post_id": "1jmpn81",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Winkelmedewerker over klant met stinkende voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geur van ander; etiquette."
+    }
+  }
+]

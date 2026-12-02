@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 1 december 2026, op basis van 685 gelabelde threads, waarvan 442 relevant, en 876 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 2 december 2026, op basis van 715 gelabelde threads, waarvan 458 relevant, en 908 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -9,7 +9,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 1. **Herkenbare opening in de woorden van de klant.** Pijn (176 citaten) en impact op het leven (81) zijn het talrijkst. Begin met een moment, niet met een product: *"by the time I get home I'm waddling from my truck into my house"*.
 2. **De mislukte oplossingen benoemen.** Er zijn 121 citaten over wat níet werkte. De lezer heeft al dingen geprobeerd, en een advertorial die dat erkent, wint vertrouwen. Voorbeelden: *"I'm about 4 brands in and can't find a decent pair"* en *"I even use Power Step insoles and they (my feet) still hurt after several hours"*.
 3. **Een geloofwaardig mechanisme, geen wonder.** Het sterkste mechanisme in de data is **stevig in plaats van zacht**: *"soft squishy soles feel great for an hour"* (47 upvotes) en *"Crocs have really poor arch support, even though they feel cushy as fuck"*. Koper hoort hier als **materiaal** bij (tegen geur en voor frisheid), niet als geneesmiddel.
-4. **De bezwaren vóór zijn.** Er zijn 140 bezwaar-citaten. De vaakste:
+4. **De bezwaren vóór zijn.** Duurzaamheid is daarbij het grootste gat: "ingezakt/versleten" is de vaakste productklacht (40), en koperzolen van de concurrent zakken in twee maanden in. Er zijn 140 bezwaar-citaten. De vaakste:
    - "Past niet in mijn schoen": *"the shoes are too tight to have inserts"*.
    - "Extra spul in mijn schoen": *"My feet get claustrophobic"*.
    - De prijs naast een gratis werkschoen: *"the insoles are like half the price of the shoes"*.
@@ -37,6 +37,8 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Opening:** *"After 10–14 hours in shoes, the odor is rough—even with clean socks and daily showers."* Een arts in opleiding vraagt zelf naar *"materials"*.
 - **Mislukte oplossingen:** Odor Eaters (*"these didn't"* [help]), wassen en voetenbad, en *"it looks like my feet have been soaking in a tub all day"*.
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
+- **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
+- **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
 - **Waarschuwing:** een ambulancemedewerker met een koperen zoolvoering zag *"not making much of a difference"* tegen zweet, waarna direct de reactie *"scam"* volgde. Beloof dus frisheid, geen droge voeten.
 
 ### 4. "De schoen die je mooi vindt, de zool doet het werk": dresscode-beroepen

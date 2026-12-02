@@ -1,0 +1,137 @@
+[
+  {
+    "post_id": "fnlbut",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe seizoenskracht bij Costco droeg favoriete skateschoenen: na 2 dagen 'two balls of cramps and soreness'.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Costco seasonal",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skateschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Comfortabel maar geen steun",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dr. Scholl's CustomFit (Walmart-kiosk)",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Aanbevolen",
+          "source_id": "fla5fyh"
+        }
+      ],
+      "brands_mentioned": [
+        "Keen",
+        "Dr. Scholl's",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My shoes are very comfortable to wear but not supportive so that's where I messed up.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Mijn schoenen zijn heel comfortabel maar geven geen steun, daar ging het mis."
+        },
+        {
+          "text": "Insoles are more important.",
+          "source_id": "flaqcta",
+          "kind": "buying_trigger",
+          "nl_meaning": "Inlegzolen zijn belangrijker."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Comfortabel ≠ steunend' in klantwoorden: perfecte advertorial-zin."
+    }
+  },
+  {
+    "post_id": "w6vym1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker vraagt naar vergoeding voor massage/chiropractor; rug, benen en voeten doen het grootste deel van de dienst pijn.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon warehouse",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Massage via zorgverzekering",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Blue Cross 90% van 18 bezoeken",
+          "source_id": "ihg5e3x"
+        },
+        {
+          "solution": "Massagepistool / Groupon",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Goedkoop alternatief",
+          "source_id": "ihg6vo4"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My back/legs/feet hurt majority of the shift!!",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn rug/benen/voeten doen het grootste deel van de dienst pijn!"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medewerkers zoeken vergoede oplossingen: vermeld of zool via werkgever/zorgverzekering vergoed kan worden."
+    }
+  }
+]

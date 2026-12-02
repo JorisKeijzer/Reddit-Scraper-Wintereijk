@@ -1,0 +1,205 @@
+[
+  {
+    "post_id": "1v1sxey",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Kleine mannen met verhogende Einlagen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Lengte-inlegzolen, geen klacht."
+    }
+  },
+  {
+    "post_id": "1xl7ll5",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voetfetisj bij mannen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fetisj/relaties."
+    }
+  },
+  {
+    "post_id": "1np262e",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "PF-patiënt mag niet blootsvoets lopen; zoekt comfortabele huisslippers na lange werkdagen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Oofos-slides",
+          "category": "shoes",
+          "brand_or_product": "Oofos",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'swishy supportive clouds', wel glad als nat",
+          "source_id": "nfw3wf9"
+        },
+        {
+          "solution": "Birkenstock binnen",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'they do the trick'",
+          "source_id": "nfw4ity"
+        }
+      ],
+      "brands_mentioned": [
+        "Oofos",
+        "Birkenstock",
+        "Crocs",
+        "Coface"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "After my long days of work I can’t wait to take off my shoes.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Na mijn lange werkdagen kan ik niet wachten om mijn schoenen uit te doen."
+        },
+        {
+          "text": "It's sad as hell that I can't be barefoot at home.",
+          "source_id": "nfw4ity",
+          "kind": "impact_on_life",
+          "nl_meaning": "Het is ontzettend jammer dat ik thuis niet blootsvoets kan."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Thuis-segment (slippers met steun) is aanpalend; zool past daar niet, maar herstelmoment na werk is een haakje."
+    }
+  },
+  {
+    "post_id": "jumdlk",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Dierenartsassistent zoekt duurzame, pijnvrije schoenen voor 12-uursdiensten.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "vet tech",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks Ghost",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'saved my fucking life'",
+          "source_id": "gce91si"
+        },
+        {
+          "solution": "Crocs + Dr. Scholl's athletic",
+          "category": "otc_insole",
+          "brand_or_product": "Crocs, Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Bij brandende voeten na 6 uur",
+          "source_id": "gcersdd"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Crocs",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Brooks ghost shoes saved my fucking life",
+          "source_id": "gce91si",
+          "kind": "works",
+          "nl_meaning": "Brooks Ghost redden mijn leven."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zorg 12-uursdiensten: schoen + drogisterijzool is standaard."
+    }
+  }
+]

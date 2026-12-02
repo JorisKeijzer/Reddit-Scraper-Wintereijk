@@ -1,0 +1,271 @@
+[
+  {
+    "post_id": "1qjjbpn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bezorger/installateur in drankindustrie op beton zoekt ongevoerde veiligheidslaars met brede neus; zweet extreem in waterdichte laarzen.",
+      "regions": [
+        "toes",
+        "forefoot",
+        "skin"
+      ],
+      "conditions": [
+        "wide feet",
+        "sweaty feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "beverage delivery/installer",
+      "situations": [
+        "work_boots",
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat",
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Wolverine Trader Wedge extra wide",
+          "category": "shoes",
+          "brand_or_product": "Wolverine",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Te smal in de teen",
+          "source_id": "post"
+        },
+        {
+          "solution": "Keen Cincinnati EE",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Beste tot nu toe, maar 'HOT inside'",
+          "source_id": "o14mrzj"
+        }
+      ],
+      "brands_mentioned": [
+        "SR Max",
+        "Wolverine",
+        "Keen",
+        "New Balance",
+        "Jim Green"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$100 vergoeding",
+        "onder $200"
+      ],
+      "quotes": [
+        {
+          "text": "My feet sweat A LOT and i can’t take it any longer.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zweten enorm en ik kan het niet meer aan."
+        },
+        {
+          "text": "I get a $100 allowance through SR Max, but every single boot on there is waterproof.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik krijg $100 vergoeding via SR Max, maar elke laars daar is waterdicht."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgeversvergoeding (SR Max) + waterdichte laarzen = zweet. Ventilerende, geurremmende zool voor veiligheidslaarzen."
+    }
+  },
+  {
+    "post_id": "mq2qdx",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Verpleegkundigen over een slang tot aan de voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "1giod6d",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Europese farmaciestudente (23) start stage, 90% staan in 8-9 uur; wil medische compressiesokken en zoekt schoenen (ook Europese merken).",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "pharmacy intern",
+      "situations": [
+        "standing_work",
+        "healthcare_shift",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Twee paar Ultraboost afwisselen",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Decomprimeren",
+          "source_id": "lv6suw6"
+        },
+        {
+          "solution": "Barefootschoenen (Xero)",
+          "category": "barefoot_minimal",
+          "brand_or_product": "Xero",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Apotheker 20 jaar: na overgang geen pijn",
+          "source_id": "lv6u3bo"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'never looked back'",
+          "source_id": "lv6vdw6"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Xero",
+        "Hoka",
+        "ASICS",
+        "On"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I will be standing around 90% of the time",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik sta ongeveer 90% van de tijd."
+        },
+        {
+          "text": "I'm European, so if anyone has suggestions on European brands that would help a lot too.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik ben Europees, dus suggesties voor Europese merken zouden veel helpen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Europese apotheekstudent vraagt om Europese merken: NL/EU-merk is een voordeel in deze doelgroep."
+    }
+  },
+  {
+    "post_id": "18l8ybd",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Australische ambulancemedewerker na enkelblessure zoekt goede laarzen.",
+      "regions": [
+        "ankle"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "paramedic",
+      "situations": [
+        "work_boots",
+        "healthcare_shift",
+        "after_injury"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Haix",
+          "category": "shoes",
+          "brand_or_product": "Haix",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meest genoemd; werkgever betaalde",
+          "source_id": "kdxdmvk"
+        },
+        {
+          "solution": "Redback",
+          "category": "shoes",
+          "brand_or_product": "Redback",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Comfortabel maar niet stevig; enkel gebroken",
+          "source_id": "kdw5gf2"
+        }
+      ],
+      "brands_mentioned": [
+        "Haix",
+        "Danner",
+        "Redback",
+        "5.11"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Haix (Europe), Danner(USA), or Redback (Aus). Really the only right answers.",
+          "source_id": "kdw2djy",
+          "kind": "buying_trigger",
+          "nl_meaning": "Haix, Danner of Redback. Echt de enige juiste antwoorden."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hulpdiensten: Haix is de Europese standaard; zool moet in Haix-laarzen passen."
+    }
+  }
+]

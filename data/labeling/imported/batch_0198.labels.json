@@ -1,0 +1,280 @@
+[
+  {
+    "post_id": "3ukb2n",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Tommie Copper claimt na een class action nu alleen nog dat koper in hun compressiekleding tegen geur helpt; sceptici reageren.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [
+        "Tommie Copper",
+        "Under Armour"
+      ],
+      "copper": {
+        "mentioned": true,
+        "sentiment": "skeptical",
+        "summary_nl": "Na rechtszaak alleen nog geurclaim. Sceptici: artritis-effect werd 'carefully implied'; 'A way to charge multiple times the cost of regular compression gear'. Wel erkenning: koper/zilver kan stinkbacteriën verminderen."
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "now claiming that the copper in their compression wear is only to help with odor",
+          "source_id": "post",
+          "kind": "copper",
+          "nl_meaning": "Beweert nu dat het koper in hun compressiekleding alleen tegen geur helpt."
+        },
+        {
+          "text": "It's all carefully implied assuming that people have been exposed to the scam that copper bracelets cure arthritis.",
+          "source_id": "cxfsf0e",
+          "kind": "objection",
+          "nl_meaning": "Het wordt allemaal zorgvuldig gesuggereerd, ervan uitgaand dat mensen de oplichterij kennen dat koperen armbanden artritis genezen."
+        },
+        {
+          "text": "A way to charge multiple times the cost of regular compression gear.",
+          "source_id": "cxg0tsg",
+          "kind": "objection",
+          "nl_meaning": "Een manier om meerdere keren de prijs van gewone compressiekleding te vragen."
+        },
+        {
+          "text": "other than perhaps reduce stink producing bacteria",
+          "source_id": "cxik59x",
+          "kind": "copper",
+          "nl_meaning": "Behalve misschien stinkbacteriën verminderen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "material",
+      "marketing_insight_nl": "Belangrijk precedent: Tommie Copper mag na een class action alleen nog geur claimen. Dat is precies de veilige claim. Ook sceptici erkennen het geureffect. Vermijd prijspremie zonder duidelijke meerwaarde."
+    }
+  },
+  {
+    "post_id": "1tdzq7b",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "Fabrieksmedewerker (CNC, 3x12 nachtdiensten, 88 kg, tilt 36+ kg) wisselt vaak van zolen; Copper Compression-zolen pasten perfect maar zakten in 2 maanden in.",
+      "regions": [
+        "arch",
+        "heel",
+        "ankle",
+        "forefoot"
+      ],
+      "conditions": [
+        "low arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "CNC operator",
+      "situations": [
+        "warehouse_factory",
+        "standing_work",
+        "work_boots",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Copper Compression-inlegzolen",
+          "category": "copper_or_magnetic",
+          "brand_or_product": "Copper Compression",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Perfecte vorm, maar na 2 maanden ingezakt en 'ridiculously painful'; ~$60",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dr. Scholl's Work met gel",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Werkt het best, tot ergernis van OP",
+          "source_id": "post"
+        },
+        {
+          "solution": "PowerStep",
+          "category": "otc_insole",
+          "brand_or_product": "PowerStep",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'very durable and wont break down'",
+          "source_id": "olyw0tl"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'hands down the best'",
+          "source_id": "om1edf8"
+        }
+      ],
+      "brands_mentioned": [
+        "Copper Compression",
+        "Dr. Scholl's",
+        "Superfeet",
+        "PowerStep",
+        "Aetrex"
+      ],
+      "copper": {
+        "mentioned": true,
+        "sentiment": "negative",
+        "summary_nl": "Copper Compression-zolen hadden de perfecte vorm maar zakten in 2 maanden in: 'ridiculously painful', '$60, utterly ridiculous'."
+      },
+      "price_mentions": [
+        "~$60"
+      ],
+      "quotes": [
+        {
+          "text": "My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful.",
+          "source_id": "post",
+          "kind": "copper",
+          "nl_meaning": "Mijn vorige waren van Copper Compression; perfecte vorm, maar na 2 maanden ingezakt en belachelijk pijnlijk."
+        },
+        {
+          "text": "I think those were almost $60, utterly ridiculous.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik denk dat ze bijna $60 kostten, echt belachelijk."
+        },
+        {
+          "text": "very durable and wont break down",
+          "source_id": "olyw0tl",
+          "kind": "works",
+          "nl_meaning": "Zeer duurzaam en zakken niet in."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Directe concurrent-faal: koperzool die inzakt. Duurzaamheid ('zakt niet in na 2 maanden') is HET verkoopargument naast koper; overweeg garantie op vormvastheid."
+    }
+  },
+  {
+    "post_id": "1o1sokh",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met Morton-neuroom vraagt naar 'neuropathy insoles' met magnetische drukpunten; geen reacties.",
+      "regions": [
+        "forefoot",
+        "nerve"
+      ],
+      "conditions": [
+        "Morton's neuroma"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": true,
+        "sentiment": "neutral",
+        "summary_nl": "Geen koper, wel magnetische acupressuurzolen die als 'neuropathy insoles' worden verkocht."
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Has anyone tried the neuropathy insoles with the magnetic pressure points.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Heeft iemand de neuropathie-zolen met magnetische drukpunten geprobeerd?"
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Magneet-/drukpuntzolen worden als neuropathie-oplossing verkocht: dit medische terrein vermijden."
+    }
+  },
+  {
+    "post_id": "1oyhyjp",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Waarom mannen op voeten vallen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fetisj/relaties."
+    }
+  },
+  {
+    "post_id": "1nrwx0o",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Inlegkruisjes ('Slip-Einlagen').",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match ('Einlagen')."
+    }
+  }
+]
