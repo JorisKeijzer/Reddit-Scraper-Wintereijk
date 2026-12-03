@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 2 december 2026, op basis van 715 gelabelde threads, waarvan 458 relevant, en 908 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 3 december 2026, op basis van 745 gelabelde threads, waarvan 474 relevant, en 945 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -12,8 +12,8 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 4. **De bezwaren vóór zijn.** Duurzaamheid is daarbij het grootste gat: "ingezakt/versleten" is de vaakste productklacht (40), en koperzolen van de concurrent zakken in twee maanden in. Er zijn 140 bezwaar-citaten. De vaakste:
    - "Past niet in mijn schoen": *"the shoes are too tight to have inserts"*.
    - "Extra spul in mijn schoen": *"My feet get claustrophobic"*.
-   - De prijs naast een gratis werkschoen: *"the insoles are like half the price of the shoes"*.
-   - "Levenslang zolen maakt mijn voeten zwak".
+   - De prijs naast een gratis werkschoen: *"the insoles are like half the price of the shoes"*. Weerleg dit met de woorden van zuinige kopers: *"Always buy nice stuff that goes between you and the ground"* en *"I consider my boots by far the best investment I make every year."*
+   - "Levenslang zolen maakt mijn voeten zwak". Dit bezwaar komt ook van professionals: *"I too also look at orthotics as a temporary \"crutch\" for the foot and ankle."*
 5. **Een realistische belofte.** Lezers prikken door "pijnvrij" heen: *"there is not a shoe in existence that will keep your feet from hurting after 12 hours"*. Beloof "minder pijn aan het eind van je dienst".
 6. **Bewijs van mensen zoals zij.** "Collega's", "verpleegkundigen op mijn afdeling" en "na 15 jaar alles geprobeerd" overtuigen meer dan claims. Een garantie of proefperiode verlaagt het risico. Darn Tough-sokken worden geprezen om hun levenslange garantie.
 
@@ -35,6 +35,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ### 3. "Frisse voeten na een lange dienst": zorg, keuken, hulpdiensten (koperhoek)
 *Er zijn 26 klachten over warmte en zweet en 19 over geur. Koper scoort in de data het best bij geur in werkschoenen.*
 - **Opening:** *"After 10–14 hours in shoes, the odor is rough—even with clean socks and daily showers."* Een arts in opleiding vraagt zelf naar *"materials"*.
+- **Nederlandse opening:** *"Dermate erg dat het onfris ruikt terwijl ik schoenen aan heb."* en *"Als ik dit zelf ruik, kunnen anderen het ook ruiken, en dat wil ik niet."* Hij probeerde sprays, schoenendrogers, de zon en de vriezer: *"niets helpt lang genoeg"*. Zijn beperking: *"op een werkdag van 8+ uur is tussentijds wisselen niet handig"*. Kopidee: "Sprays, schoenendrogers, zelfs de vriezer: waarom je schoenen na een werkdag van 8 uur nog steeds ruiken."
 - **Mislukte oplossingen:** Odor Eaters (*"these didn't"* [help]), wassen en voetenbad, en *"it looks like my feet have been soaking in a tub all day"*.
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
@@ -46,6 +47,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Letterlijke koopvraag:** *"Should I go for a pair of inserts and just buy whatever pair I like?"*
 - **Opening:** *"My biggest issue is heel pain with dress shoes because of the raised heel"*.
 - **Kopidee:** "Nette schoenen, 9 uur achter de balie: wat apothekers in hun schoenen stoppen".
+- **Ook retail op hakken:** *"It's not even a lot of walking. I'm standing in one spot"* en *"By the end of the shift, my feet feel swollen and my calves are so tight."* (sieradenbalie).
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)

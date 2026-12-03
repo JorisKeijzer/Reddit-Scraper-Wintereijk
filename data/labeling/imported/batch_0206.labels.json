@@ -1,0 +1,257 @@
+[
+  {
+    "post_id": "f6e1ay",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Fibromyalgiepatiënt deelt verzameling pijnhulpmiddelen; compressie (o.a. Copper Fit-handschoenen) en warmte geven verlichting.",
+      "regions": [
+        "nerve"
+      ],
+      "conditions": [
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Copper Fit-compressiehandschoenen",
+          "category": "compression_socks",
+          "brand_or_product": "Copper Fit",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Juiste compressie voor handen",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Copper Fit"
+      ],
+      "copper": {
+        "mentioned": true,
+        "sentiment": "neutral",
+        "summary_nl": "Copper Fit-handschoenen worden geprezen om de compressie, niet om het koper."
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Copper fit compression gloves.",
+          "source_id": "post",
+          "kind": "copper",
+          "nl_meaning": "Copper Fit-compressiehandschoenen."
+        },
+        {
+          "text": "Sometimes I feel like if I could have an even compression on my whole body it'd feel amazing.",
+          "source_id": "fi5n4qr",
+          "kind": "desire",
+          "nl_meaning": "Soms denk ik: gelijkmatige compressie over mijn hele lichaam zou geweldig voelen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "material",
+      "marketing_insight_nl": "Bij koperproducten is compressie het ervaren voordeel; koper is merknaam, geen werkingsclaim."
+    }
+  },
+  {
+    "post_id": "1ps7fef",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Kan een kunstgebit perifere neuropathie veroorzaken?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medisch, geen voetproduct."
+    }
+  },
+  {
+    "post_id": "y5umpn",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Leverde een 'super shoe' een persoonlijk record op?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardloopprestaties, geen klacht."
+    }
+  },
+  {
+    "post_id": "d0hgrr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bouwvakker met slechte werkschoenen: tong zakt weg en voeten 'feel like garbage'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Betere werkschoenen (Red Wing, Irish Setter)",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'night and day difference' tussen $50 en $150",
+          "source_id": "ez9fess"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing",
+        "Irish Setter"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$50",
+        "$150"
+      ],
+      "quotes": [
+        {
+          "text": "my feet feel like garbage",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten voelen als afval."
+        },
+        {
+          "text": "It’s a night and day difference between $50. Boots and $150. Boots.",
+          "source_id": "ez9fess",
+          "kind": "buying_trigger",
+          "nl_meaning": "Het is dag en nacht tussen laarzen van $50 en van $150."
+        },
+        {
+          "text": "I consider my boots by far the best investment I make every year.",
+          "source_id": "ez9fess",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn laarzen zijn veruit de beste investering die ik elk jaar doe."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bouw ziet schoeisel als investering; 'beste investering van het jaar'-frame is bruikbaar voor een zool."
+    }
+  },
+  {
+    "post_id": "d2ea3c",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Elektricien leert dochter het vak.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match ('feet wet')."
+    }
+  },
+  {
+    "post_id": "14zt6pq",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "UPS-chauffeur die geen vijf voet achteruit wil.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match ('five feet')."
+    }
+  }
+]

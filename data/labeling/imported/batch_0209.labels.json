@@ -1,0 +1,130 @@
+[
+  {
+    "post_id": "1lre0n8",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voetfetisj, wat denk je ervan?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fetisj/relaties."
+    }
+  },
+  {
+    "post_id": "fctvxv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "Barefootloper vindt Xero-zolen hard; voetzolen en kuiten doen pijn.",
+      "regions": [
+        "forefoot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard",
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Xero Shoes",
+          "category": "barefoot_minimal",
+          "brand_or_product": "Xero Shoes",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Harde zool, pijnlijke voetzolen",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Xero Shoes",
+        "Vivobarefoot",
+        "Vibram"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "With Xeros, I can't wait to get home and take them off.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Met Xeros kan ik niet wachten om thuis te zijn en ze uit te doen."
+        },
+        {
+          "text": "They feel like really hard plastic.",
+          "source_id": "fjd6pv6",
+          "kind": "fails",
+          "nl_meaning": "Ze voelen als heel hard plastic."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Stevig' mag niet 'hard plastic' worden: stevig én comfortabel benadrukken."
+    }
+  },
+  {
+    "post_id": "368i1x",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Kleding die naar schimmel ruikt redden.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wasadvies, geen voetproduct."
+    }
+  }
+]

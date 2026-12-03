@@ -1,0 +1,319 @@
+[
+  {
+    "post_id": "eieob5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Zuinige mensen vragen of dure schoenen het waard zijn; consensus: ja, vooral voor wie op de voeten werkt.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work",
+        "walking_work",
+        "retail",
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Goedkope sneakers ($20-30)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Gaan maar een jaar mee",
+          "source_id": "post"
+        },
+        {
+          "solution": "Leren schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'They last forever'",
+          "source_id": "fcpbvde"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$20-30",
+        "$240"
+      ],
+      "quotes": [
+        {
+          "text": "I’d say that this advice is mostly for people who work on their feet—retail workers, nurses, machine workers, restaurant employees, etc.",
+          "source_id": "fcpbrs7",
+          "kind": "buying_trigger",
+          "nl_meaning": "Dit advies geldt vooral voor wie op de voeten werkt: winkelpersoneel, verpleegkundigen, machinebedieners, horeca."
+        },
+        {
+          "text": "Cheap shoes don’t even last me two weeks so I need good shoes.",
+          "source_id": "fcpbvde",
+          "kind": "objection",
+          "nl_meaning": "Goedkope schoenen houden het bij mij nog geen twee weken vol."
+        },
+        {
+          "text": "Always buy nice stuff that goes between you and the ground",
+          "source_id": "fcpfn1h",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop altijd goede spullen voor tussen jou en de grond."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterk prijsargument: zelfs zuinige mensen besparen niet op wat 'tussen jou en de grond' zit. Bruikbaar tegen het prijsbezwaar."
+    }
+  },
+  {
+    "post_id": "4sxlry",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bedienden delen hoe pijnlijk hun voeten na een dienst zijn; tips: compressiesokken, Dansko, voeten koud/warm baden.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "bediening/bartender",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken en Dansko",
+          "category": "compression_socks",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Collega's lachen, maar zij heeft geen klachten",
+          "source_id": "d5da2fw"
+        },
+        {
+          "solution": "Warm/koud voetbad",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Tip uit horecablad",
+          "source_id": "d5d1ott"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet f**king hurt.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen kankerpijn."
+        },
+        {
+          "text": "I think if I woke up and nothing hurt, I'd just assume I had died in my sleep.",
+          "source_id": "d5d1rmo",
+          "kind": "impact_on_life",
+          "nl_meaning": "Als ik wakker werd en niets deed pijn, zou ik denken dat ik in mijn slaap was gestorven."
+        },
+        {
+          "text": "now I wear *dress* shoes for 14 hour shifts",
+          "source_id": "d5d1awm",
+          "kind": "pain",
+          "nl_meaning": "Nu draag ik nette schoenen in diensten van 14 uur."
+        },
+        {
+          "text": "My younger coworkers laugh my compression socks and my danskos",
+          "source_id": "d5da2fw",
+          "kind": "objection",
+          "nl_meaning": "Mijn jongere collega's lachen om mijn compressiesokken en Dansko's."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterke openingszin over chronische pijn; jonge collega's lachen om 'oudemensen'-oplossingen: maak het product niet orthopedisch ogend."
+    }
+  },
+  {
+    "post_id": "1x35c1z",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Juweliersmedewerker staat 8 uur op hakken op één plek; voeten opgezwollen, kuiten strak. Reacties: hakken 8 uur is onhoudbaar.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "juwelierverkoopster",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zitten en kuitstretches",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "'Still feel cooked'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Overweegt",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "It's not even a lot of walking. I'm standing in one spot",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het is niet eens veel lopen. Ik sta op één plek."
+        },
+        {
+          "text": "By the end of the shift, my feet feel swollen and my calves are so tight.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Aan het eind van de dienst voelen mijn voeten opgezwollen en mijn kuiten heel strak."
+        },
+        {
+          "text": "Still feel cooked by the time I get home.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Als ik thuiskom voel ik me nog steeds gaar."
+        },
+        {
+          "text": "You cannot regularly stand in heels for 8 hours and not destroy your feet.",
+          "source_id": "pf8jann",
+          "kind": "objection",
+          "nl_meaning": "Je kunt niet regelmatig 8 uur op hakken staan zonder je voeten te slopen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode-hoek: verplichte nette schoenen/hakken in retail. 'Cooked' na stilstaan is een herkenbare opening."
+    }
+  },
+  {
+    "post_id": "bcxbda",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Target-orderpicker filmt haar werk om haar man te laten zien waarom haar voeten elke dag pijn doen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "orderpicker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "on a basic day I would walk 10 miles in a 9 hour shift",
+          "source_id": "ekue673",
+          "kind": "impact_on_life",
+          "nl_meaning": "Op een gewone dag loop ik 16 km in een dienst van 9 uur."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Laten zien waarom mijn voeten pijn doen' — begrip van de partner is een emotioneel haakje."
+    }
+  },
+  {
+    "post_id": "1mj3pvy",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wudu-voetwasstation in Amazon-magazijn.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Faciliteiten, geen klacht."
+    }
+  }
+]

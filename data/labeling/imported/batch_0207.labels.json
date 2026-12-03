@@ -1,0 +1,255 @@
+[
+  {
+    "post_id": "ajqyt8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Militair zoekt hardloopschoenen; ON-schoenen scheurden na 2 maanden.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running",
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "ON-hardloopschoenen",
+          "category": "shoes",
+          "brand_or_product": "On",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Materiaal scheurde na 2 maanden; $130",
+          "source_id": "post"
+        },
+        {
+          "solution": "Brooks",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige schoenen zonder scheenbeenklachten",
+          "source_id": "eexyw7h"
+        }
+      ],
+      "brands_mentioned": [
+        "ON",
+        "Asics",
+        "Brooks",
+        "Under Armour",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$130"
+      ],
+      "quotes": [
+        {
+          "text": "They’re the only shoes that don’t fuck with my shins.",
+          "source_id": "eexyw7h",
+          "kind": "works",
+          "nl_meaning": "Het zijn de enige schoenen die mijn schenen niet slopen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Duurzaamheid weer als klacht: dure schoenen die na 2 maanden kapot zijn."
+    }
+  },
+  {
+    "post_id": "11lz3pm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardloper met platvoeten draagt 20 jaar orthopedische zolen en leest dat ze tijdelijk zouden moeten zijn.",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Maatwerk-orthopedische zolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "20 jaar geholpen",
+          "source_id": "post"
+        },
+        {
+          "solution": "Voet- en kuitkrachttraining",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bogen 'teruggekomen' bij partner",
+          "source_id": "jbey235"
+        },
+        {
+          "solution": "Altra-schoenen",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Fixed everything for me'",
+          "source_id": "jbex9k1"
+        }
+      ],
+      "brands_mentioned": [
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I was a bit surprised to read that orthotics should in the majority of cases be worn on a temporary basis only",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik was verrast te lezen dat zolen meestal maar tijdelijk gedragen zouden moeten worden."
+        },
+        {
+          "text": "I too also look at orthotics as a temporary \"crutch\" for the foot and ankle.",
+          "source_id": "jbfjjd3",
+          "kind": "objection",
+          "nl_meaning": "Ik zie zolen ook als tijdelijke 'kruk' voor voet en enkel (fysiotherapeut)."
+        },
+        {
+          "text": "If it's worked for you for 20 years without pain or injury then why do you want to change it?",
+          "source_id": "jbfk58l",
+          "kind": "works",
+          "nl_meaning": "Als het 20 jaar werkt zonder pijn, waarom zou je veranderen?"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Het 'kruk'-bezwaar komt van fysio's en podotherapeuten. Positioneer de zool als hulp voor lange dagen, naast voetkracht, niet als levenslange correctie."
+    }
+  },
+  {
+    "post_id": "16g8lhu",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Afvaller (-19 lbs) krijgt bij cardio altijd pijnlijke voetzolen, ongeacht schoenmerk; arts vond niets.",
+      "regions": [
+        "forefoot",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "sport",
+        "overweight",
+        "after_injury"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect",
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Diverse sportschoenen (Nike, Adidas, New Balance 860)",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'seemed to work at first' maar pijn keert terug",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Aangeraden; 30 dagen retour",
+          "source_id": "k06c6j9"
+        },
+        {
+          "solution": "Fysio-oefeningen en nachtspalk",
+          "category": "night_splint",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Hielp bij fasciitis",
+          "source_id": "k06z488"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Adidas",
+        "New Balance",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$125-$150"
+      ],
+      "quotes": [
+        {
+          "text": "the bottoms of my feet always hurt SO BAD throughout and after cardio workouts",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voetzolen doen altijd ZO'N pijn tijdens en na cardio."
+        },
+        {
+          "text": "They seemed to work at first, but the same thing has begun happening as with any other shoe.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Eerst leken ze te werken, maar nu gebeurt hetzelfde als bij elke schoen."
+        },
+        {
+          "text": "they have a 30 day no questions asked return policy",
+          "source_id": "k06c6j9",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ze hebben 30 dagen retour zonder vragen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Afvallers zijn een segment met pijnlijke voetzolen; 'werkte eerst, toen niet meer' en de 30-dagen-retour van Hoka verlagen het koopdrempel-risico."
+    }
+  }
+]
