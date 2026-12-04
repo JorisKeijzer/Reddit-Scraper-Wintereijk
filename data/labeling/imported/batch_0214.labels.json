@@ -1,0 +1,238 @@
+[
+  {
+    "post_id": "1y3stnp",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Conciërge (15-20k stappen/dag) krijgt van arts advies: brede teenbox en stijve zool; Nikes ongeschikt.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": true,
+      "occupation": "conciërge",
+      "situations": [
+        "walking_work",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight",
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Keen-werkschoenen",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Wijd, 7 jaar mee",
+          "source_id": "19t34ygz2usv7"
+        },
+        {
+          "solution": "Carbon-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Dun en goedkoop om schoen te verstijven",
+          "source_id": "19t33yhgk6mjp"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Keen",
+        "Altra",
+        "Skechers",
+        "Birkenstock",
+        "New Balance",
+        "Brooks",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m a custodian and reach 15,000-20,000 steps a day and am constantly on my feet.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben conciërge, zet 15.000-20.000 stappen per dag en sta constant."
+        },
+        {
+          "text": "To stiffen any shoe, you could always look into carbon fiber insoles. Cheap and very thin, they go under existing insoles",
+          "source_id": "19t33yhgk6mjp",
+          "kind": "works",
+          "nl_meaning": "Om elke schoen te verstijven: carbon-inlegzolen, goedkoop en heel dun, onder je bestaande zool."
+        },
+        {
+          "text": "Sketchers are junk.",
+          "source_id": "19t33f4xjgvqb",
+          "kind": "fails",
+          "nl_meaning": "Skechers zijn rommel."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Artsen adviseren zelf 'stijve zool'; dun en stevig is het mechanisme. Bevestigt 'stevig, niet zacht'."
+    }
+  },
+  {
+    "post_id": "1kx341t",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Hondentrimster (8+ uur staan, hoge voetboog) heeft voet- en rugpijn in Adidas; overweegt Hoka en compressiesokken.",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "hondentrimster",
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi/Clifton",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Verpleegkundige 12-uursdiensten draagt niets anders",
+          "source_id": "mum3bzo"
+        },
+        {
+          "solution": "Brooks Glycerin",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voor lang staan",
+          "source_id": "mum5t2x"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Hoka",
+        "Brooks",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet and back are killing me",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten en rug maken me kapot."
+        },
+        {
+          "text": "they now make warranty issues within 12 months a bit more annoying",
+          "source_id": "mumrceq",
+          "kind": "objection",
+          "nl_meaning": "Ze maken garantieclaims binnen 12 maanden nu lastiger."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nog een staand beroep (trimsalon). Garantie-ergernis bij Hoka: een soepele garantie is onderscheidend."
+    }
+  },
+  {
+    "post_id": "1pmd25g",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kind zoekt warme en zomerse binnensloffen als cadeau voor moeder met voetpijn bij blootsvoets lopen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "aging",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Vionic/Orthofeet",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies bij voetpijn: boogsteun",
+          "source_id": "ntz6iiw"
+        },
+        {
+          "solution": "LL Bean Wicked Slippers",
+          "category": "shoes",
+          "brand_or_product": "LL Bean",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "5 jaar dagelijks",
+          "source_id": "ntzqrc9"
+        }
+      ],
+      "brands_mentioned": [
+        "LL Bean",
+        "Glerups",
+        "Haflinger",
+        "Vionic",
+        "Orthofeet",
+        "Oofos",
+        "Birkenstock",
+        "Bombas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150+"
+      ],
+      "quotes": [
+        {
+          "text": "She tends to have foot pain walking bare foot",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ze heeft vaak voetpijn als ze blootsvoets loopt."
+        },
+        {
+          "text": "If she has foot pain walking barefoot, she probably needs arch supports.",
+          "source_id": "ntz6iiw",
+          "kind": "buying_trigger",
+          "nl_meaning": "Als ze blootsvoets pijn heeft, heeft ze waarschijnlijk boogsteun nodig."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeau-koper (kind voor ouder) is een apart koopmoment, vooral rond de feestdagen."
+    }
+  }
+]

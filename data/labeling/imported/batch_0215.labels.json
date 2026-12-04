@@ -1,0 +1,217 @@
+[
+  {
+    "post_id": "j0eght",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vergelijking boogsteun in dure werklaarzen; een houthakker betaalt $250 voor laarzen plus $75 zolen die 6-8 maanden meegaan.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Orthopedische zolen in werklaarzen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Gaan 6-8 maanden mee",
+          "source_id": "g6rc2vi"
+        }
+      ],
+      "brands_mentioned": [
+        "White's",
+        "Nick's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$250",
+        "$75"
+      ],
+      "quotes": [
+        {
+          "text": "A big heel with no arch will feel like you are standing on an incline.",
+          "source_id": "g6qt9la",
+          "kind": "pain",
+          "nl_meaning": "Een hoge hak zonder boog voelt alsof je op een helling staat."
+        },
+        {
+          "text": "Ortho's last like 6-8 months.",
+          "source_id": "g6rc2vi",
+          "kind": "objection",
+          "nl_meaning": "Zolen gaan zo'n 6-8 maanden mee."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Levensduur van zolen in werklaarzen: 6-8 maanden. Langer vormvast = verkoopargument."
+    }
+  },
+  {
+    "post_id": "1lh2kg7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Atletische man met hoge voetbogen wantrouwt artsen die maatzolen adviseren; barefoot-community bevestigt.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "sport",
+        "after_injury"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Maatwerk-orthopedische zolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "'pains only ever got worse'",
+          "source_id": "mz0ylep"
+        },
+        {
+          "solution": "Minimalistische schoenen",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn meer",
+          "source_id": "mz0slhc"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "every medical professional I try to get help from tells me to get custom orthotics",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Elke arts die ik zie zegt dat ik maatzolen moet nemen."
+        },
+        {
+          "text": "I used orthotics most of my adult life and the pains only ever got worse month after month",
+          "source_id": "mz0ylep",
+          "kind": "fails",
+          "nl_meaning": "Ik droeg bijna mijn hele volwassen leven zolen en de pijn werd alleen maar erger."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Barefoot-anti-zolen-sentiment: niet de doelgroep, maar het bezwaar 'zolen maken het erger' moet je kennen."
+    }
+  },
+  {
+    "post_id": "1oculau",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Zware man (400+ lbs, hoge voetboog, diabetes, neuropathie) werkt op beton in datacenter; zoekt ESD-veiligheidsschoenen.",
+      "regions": [
+        "nerve",
+        "arch"
+      ],
+      "conditions": [
+        "diabetes",
+        "neuropathy",
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work",
+        "overweight",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi / Brooks Beast",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Aangeraden voor demping",
+          "source_id": "nkpa3la"
+        },
+        {
+          "solution": "Darn Tough-sokken",
+          "category": "other",
+          "brand_or_product": "Darn Tough",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'changed my life'",
+          "source_id": "nkpf1q2"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Brooks",
+        "New Balance",
+        "Skechers",
+        "White's",
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I work on concrete floors in a data center",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk op betonvloeren in een datacenter."
+        },
+        {
+          "text": "no matter what shoes you are wearing they will only be temporary solutions",
+          "source_id": "nkpiykg",
+          "kind": "objection",
+          "nl_meaning": "Welke schoenen je ook draagt, het blijven tijdelijke oplossingen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Beton + overgewicht is een doelgroep; diabetes/neuropathie: geen claims."
+    }
+  }
+]

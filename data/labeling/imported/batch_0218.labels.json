@@ -1,0 +1,330 @@
+[
+  {
+    "post_id": "8onmji",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Vriendin vraagt advies voor vriend in zijn eerste baan als lijnkok: voeten zeer pijnlijk na de dienst.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "lijnkok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko/Mozo-klompen",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Elk jaar vervangen",
+          "source_id": "e04r355"
+        },
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'make life livable'",
+          "source_id": "e04sna8"
+        },
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'Zero arch support'",
+          "source_id": "e04snwi"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Mozo",
+        "Birkenstock",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My boyfriend just started his first BOH job as a line cook.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn vriend is net begonnen aan zijn eerste baan als lijnkok."
+        },
+        {
+          "text": "Yes they're expensive but if you're on your feet all day, they make life livable.",
+          "source_id": "e04sna8",
+          "kind": "works",
+          "nl_meaning": "Ja, ze zijn duur, maar als je de hele dag staat maken ze het leven leefbaar."
+        },
+        {
+          "text": "Honestly, you just gotta get use to it.",
+          "source_id": "e04tx2m",
+          "kind": "objection",
+          "nl_meaning": "Eerlijk gezegd moet je er gewoon aan wennen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner koopt voor starter in de keuken: cadeau-/zorgkoper. Bezwaar 'je moet er gewoon aan wennen' weerleggen."
+    }
+  },
+  {
+    "post_id": "s0w362",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender zonder barmatten heeft rug- en voetpijn; zoekt schoenen anders dan Docs-laarzen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Martens",
+          "category": "shoes",
+          "brand_or_product": "Dr. Martens",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zolen 'bulletproof'",
+          "source_id": "hs4l3l6"
+        },
+        {
+          "solution": "Shoes for Crews",
+          "category": "shoes",
+          "brand_or_product": "Shoes for Crews",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Licht, niet als 'horecaschoen'",
+          "source_id": "hs55kkk"
+        },
+        {
+          "solution": "Dr. Scholl's in Docs",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Altijd samen aanbevolen",
+          "source_id": "hs52a4z"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Shoes for Crews",
+        "Dr. Scholl's",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "No bar mats! My back and feet are killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Geen barmatten! Mijn rug en voeten maken me kapot."
+        },
+        {
+          "text": "I also always suggest Docs BUT never without also suggesting some sweet sweet Dr. Scholls inserts.",
+          "source_id": "hs52a4z",
+          "kind": "works",
+          "nl_meaning": "Ik raad altijd Docs aan, maar nooit zonder Dr. Scholl's-zolen."
+        },
+        {
+          "text": "they have a lot of styles that don’t look like “bar/restaurant shoes”",
+          "source_id": "hs55kkk",
+          "kind": "desire",
+          "nl_meaning": "Ze hebben veel stijlen die er niet uitzien als 'horecaschoenen'."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bevestigt: schoen kiezen op stijl, zool erin voor comfort. 'Niet zichtbaar als horecaschoen' is een wens."
+    }
+  },
+  {
+    "post_id": "8hvpv4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender met 10+ uur staan heeft 's avonds pijnlijke voeten; reacties: wissel de zool, niet de schoen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Eigen inlegzolen in goedkope antislipschoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'the insoles are what do it for me'",
+          "source_id": "dyn8ow6"
+        },
+        {
+          "solution": "Dansko slip-ons",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Duur en lastig inlopen, daarna goed",
+          "source_id": "dymvver"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I work 10+ hour shifts standing up the entire time and my feet really hurt at the end of the night",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk diensten van 10+ uur staand en mijn voeten doen 's avonds echt pijn."
+        },
+        {
+          "text": "I feel like I'm way too young to hurt so bad at the end of a night",
+          "source_id": "dymye9v",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik voel me veel te jong om zoveel pijn te hebben aan het eind van de avond."
+        },
+        {
+          "text": "Honestly the insoles are what do it for me. I could be wearing 10 dollar non-slip shoes, but I just trade out the insoles for insoles I get online.",
+          "source_id": "dyn8ow6",
+          "kind": "buying_trigger",
+          "nl_meaning": "Eerlijk gezegd doen de zolen het. Ik kan schoenen van $10 dragen, ik vervang gewoon de zolen door zolen die ik online koop."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Topcitaat voor online zolenverkoop: 'schoenen van $10, zolen online gekocht'. 'Te jong voor deze pijn' = jonge horeca-doelgroep."
+    }
+  },
+  {
+    "post_id": "1ja2zto",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker heeft pijn in verplichte schoenen bij 10-12 uur staan; zoekt goede zool.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers met stalen neus + massage-gelzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'a life saver'",
+          "source_id": "mhibtdj"
+        },
+        {
+          "solution": "Skate-inlegzolen (Vans PopCush, FP)",
+          "category": "otc_insole",
+          "brand_or_product": "Vans",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Nog comfortabeler",
+          "source_id": "mhixah0"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Volcom",
+        "Vans",
+        "FP Insoles"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wouldn't mind working extra hours but my feet are crying!",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik zou best extra uren willen maken, maar mijn voeten huilen!"
+        },
+        {
+          "text": "After 20 yrs you stop feeling your feet all together.",
+          "source_id": "mhifywd",
+          "kind": "impact_on_life",
+          "nl_meaning": "Na 20 jaar voel je je voeten helemaal niet meer."
+        },
+        {
+          "text": "make sure I get insoles for them with the massaging gel and those insoles have been a life saver",
+          "source_id": "mhibtdj",
+          "kind": "works",
+          "nl_meaning": "Ik neem er altijd zolen met massagegel bij; die zolen zijn mijn redding."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Extra uren willen maar voeten huilen' koppelt voetpijn aan inkomen: sterk haakje voor magazijn."
+    }
+  }
+]

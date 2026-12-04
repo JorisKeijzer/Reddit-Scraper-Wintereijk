@@ -1,0 +1,201 @@
+[
+  {
+    "post_id": "1wr20fw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Na 15 jaar Vivobarefoot heeft OP likdoorns op de voorvoet die de podotherapeut moet wegsnijden; gebruikt viltzolen voor demping.",
+      "regions": [
+        "forefoot",
+        "skin"
+      ],
+      "conditions": [
+        "seed corns"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Vivobarefoot (15 jaar)",
+          "category": "barefoot_minimal",
+          "brand_or_product": "Vivobarefoot",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Likdoorns erger",
+          "source_id": "post"
+        },
+        {
+          "solution": "Viltzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Meer demping, minder schuiven",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Vivobarefoot",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Currently I'm using felt insoles inside my existing shoes to provide more cushioning",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Ik gebruik nu viltzolen in mijn schoenen voor meer demping."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Ook barefoot-fans komen bij zolen uit; niche."
+    }
+  },
+  {
+    "post_id": "s1bo9b",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefoot-loper vraagt of maatzolen echt 'oplichterij' zijn; reacties: ze hebben hun plek maar worden te vaak gebruikt.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "custom orthotics are practically a scam",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Maatzolen zijn praktisch oplichterij."
+        },
+        {
+          "text": "A lot of \"science\" is really just marketing, on both sides.",
+          "source_id": "hs75vfw",
+          "kind": "objection",
+          "nl_meaning": "Veel 'wetenschap' is eigenlijk marketing, aan beide kanten."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Vermijd pseudo-wetenschappelijke claims; lezers zien 'science' als marketing."
+    }
+  },
+  {
+    "post_id": "1lmnloe",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "18-jarige in pretparkrestaurant (8-uursdiensten) heeft kloppende platvoeten en rugpijn; budget $150-200, antislip vereist.",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet Green",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'the best'",
+          "source_id": "n08u5n9"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'life-changing' na scheenbeenklachten door zolen",
+          "source_id": "n092jhw"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "Brooks",
+        "Asics",
+        "New Balance",
+        "Hoka",
+        "Sole"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150-200"
+      ],
+      "quotes": [
+        {
+          "text": "my flatass feet throb",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn platte voeten bonzen."
+        },
+        {
+          "text": "look for a firm heel counter, a stable (not super soft) midsole, and a removable insole so you can swap in something better",
+          "source_id": "pa5yhqp",
+          "kind": "works",
+          "nl_meaning": "Zoek een stevige hielkap, een stabiele (niet supersoft) tussenzool en een uitneembare zool om iets beters in te doen."
+        },
+        {
+          "text": "Shoes with a lot of cushion bother my knees and back.",
+          "source_id": "n09fpck",
+          "kind": "fails",
+          "nl_meaning": "Schoenen met veel demping geven me last van knieën en rug."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Starter in horeca: eerste-baan-hoek. Advies 'stabiel, niet supersoft' en 'uitneembare zool om te vervangen' sluit aan."
+    }
+  }
+]

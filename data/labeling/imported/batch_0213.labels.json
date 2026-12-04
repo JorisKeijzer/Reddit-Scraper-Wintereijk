@@ -1,0 +1,196 @@
+[
+  {
+    "post_id": "3k3zu3",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Elektricien legt 20A-groep aan voor serverrack.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "1phnrud",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe huisgenoot wil schoenen uit in huis; blootsvoets klussen geeft voet- en rugpijn. Zoekt binnenschoenen zonder zweet.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock met kurkzool",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Veel aanbevolen",
+          "source_id": "nszzttv"
+        },
+        {
+          "solution": "Haflinger",
+          "category": "shoes",
+          "brand_or_product": "Haflinger",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'mould to your feet'",
+          "source_id": "nt02j8q"
+        },
+        {
+          "solution": "Glerups",
+          "category": "shoes",
+          "brand_or_product": "Glerups",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "6+ jaar mee",
+          "source_id": "nt006jx"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Glerups",
+        "Haflinger",
+        "Hoka",
+        "Crocs",
+        "Oofos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Doing chores barefoot causes me foot and back pain.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Blootsvoets klussen geeft me voet- en rugpijn."
+        },
+        {
+          "text": "I don’t want stinky sweaty slippers",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik wil geen stinkende, zweterige sloffen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Thuissegment; geur/zweet ook bij sloffen een eis."
+    }
+  },
+  {
+    "post_id": "1haun7l",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Verkoopster in een luxe winkel moet door nieuw beleid de hele dag staan; heeft fasciitis en zoekt nette loafers of klompen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": "verkoopster luxe winkel",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Schoenen afwisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Tip die OP gaat proberen",
+          "source_id": "m1blna6"
+        },
+        {
+          "solution": "Doktersbriefje voor werkgever",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Geen optie voor OP",
+          "source_id": "m1bhedl"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My (F) job just announced a new policy where we have to be on our feet all day.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn werk heeft net nieuw beleid aangekondigd: we moeten de hele dag staan."
+        },
+        {
+          "text": "Any recommendations for loafers or clogs that will last a longtime while still being fashionable",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Aanbevelingen voor loafers of klompen die lang meegaan en toch stijlvol zijn?"
+        },
+        {
+          "text": "in the meantime I will do anything to ease the pain",
+          "source_id": "m1bhjiv",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ondertussen doe ik alles om de pijn te verlichten."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode + nieuw staan-beleid = acuut koopmoment. Een zool in een nette schoen is precies de vraag."
+    }
+  }
+]

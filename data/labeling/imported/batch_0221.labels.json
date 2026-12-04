@@ -1,0 +1,187 @@
+[
+  {
+    "post_id": "lakrk0",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Diabeticus met brandende voeten door neuropathie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medisch; geen productgesprek."
+    }
+  },
+  {
+    "post_id": "bvl5pq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Student met brede voeten heeft na 3 maanden Vivobarefoot nog steeds pijnlijke voorvoet en boog.",
+      "regions": [
+        "forefoot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Vivobarefoot",
+          "category": "barefoot_minimal",
+          "brand_or_product": "Vivobarefoot",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Na 3 maanden nog pijn",
+          "source_id": "post"
+        },
+        {
+          "solution": "Metatarsaal pad / dikkere zool",
+          "category": "metatarsal_pad",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Aangeraden",
+          "source_id": "epqbac3"
+        }
+      ],
+      "brands_mentioned": [
+        "Vivobarefoot",
+        "Lems",
+        "Altra",
+        "Nike",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "after 3 months of walking in my Vivos, my feet are still super sore",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Na 3 maanden lopen in mijn Vivo's zijn mijn voeten nog steeds heel pijnlijk."
+        },
+        {
+          "text": "all I want is that wide toe box",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik wil alleen die brede teenbox."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Brede teenbox is de echte wens; zool moet in brede schoenen passen."
+    }
+  },
+  {
+    "post_id": "1g9n41i",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Iemand draagt de hele dag sloffen, die snel slijten; zoekt wasbare sloffen met hoge boogsteun onder $50.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Oofos",
+          "category": "shoes",
+          "brand_or_product": "Oofos",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Goede steun maar zacht materiaal slijt",
+          "source_id": "lt8ehs1"
+        },
+        {
+          "solution": "Inlegzolen in sloffen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'I just put insoles in slippers.'",
+          "source_id": "lt84mad"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Oofos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$50",
+        "$80-150"
+      ],
+      "quotes": [
+        {
+          "text": "They are not BIFL however, since the material is very soft and wear down",
+          "source_id": "lt8ehs1",
+          "kind": "objection",
+          "nl_meaning": "Ze gaan niet levenslang mee, het materiaal is heel zacht en slijt."
+        },
+        {
+          "text": "I just put insoles in slippers.",
+          "source_id": "lt84mad",
+          "kind": "works",
+          "nl_meaning": "Ik doe gewoon inlegzolen in mijn sloffen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zacht = slijt snel; zool die in sloffen past is een extra gebruiksmoment."
+    }
+  }
+]

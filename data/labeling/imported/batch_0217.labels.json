@@ -1,0 +1,299 @@
+[
+  {
+    "post_id": "19aah5p",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Thuiswerker met hoge voetboog krijgt van elke slof pijnlijke voeten.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "high arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "office"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Haflinger",
+          "category": "shoes",
+          "brand_or_product": "Haflinger",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Steunt hoge boog 'beautifully'",
+          "source_id": "kijre6l"
+        },
+        {
+          "solution": "Oofos",
+          "category": "shoes",
+          "brand_or_product": "Oofos",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabel met hoge boog",
+          "source_id": "kijrb0b"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Haflinger",
+        "Oofos",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "every house slipper I’ve tried has ended up with me having aching feet",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Elke slof die ik probeerde gaf me uiteindelijk pijnlijke voeten."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Thuiswerk-segment; zolen in sloffen is een kleine niche."
+    }
+  },
+  {
+    "post_id": "3t49yo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Zuinige koper is goedkope schoenen die na een jaar kapotgaan zat en citeert de 'Vimes boots theory'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Red Wing-laarzen",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Tien jaar als kabelmonteur",
+          "source_id": "cx2zmui"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Clarks",
+        "Red Wing",
+        "Bass",
+        "Cole Haan"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$40-50",
+        "$50-70"
+      ],
+      "quotes": [
+        {
+          "text": "I'm willing to pay more for good shoes if I know they will last, because that is actually the more frugal thing to do.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik betaal graag meer voor goede schoenen als ze lang meegaan; dat is juist zuiniger."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsbezwaar weerleggen met levensduur ('Vimes boots theory'): kosten per maand i.p.v. aanschafprijs."
+    }
+  },
+  {
+    "post_id": "16uwz8f",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Verpleegkundige zoekt sneakers; Brooks 'killed my feet', Hoka ging niet lang mee. Advies: goede inlegzool in elke schoen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "'killed my feet'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Oké, maar ging niet lang mee",
+          "source_id": "post"
+        },
+        {
+          "solution": "Protalus-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Protalus",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Al een tijd tevreden",
+          "source_id": "k2npviy"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Hoka",
+        "Oofos",
+        "Protalus",
+        "New Balance",
+        "Dansko",
+        "On",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Hokas we’re okay but didn’t last me long",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Hoka's waren oké maar gingen niet lang mee."
+        },
+        {
+          "text": "The key is to find a nice expensive insert and then you can wear any crappy shoe comfortably.",
+          "source_id": "k2npviy",
+          "kind": "buying_trigger",
+          "nl_meaning": "De sleutel: vind een goede dure inlegzool, dan kun je elke slechte schoen comfortabel dragen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterk koopargument uit de doelgroep zelf: de zool doet het werk, niet de schoen."
+    }
+  },
+  {
+    "post_id": "qrc7l4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Ambulancemedewerker krijgt zweetvoeten in nieuwe gore-tex laarzen; zoekt sokken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "ambulancemedewerker",
+      "situations": [
+        "work_boots",
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Darn Tough-sokken",
+          "category": "other",
+          "brand_or_product": "Darn Tough",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levenslange garantie, first-responder-korting",
+          "source_id": "hk5ya5e"
+        },
+        {
+          "solution": "Merinowol",
+          "category": "other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Dun maar droog",
+          "source_id": "hk5yqpq"
+        },
+        {
+          "solution": "Tweede paar laarzen en sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Wisselen",
+          "source_id": "hk5zwul"
+        }
+      ],
+      "brands_mentioned": [
+        "Danner",
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "What have y’all used in the field to keep your feet dry from sweat?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Wat gebruiken jullie in het veld tegen zweetvoeten?"
+        },
+        {
+          "text": "Best socks, best warranty (that’s right, lifetime warranty), best customer service.",
+          "source_id": "hk67438",
+          "kind": "buying_trigger",
+          "nl_meaning": "Beste sokken, beste garantie (levenslang), beste klantenservice."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "material",
+      "marketing_insight_nl": "Zweet in dichte werklaarzen bij hulpdiensten; Darn Tough wint met garantie en beroepskorting — kopieerbaar voor de koperzool."
+    }
+  }
+]
