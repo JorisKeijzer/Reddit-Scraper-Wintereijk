@@ -1,0 +1,176 @@
+[
+  {
+    "post_id": "oibu8p",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Arts in opleiding vindt Allbirds te weinig voor een volle werkdag; collega's noemen New Balance, Ultraboost, Hoka, Asics.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Allbirds",
+          "category": "shoes",
+          "brand_or_product": "Allbirds",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet genoeg voor volle werkdag",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'very comfortable and supportive'",
+          "source_id": "h4ufun9"
+        }
+      ],
+      "brands_mentioned": [
+        "Allbirds",
+        "New Balance",
+        "Adidas",
+        "Hoka",
+        "Asics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I feel like I need something better to handle the full work day",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik heb iets beters nodig voor een volle werkdag."
+        },
+        {
+          "text": "Hokas look stupid but are very comfortable and supportive.",
+          "source_id": "h4ufun9",
+          "kind": "objection",
+          "nl_meaning": "Hoka's zien er stom uit maar zijn heel comfortabel en steunend."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uiterlijk is een terugkerend bezwaar bij comfortschoenen; een onzichtbare zool omzeilt dat."
+    }
+  },
+  {
+    "post_id": "gpbhze",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Mythe: ijzerverlies via de voetzolen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen klacht."
+    }
+  },
+  {
+    "post_id": "1234k2k",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster met twee banen heeft al veel inlegzolen geprobeerd en zoekt schoenen zoals verpleegkundigen dragen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi 8 met zolen na voetanalyse",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Duurste ooit maar 'so worth'",
+          "source_id": "jdt7m5c"
+        },
+        {
+          "solution": "Compressiekousen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'every day!'",
+          "source_id": "jdt8tnm"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Mediven"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve tried so many insoles",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb al zoveel inlegzolen geprobeerd."
+        },
+        {
+          "text": "after my first 12 hour shift, my feet didn't hurt",
+          "source_id": "jdtnvxf",
+          "kind": "works",
+          "nl_meaning": "Na mijn eerste dienst van 12 uur deden mijn voeten geen pijn."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Al zoveel zolen geprobeerd' is het wantrouwen dat een advertorial moet doorbreken."
+    }
+  }
+]

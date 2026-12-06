@@ -1,0 +1,197 @@
+[
+  {
+    "post_id": "1mfxs36",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Reumatoloog treuzelt ('dragging her feet').",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match."
+    }
+  },
+  {
+    "post_id": "1wk39k7",
+    "label": {
+      "relevant": true,
+      "language": "nl",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nederlander met platvoeten gebruikt al 15 jaar zooltjes zonder echt effect; constante voet- en kniepijn. Advies: podotherapeut.",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zooltjes (15 jaar)",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'niet echt helpen'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Operatie aan beide voeten",
+          "category": "surgery",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Ervaring van reageerder",
+          "source_id": "pannjgj"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "gebruik al 15 jaar zooltjes, maar ik heb het gevoel dat ze niet echt helpen",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik gebruik al 15 jaar zooltjes maar ze lijken niet echt te helpen."
+        },
+        {
+          "text": "Ik heb constant voetpijn en begin het ook steeds meer in mijn knieën te voelen.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Constant voetpijn en steeds meer in mijn knieën."
+        },
+        {
+          "text": "Een podotherapeut moet je hebben, die zijn hbo opgeleid en BIG geregistreerd.",
+          "source_id": "panmo0e",
+          "kind": "objection",
+          "nl_meaning": "Je moet naar een podotherapeut; die zijn hbo-opgeleid en BIG-geregistreerd."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "NL-markt kijkt naar de podotherapeut als autoriteit; een confectiezool niet als vervanger positioneren."
+    }
+  },
+  {
+    "post_id": "1ns4dst",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouwen met fasciitis delen hun schoenen: Brooks met andere zool, Hoka, Vionic; liefst schoenen die er netter uitzien.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks met vervangen zool",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Werkt",
+          "source_id": "ngjbatw"
+        },
+        {
+          "solution": "PowerStep in Brooks",
+          "category": "otc_insole",
+          "brand_or_product": "PowerStep",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Aanvulling",
+          "source_id": "ngkd6yh"
+        },
+        {
+          "solution": "Vionic voor werk",
+          "category": "shoes",
+          "brand_or_product": "Vionic",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Nette schoen",
+          "source_id": "ngkjtw9"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Oofos",
+        "Hoka",
+        "Vionic",
+        "Aetrex",
+        "Asics",
+        "PowerStep"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Brooks have worked well for me, but I replace the insoles",
+          "source_id": "ngjbatw",
+          "kind": "works",
+          "nl_meaning": "Brooks werken goed voor mij, maar ik vervang de zolen."
+        },
+        {
+          "text": "Bonus points if they look dressier than they are.",
+          "source_id": "ngjbcmb",
+          "kind": "desire",
+          "nl_meaning": "Bonuspunten als ze er netter uitzien dan ze zijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Ook hier: de originele zool eruit, een betere erin. Netter uiterlijk is een wens."
+    }
+  }
+]

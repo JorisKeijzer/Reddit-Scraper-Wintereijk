@@ -1,0 +1,133 @@
+[
+  {
+    "post_id": "14v43jh",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Fysiotherapeuten debatteren over zolen: de waarheid ligt in het midden — bescherming plus krachttraining.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Orthopedische zolen + krachttraining",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Beschermen en versterken",
+          "source_id": "jrbatgf"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The barefoot running/low drop craze caused a lot of injuries. Now it’s swung the other way. The best way is probably in the middle.",
+          "source_id": "jrbdhiw",
+          "kind": "objection",
+          "nl_meaning": "De barefoot-hype gaf veel blessures; nu slaat het door naar de andere kant. Het midden is waarschijnlijk het best."
+        },
+        {
+          "text": "Orthotics are a great way to protect, but you also want to build strength.",
+          "source_id": "jrbatgf",
+          "kind": "works",
+          "nl_meaning": "Zolen zijn een goede manier om te beschermen, maar je wilt ook kracht opbouwen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Professioneel middenstandpunt bruikbaar: 'zool beschermt tijdens je dienst; train je voeten daarnaast'."
+    }
+  },
+  {
+    "post_id": "1e3wprk",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Hardloper krijgt pijn aan buitenkant voet in maximaal gedempte Altra Olympus; anderen: demping leidt uiteindelijk tot pijn.",
+      "regions": [
+        "midfoot",
+        "arch",
+        "ankle"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft",
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Altra Olympus (max demping)",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijn na 2-3 km",
+          "source_id": "post"
+        },
+        {
+          "solution": "Stabielere schoen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn weg",
+          "source_id": "ldatpfa"
+        }
+      ],
+      "brands_mentioned": [
+        "Altra",
+        "Vivobarefoot"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Cushion always eventually leaves me in pain.",
+          "source_id": "ldbbof0",
+          "kind": "fails",
+          "nl_meaning": "Demping bezorgt me uiteindelijk altijd pijn."
+        },
+        {
+          "text": "I've recently trashed two max cushioned styled shoes because of the pain I had in my arches and ankles",
+          "source_id": "ldatpfa",
+          "kind": "fails",
+          "nl_meaning": "Ik heb onlangs twee maximaal gedempte schoenen weggegooid vanwege pijn in mijn bogen en enkels."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nog meer bewijs: maximale demping geeft op termijn pijn; stabiliteit wint."
+    }
+  }
+]

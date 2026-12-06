@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 4 december 2026, op basis van 775 gelabelde threads, waarvan 500 relevant, en 1.002 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 6 december 2026, op basis van 805 gelabelde threads, waarvan 518 relevant, en 1.045 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -15,7 +15,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
    - De prijs naast een gratis werkschoen: *"the insoles are like half the price of the shoes"*. Weerleg dit met de woorden van zuinige kopers: *"Always buy nice stuff that goes between you and the ground"* en *"I consider my boots by far the best investment I make every year."*
    - "Levenslang zolen maakt mijn voeten zwak". Dit bezwaar komt ook van professionals: *"I too also look at orthotics as a temporary \"crutch\" for the foot and ankle."*
 5. **Een realistische belofte.** Lezers prikken door "pijnvrij" heen: *"there is not a shoe in existence that will keep your feet from hurting after 12 hours"*. Beloof "minder pijn aan het eind van je dienst".
-6. **Bewijs van mensen zoals zij.** "Collega's", "verpleegkundigen op mijn afdeling" en "na 15 jaar alles geprobeerd" overtuigen meer dan claims. Een garantie of proefperiode verlaagt het risico. Darn Tough-sokken worden geprezen om hun levenslange garantie: *"Best socks, best warranty (that’s right, lifetime warranty), best customer service."* Hoka krijgt juist kritiek om lastige garantie. Een zuinige koper: *"I'm willing to pay more for good shoes if I know they will last, because that is actually the more frugal thing to do."* Dure "arch support"-winkels gelden als *"generally a scam"*; een eerlijke prijs wint vertrouwen.
+6. **Bewijs van mensen zoals zij.** "Collega's", "verpleegkundigen op mijn afdeling" en "na 15 jaar alles geprobeerd" overtuigen meer dan claims. Een garantie of proefperiode verlaagt het risico. Darn Tough-sokken worden geprezen om hun levenslange garantie: *"Best socks, best warranty (that’s right, lifetime warranty), best customer service."* Hoka krijgt juist kritiek om lastige garantie. Een zuinige koper: *"I'm willing to pay more for good shoes if I know they will last, because that is actually the more frugal thing to do."* Dure "arch support"-winkels gelden als *"generally a scam"*; een eerlijke prijs wint vertrouwen. Een lange proefperiode wordt spontaan geprezen: *"literally who else has a 100 day trial period?!?"* Verpleegkundigen vervangen hun schoenen *"Every 6 months."*; een herinnering of abonnement na 6 maanden sluit daarop aan.
 
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
@@ -29,6 +29,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Bezwaar om te weerleggen:** *"Eight hours on concrete is a different problem than what insoles fix"*. Leg uit dat een stevige zool het zacht-wegzakken oplost.
 
 ### 2. "Je eerste maand op je voeten": starters in retail, horeca en zorg
+- **Sterkste opening:** *"I actually like this job but I dont know how much more pain I can take."* (starter in een winkel met betonvloer). Het bezwaar om te weerleggen: *"My coworkers and friends said it would get better and my feet would get use to it"*.
 - **Haakje:** *"going from 100 steps a day to 15,000 steps a day is killing me"*, *"about a month is average"* en *"The first 3 weeks will always be the worst"*.
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
@@ -61,6 +62,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 *Drie mensen uit de doelgroep zeggen los van elkaar dat de zool het werk doet, niet de schoen.*
 - **Kerncitaat:** *"Honestly the insoles are what do it for me. I could be wearing 10 dollar non-slip shoes, but I just trade out the insoles for insoles I get online."* (bartender).
 - **Bevestiging:** *"The key is to find a nice expensive insert and then you can wear any crappy shoe comfortably."* (verpleegkundige) en *"I also always suggest Docs BUT never without also suggesting some sweet sweet Dr. Scholls inserts."*
+- **Meer bevestiging:** *"Keep your chucks. Buy the insole."* (Target, een maand na de start) en *"Just buy insoles. The shoes dont matter."* (Amazon). Daarmee zeggen nu vijf mensen dit los van elkaar.
 - **Opening:** *"I feel like I'm way too young to hurt so bad at the end of a night"*.
 - **Kopidee:** "Schoenen van €30, voeten die het na 10 uur nog doen: waarom bartenders hun zool vervangen en niet hun schoen."
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.

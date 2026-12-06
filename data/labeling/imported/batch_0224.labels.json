@@ -1,0 +1,171 @@
+[
+  {
+    "post_id": "1lkuffx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Chirurg vraagt of collega's ook voetzwelling hebben; bijna iedereen herkent het en zweert bij compressiesokken.",
+      "regions": [
+        "ankle",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "chirurg",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken (Sockwell)",
+          "category": "compression_socks",
+          "brand_or_product": "Sockwell",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zwelling weg",
+          "source_id": "mzuvy8b"
+        }
+      ],
+      "brands_mentioned": [
+        "Sockwell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Used to get foot and ankle swelling before I started using compression socks",
+          "source_id": "mzuvy8b",
+          "kind": "works",
+          "nl_meaning": "Ik had voet- en enkelzwelling tot ik compressiesokken ging dragen."
+        },
+        {
+          "text": "Intensivist here: happens every shift.",
+          "source_id": "mzutovv",
+          "kind": "pain",
+          "nl_meaning": "IC-arts hier: het gebeurt elke dienst."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Zelfs artsen hebben dikke voeten na een dienst; compressiesokken blijven de meest geprezen aanvulling."
+    }
+  },
+  {
+    "post_id": "g03jb8",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "SARS2-aerosolen over meer dan tien voet.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Valse match ('feet' als afstand)."
+    }
+  },
+  {
+    "post_id": "1p0pol6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Farmaciestudent op stage (9-20 uur zonder pauze) heeft na twee dagen kapotte voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apothekersstagiair",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Maatzolen + compressiesokken",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "'can help any shoe to a certain point'",
+          "source_id": "npkksoc"
+        },
+        {
+          "solution": "Hoka Bondi / Asics Nimbus / Brooks Ghost Max",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Maar elke 6 maanden nieuw paar",
+          "source_id": "npkjtuu"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Asics",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "After two days of doing a 9am to 8pm shift without breaks, my feet are literally killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na twee dagen van 9 tot 8 zonder pauze maken mijn voeten me letterlijk kapot."
+        },
+        {
+          "text": "No shoe solves this.",
+          "source_id": "npkksoc",
+          "kind": "objection",
+          "nl_meaning": "Geen enkele schoen lost dit op."
+        },
+        {
+          "text": "The only issue is youll go through about a pair every 6 months or so",
+          "source_id": "npkjtuu",
+          "kind": "objection",
+          "nl_meaning": "Het enige probleem: je verslijt zo'n paar elke 6 maanden."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Apotheek-stage = eerste-maand + dresscode-hoek. Zachte schoenen slijten in 6 maanden."
+    }
+  }
+]

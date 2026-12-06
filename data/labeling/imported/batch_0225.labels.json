@@ -1,0 +1,350 @@
+[
+  {
+    "post_id": "1y2tuew",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Verpleegkundige draagt al 2 jaar Hoka Bondi; demping is op en extra Dr. Scholl's-laagjes helpen niet. Collega's vervangen elke 6-12 maanden.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Goed als nieuw, na 2 jaar uitgeput",
+          "source_id": "post"
+        },
+        {
+          "solution": "Extra Dr. Scholl's-laagjes",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'doesn't help'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Twee paar afwisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Minder slijtage",
+          "source_id": "19t13vxtdmao3"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Dr. Scholl's",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The cushion and support were great when brand new but now my feet are \\*aching\\* after work",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Demping en steun waren geweldig toen ze nieuw waren, maar nu doen mijn voeten pijn na het werk."
+        },
+        {
+          "text": "I've already gone through a few supplemental layers of Dr. Scholl's and it doesn't help",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb al een paar extra laagjes Dr. Scholl's geprobeerd en het helpt niet."
+        },
+        {
+          "text": "Every 6 months.  They get a lot of miles.",
+          "source_id": "19t16nlj0fqm8",
+          "kind": "buying_trigger",
+          "nl_meaning": "Elke 6 maanden. Ze maken veel kilometers."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vervangritme 6-12 maanden is een kans voor een abonnement of herinneringsmail. Ingezakte demping is weer de klacht."
+    }
+  },
+  {
+    "post_id": "crrbb2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Geneeskundestudent vindt Danskos goed om te staan maar te zwaar om te lopen; vraagt of casual sneakers mogen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "other"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Goed bij staan, te zwaar bij lopen",
+          "source_id": "post"
+        },
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'like a small cloud'",
+          "source_id": "ex9w4vp"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Adidas",
+        "On",
+        "Allbirds",
+        "Cole Haan"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "They are extremely comfortable shoes but they look casual.",
+          "source_id": "ex9xzhj",
+          "kind": "objection",
+          "nl_meaning": "Ze zijn heel comfortabel maar zien er casual uit."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode in de kliniek: comfort vs. net uiterlijk. Zool in nette schoen lost dit op."
+    }
+  },
+  {
+    "post_id": "y9ato9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Arts is warme, zweterige voeten zat en zoekt een ademende maar beschermende schoen voor de OK.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock Birki Air (met gaten)",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'game changer'",
+          "source_id": "it565x0"
+        },
+        {
+          "solution": "Ariat-cowboylaarzen",
+          "category": "shoes",
+          "brand_or_product": "Ariat",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen zweetvoeten",
+          "source_id": "it569gw"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Calzuro",
+        "Ariat",
+        "Dansko",
+        "Vans"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m tired of having hot, sweaty feet..",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben warme, zweterige voeten zat."
+        },
+        {
+          "text": "The Air model with the holes is a game changer",
+          "source_id": "it565x0",
+          "kind": "works",
+          "nl_meaning": "Het Air-model met gaten is een gamechanger."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "material",
+      "marketing_insight_nl": "Zweet in de zorg (gesloten klompen). Koperen toplaag + ventilatie past bij deze vraag."
+    }
+  },
+  {
+    "post_id": "j4o4q0",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Verpleegkundig specialist en kind met verzwikte enkel.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medische casus, geen product."
+    }
+  },
+  {
+    "post_id": "10rjrnx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Zorgassistent in 12-uursdiensten (10k+ stappen) zoekt hulp voor pijnlijke voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "zorgassistent (CNA)",
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Asics",
+          "category": "shoes",
+          "brand_or_product": "Asics",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'game changer', voetpijn bijna weg",
+          "source_id": "j6wm32r"
+        },
+        {
+          "solution": "PowerStep",
+          "category": "otc_insole",
+          "brand_or_product": "PowerStep",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige zool die de podotherapeut aanraadt",
+          "source_id": "j6x4n36"
+        },
+        {
+          "solution": "Timberland PRO met anti-vermoeidheidszool",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "16-uursdiensten, 24k stappen",
+          "source_id": "j6wmieg"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Hoka",
+        "Brooks",
+        "PowerStep",
+        "Adidas",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "i work 12 hours shifts 2 on 2 off",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk diensten van 12 uur, 2 op 2 af."
+        },
+        {
+          "text": "The only inserts we recommend are Powersteps.",
+          "source_id": "j6x4n36",
+          "kind": "works",
+          "nl_meaning": "De enige zolen die wij aanraden zijn PowerSteps."
+        },
+        {
+          "text": "They’ve almost completely stopped my foot pain from standing.",
+          "source_id": "j6wm32r",
+          "kind": "works",
+          "nl_meaning": "Ze hebben mijn voetpijn van het staan bijna helemaal gestopt."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "PowerStep is de door professionals genoemde referentie; positioneer daartegenover (koper, geur, vormvast)."
+    }
+  }
+]

@@ -1,0 +1,363 @@
+[
+  {
+    "post_id": "1planqm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Kok met constante rugpijn geeft $240 uit aan Dansko-klompen en Superfeet Green; reacties: nooit besparen op wat tussen jou en de grond zit.",
+      "regions": [
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko XP 2.0 + Superfeet Green",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Net besteld, $240",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$240"
+      ],
+      "quotes": [
+        {
+          "text": "I hit my limit with the constant back pain and spent a ridiculous amount of money on work shoes.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik had genoeg van de constante rugpijn en gaf een belachelijk bedrag uit aan werkschoenen."
+        },
+        {
+          "text": "When it comes to shoes, and mattresses, spare no expense.",
+          "source_id": "ntr6gea",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bij schoenen en matrassen: bespaar niet."
+        },
+        {
+          "text": "Anything between you and the ground  - beds, shoes, tires - buy the best quality you can afford.",
+          "source_id": "ntr6lio",
+          "kind": "buying_trigger",
+          "nl_meaning": "Alles tussen jou en de grond – bedden, schoenen, banden – koop de beste kwaliteit die je kunt betalen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Mijn grens bereikt' is het koopmoment. Het 'tussen jou en de grond'-argument duikt opnieuw op (107 en 50 upvotes)."
+    }
+  },
+  {
+    "post_id": "133xwh6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Starter in een winkel met betonvloer: na weken doen voeten nog steeds pijn, zelfs op vrije dagen. Collega's zeiden dat het went.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken + inlegzolen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Aangeraden",
+          "source_id": "jibxsy0"
+        },
+        {
+          "solution": "New Balance van schoenwinkel die meet",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "40 jaar retail",
+          "source_id": "jicmmk3"
+        },
+        {
+          "solution": "Schoenen afwisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "2-3 paar rouleren",
+          "source_id": "jicc741"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Adidas",
+        "Skechers",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150"
+      ],
+      "quotes": [
+        {
+          "text": "I just started at a store, concrete floors, on my feet for like 8 hours a day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben net begonnen in een winkel, betonvloer, zo'n 8 uur per dag staan."
+        },
+        {
+          "text": "My coworkers and friends said it would get better and my feet would get use to it",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Collega's en vrienden zeiden dat het beter zou worden en dat mijn voeten zouden wennen."
+        },
+        {
+          "text": "I actually like this job but I dont know how much more pain I can take.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik vind deze baan eigenlijk leuk, maar ik weet niet hoeveel pijn ik nog aankan."
+        },
+        {
+          "text": "you may go through a lot of them before you find one that works",
+          "source_id": "jibxsy0",
+          "kind": "objection",
+          "nl_meaning": "Je verslijt er misschien veel voordat je er een vindt die werkt."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterkste eerste-maand-citaat: 'ik vind de baan leuk, maar weet niet hoeveel pijn ik nog aankan'. Bezwaar 'het went wel' weerleggen."
+    }
+  },
+  {
+    "post_id": "cyi1fm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Target-medewerker met pijnlijke voeten in Chucks; advies: houd je Chucks en koop een zool.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's in bestaande schoenen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'the difference was insane'",
+          "source_id": "eys2rhq"
+        },
+        {
+          "solution": "Skechers memory foam",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "'hurt less'",
+          "source_id": "eysdtbl"
+        }
+      ],
+      "brands_mentioned": [
+        "Converse",
+        "Dr. Scholl's",
+        "Nike",
+        "Adidas",
+        "Skechers",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet are killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten maken me kapot."
+        },
+        {
+          "text": "I put some in my shoes a month after starting and the difference was insane. Keep your chucks. Buy the insole.",
+          "source_id": "eys2rhq",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik deed ze een maand na mijn start in mijn schoenen en het verschil was waanzinnig. Houd je Chucks. Koop de zool."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Keep your chucks. Buy the insole.' – perfecte slogan voor de hoek 'goedkope schoen, goede zool' én de eerste-maand-hoek."
+    }
+  },
+  {
+    "post_id": "o59c7j",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker vindt de veiligheidsschoenen via Zappos vreselijk; Nikes voelen beter. Advies: koop zolen, de schoen maakt niet uit.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zappos-veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "'My feet are on fire'",
+          "source_id": "post"
+        },
+        {
+          "solution": "Inlegzolen in Vans (2 lagen)",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen problemen meer",
+          "source_id": "h2lvvub"
+        },
+        {
+          "solution": "Hoka Bali",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'Best damn money'",
+          "source_id": "h2lxv1l"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Nike",
+        "Reebok",
+        "Vans",
+        "Hoka",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150"
+      ],
+      "quotes": [
+        {
+          "text": "Damn never again with those Zappos shoes. My feet are on fire.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Nooit meer die Zappos-schoenen. Mijn voeten staan in brand."
+        },
+        {
+          "text": "Just buy insoles. The shoes dont matter.",
+          "source_id": "h2lvvub",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop gewoon zolen. De schoenen maken niet uit."
+        },
+        {
+          "text": "Best damn money I've ever spent on shoes. And I'm a cheap ass.",
+          "source_id": "h2lxv1l",
+          "kind": "buying_trigger",
+          "nl_meaning": "Het beste geld dat ik ooit aan schoenen uitgaf. En ik ben een gierigaard."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgeverschoenen falen; 'Just buy insoles. The shoes dont matter.' bevestigt hoek 6."
+    }
+  },
+  {
+    "post_id": "zjza9m",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-medewerkers over 60-urige werkweken en loon.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Arbeidsvoorwaarden, geen voetproduct."
+    }
+  }
+]
