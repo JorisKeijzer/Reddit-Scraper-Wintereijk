@@ -1,0 +1,140 @@
+[
+  {
+    "post_id": "3eiu6u",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Man (bijna 300 lbs) met platvoeten vindt hardlopen te pijnlijk; gelooft niet dat schoenen of zolen helpen.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "overweight",
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "imaging running on burning gravel in socks",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Stel je voor: hardlopen op brandend grind in sokken."
+        },
+        {
+          "text": "no special shoes or inserts can make my feet be any less flat",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Geen speciale schoenen of zolen maken mijn voeten minder plat."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Bezwaar 'zolen veranderen mijn voet niet': klopt — beloof comfort en steun, geen correctie."
+    }
+  },
+  {
+    "post_id": "70hbn5",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bruiden over hun voeten op de trouwdag.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bruiloft."
+    }
+  },
+  {
+    "post_id": "x3d3d5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Fibromyalgiepatiënt heeft extreme brandende pijn in voeten en enkels; anderen herkennen het.",
+      "regions": [
+        "ankle",
+        "whole_foot",
+        "nerve"
+      ],
+      "conditions": [
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Fysiotherapie (kuiten, enkelmobiliteit)",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Looppatroon verbeterd",
+          "source_id": "imoyxnr"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Shoes are the w o r s t",
+          "source_id": "imppbv6",
+          "kind": "pain",
+          "nl_meaning": "Schoenen zijn het ergst."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Medisch segment; niet aanspreken."
+    }
+  }
+]

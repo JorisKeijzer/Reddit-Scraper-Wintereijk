@@ -1,0 +1,199 @@
+[
+  {
+    "post_id": "1mbn6o3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Hypermobiele persoon (hEDS) zoekt schoen met enkelsteun, boogsteun en demping die niet orthopedisch oogt.",
+      "regions": [
+        "ankle",
+        "arch"
+      ],
+      "conditions": [
+        "hEDS",
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking",
+        "sport"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Demping goed, geen enkelsteun",
+          "source_id": "post"
+        },
+        {
+          "solution": "Vionic",
+          "category": "shoes",
+          "brand_or_product": "Vionic",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Casual, net en sportief",
+          "source_id": "n5nj603"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Merrell",
+        "Vionic",
+        "Dr. Martens"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "not a full hiking boot or clunky orthopedic vibe",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Geen volle wandelschoen of logge orthopedische uitstraling."
+        },
+        {
+          "text": "causes double the strain on my joints",
+          "source_id": "n5nhez1",
+          "kind": "fails",
+          "nl_meaning": "(Alles met 'bounce') geeft dubbele belasting op mijn gewrichten."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Ook in medische niches: 'geen orthopedische uitstraling' en 'veren is slecht' — stevig, onzichtbaar."
+    }
+  },
+  {
+    "post_id": "17rpcut",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Koude handen en voeten (biohacking).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Doorbloeding, geen product."
+    }
+  },
+  {
+    "post_id": "1efqlnq",
+    "label": {
+      "relevant": true,
+      "language": "nl",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nederlander glijdt met hiel van slippers af; reacties: slippers zonder voetbed zijn 'een plankje'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "slipping"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Slippers met voetbed/betere pasvorm",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Probleem alleen bij slippers zonder voetbed",
+          "source_id": "lfmz8ya"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Slippers met betere pasvorm",
+          "source_id": "lfms92t",
+          "kind": "works",
+          "nl_meaning": "Slippers met een betere pasvorm."
+        },
+        {
+          "text": "alleen met slippers die totaal geen goed voetbed hebben",
+          "source_id": "lfmz8ya",
+          "kind": "fails",
+          "nl_meaning": "Alleen bij slippers zonder goed voetbed."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "NL-discussie met veel grappen; weinig bruikbaar."
+    }
+  },
+  {
+    "post_id": "1pt7ges",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voetfetisj AMA.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fetisj."
+    }
+  }
+]

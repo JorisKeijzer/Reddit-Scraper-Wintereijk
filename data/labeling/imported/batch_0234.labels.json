@@ -1,0 +1,344 @@
+[
+  {
+    "post_id": "1ff1eh0",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Koksstudent met voetproblemen zoekt keukenschoenen met veel demping.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock-klompen",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "30 jaar in keukens",
+          "source_id": "lmr9m8l"
+        },
+        {
+          "solution": "Crocs voor werk",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Breed, past een zool in, geen pijn na 14 uur",
+          "source_id": "lmrhfl9"
+        },
+        {
+          "solution": "Klompen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Te weinig enkelsteun, artritis in hiel",
+          "source_id": "lmrfyjb"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Birkenstock",
+        "Crocs",
+        "Dansko",
+        "Red Wing",
+        "Boston",
+        "MISE"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I deal with feet problems already (I know, I know), so the more cushion the better.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik heb al voetproblemen, dus hoe meer demping hoe beter."
+        },
+        {
+          "text": "the young guns in my kitchen make fun of my “holeless crocks” all the time, I swear by them.",
+          "source_id": "lmrhfl9",
+          "kind": "objection",
+          "nl_meaning": "De jonkies in mijn keuken lachen me altijd uit om mijn 'Crocs zonder gaten', maar ik zweer erbij."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer het spot-bezwaar van jongere collega's; maak de oplossing onzichtbaar (zool i.p.v. 'oudemensenschoen')."
+    }
+  },
+  {
+    "post_id": "1oyfppm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok in twee keukens: Super Birkis braken binnen een jaar; Hoka Bondi SR zouden na 4 maanden op zijn.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Super Birki",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Binnen een jaar doormidden",
+          "source_id": "post"
+        },
+        {
+          "solution": "KURU Kivi",
+          "category": "shoes",
+          "brand_or_product": "KURU",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Fasciitis beide voeten, 'saved me'",
+          "source_id": "np5kajx"
+        },
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Comfortabel maar na 4 maanden op",
+          "source_id": "np562p4"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "KURU",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "They basically broke in half and I knew it was only a matter of time",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ze braken eigenlijk doormidden."
+        },
+        {
+          "text": "multiple people have said they are cooked 4 months in after regular use",
+          "source_id": "np562p4",
+          "kind": "objection",
+          "nl_meaning": "Meerdere mensen zeggen dat ze na 4 maanden gewoon gebruik op zijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Levensduur van werkschoenen: 4-12 maanden. Een vormvaste zool die langer meegaat is het argument."
+    }
+  },
+  {
+    "post_id": "1ra2ult",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kassamedewerker met pijnlijke voeten; reacties: schoenen afwisselen of losse zolensets wisselen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers + inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "'You WILL hurt' na 8+ uur",
+          "source_id": "o6guwb0"
+        },
+        {
+          "solution": "2-3 paar afwisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Schoenen laten rusten",
+          "source_id": "o6h81u2"
+        },
+        {
+          "solution": "Zolensets wisselen in veiligheidsschoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Goedkoper dan meerdere paar schoenen",
+          "source_id": "o6ha7bq"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$600"
+      ],
+      "quotes": [
+        {
+          "text": "this job is inherently inhumane",
+          "source_id": "o6guwb0",
+          "kind": "impact_on_life",
+          "nl_meaning": "Deze baan is inherent onmenselijk."
+        },
+        {
+          "text": "You can also just swap out insole sets. I have to do this with my steel toes since having more than one set would be over $600 lol",
+          "source_id": "o6ha7bq",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je kunt ook gewoon zolensets wisselen. Dat doe ik met mijn veiligheidsschoenen, want meer dan één paar zou meer dan $600 kosten."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuw productidee: 2-pack zolen om dagelijks te wisselen (laten drogen/herstellen) — goedkoper dan tweede paar veiligheidsschoenen en goed voor geur."
+    }
+  },
+  {
+    "post_id": "tirczi",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Target-orderpicker schept op over productiviteit.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productiviteit, voetpijn alleen terloops."
+    }
+  },
+  {
+    "post_id": "yupplw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-picker na eerste week 12-uursnachten: benen en voeten 'dood'; vraagt hoe hij sterker wordt.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "orderpicker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken + brede schoenen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voor zwellende voeten",
+          "source_id": "iwar4eu"
+        },
+        {
+          "solution": "Voetmassageapparaat en ijswraps",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Aangeraden",
+          "source_id": "iwapbel"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "First week down as a picker and my feet and legs are dying.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Eerste week als picker erop en mijn voeten en benen gaan dood."
+        },
+        {
+          "text": "Get shoes that are wide enough to accommodate your feet as they swell throughout the shift.",
+          "source_id": "iwar4eu",
+          "kind": "works",
+          "nl_meaning": "Neem schoenen die breed genoeg zijn voor je voeten als ze tijdens de dienst opzwellen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste-week-hoek in magazijn. Zwellende voeten: zool mag niet te dik zijn."
+    }
+  }
+]

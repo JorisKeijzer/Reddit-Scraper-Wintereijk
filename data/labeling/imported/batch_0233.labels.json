@@ -1,0 +1,336 @@
+[
+  {
+    "post_id": "1xaalyf",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wintersloffen voor binnen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sloffen, geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1d0ij0f",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw (24) draagt al 15 jaar dezelfde slippers; knieën beginnen pijn te doen; zoekt nette sandalen met boogsteun.",
+      "regions": [
+        "legs_knees_back",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Houdt haar op de been ondanks artritis",
+          "source_id": "l5nhs1m"
+        },
+        {
+          "solution": "Rainbow-slippers met boogsteun",
+          "category": "shoes",
+          "brand_or_product": "Rainbow",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Vier zomers, geen fasciitisklachten",
+          "source_id": "l5oeqfu"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Olukai",
+        "Rainbow",
+        "Oofos",
+        "Chaco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm too young to have this much",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik ben te jong voor zoveel..."
+        },
+        {
+          "text": "provide good arch support (I take long walks every day) and look kind of nice",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Goede boogsteun (ik wandel elke dag lang) en er een beetje leuk uitzien."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Te jong voor deze pijn' komt vaker terug; jonge doelgroep wil steun én stijl."
+    }
+  },
+  {
+    "post_id": "x3g0ms",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Verpleegkundige zoekt opvolger voor Danskos na valpartijen tijdens zwangerschap.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "healthcare_shift",
+        "pregnancy"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Vallen tijdens zwangerschap",
+          "source_id": "post"
+        },
+        {
+          "solution": "Crocs die op Danskos lijken",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Goede boogsteun",
+          "source_id": "impvtet"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Saucony",
+        "Crocs",
+        "Asics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "she became very overwhelmed with all the choices and information thrown at her from salespeople",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ze raakte overweldigd door alle keuzes en informatie van verkopers."
+        },
+        {
+          "text": "I have a pair of crocs at work that look kinda like danskos. No one would know they’re crocs.",
+          "source_id": "impvtet",
+          "kind": "desire",
+          "nl_meaning": "Ik heb Crocs die op Danskos lijken. Niemand ziet dat het Crocs zijn."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Keuzestress bij kopers: een simpele, eenduidige aanbeveling ('één zool voor je werkschoen') verlaagt de drempel."
+    }
+  },
+  {
+    "post_id": "1nv8qls",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Fysiotherapie-assistent in nieuwe baan zit nooit meer; voeten beginnen pijn te doen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks Ghost",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Na een paar paar de juiste gevonden",
+          "source_id": "nh6s0a4"
+        },
+        {
+          "solution": "Altra Escalante",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Brede teenbox",
+          "source_id": "nh75s5n"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$40-80"
+      ],
+      "quotes": [
+        {
+          "text": "Just started a new tech job and i feel like I pretty much never sit down",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Net begonnen in een nieuwe baan en ik zit eigenlijk nooit meer."
+        },
+        {
+          "text": "we as PTs get a 40% discount",
+          "source_id": "nh6q62y",
+          "kind": "buying_trigger",
+          "nl_meaning": "Wij als fysiotherapeuten krijgen 40% korting."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe baan = koopmoment. Brooks geeft fysio's 40% korting: beroepskorting werkt als kanaal."
+    }
+  },
+  {
+    "post_id": "5hea7n",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok staat 6-14 uur per dag; goedkope schoenen slijten snel en geven pijn.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Shoes for Crews (duurder model)",
+          "category": "shoes",
+          "brand_or_product": "Shoes for Crews",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "$119, 'God Damned will you love'",
+          "source_id": "dazjybn"
+        },
+        {
+          "solution": "Mozo",
+          "category": "shoes",
+          "brand_or_product": "Mozo",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meest comfortabele antislip",
+          "source_id": "daziwzt"
+        },
+        {
+          "solution": "Super Birki",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eerste week hel, daarna top",
+          "source_id": "dazi1zg"
+        }
+      ],
+      "brands_mentioned": [
+        "Shoes for Crews",
+        "Mozo",
+        "Birkenstock",
+        "Nike",
+        "Crocs",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$119",
+        "$40"
+      ],
+      "quotes": [
+        {
+          "text": "Cheap shoes wear out quickly and make your feet/legs/back hurt.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Goedkope schoenen slijten snel en geven pijn aan voeten, benen en rug."
+        },
+        {
+          "text": "Always buy good shoes, it's so worth it!!",
+          "source_id": "daziiic",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop altijd goede schoenen, het is het zo waard!"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Duurzaamheid en pijn gaan samen in de klacht."
+    }
+  }
+]

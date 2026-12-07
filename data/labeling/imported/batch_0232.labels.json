@@ -1,0 +1,276 @@
+[
+  {
+    "post_id": "1ncwv7r",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Horecamedewerker (8 jaar, platvoeten) kan na elke dienst amper staan; voeten voelen als lopen op glasscherven.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "flat feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'will prolly change your life'",
+          "source_id": "ndcg43o"
+        },
+        {
+          "solution": "Schoenen van $60-70 + zolen van $30",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Fasciitis geen last meer",
+          "source_id": "ndd75f4"
+        },
+        {
+          "solution": "Red Wing",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "40 jaar zonder klachten",
+          "source_id": "ndcoqaa"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$20",
+        "$60-70",
+        "$30"
+      ],
+      "quotes": [
+        {
+          "text": "by the time i clock out i can barely stand. Where both my feet feel like im walking on shards of glass.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Als ik uitklok kan ik amper staan; mijn voeten voelen alsof ik op glasscherven loop."
+        },
+        {
+          "text": "\"You don't have a $20 pair of shoes job.\"",
+          "source_id": "ndd75f4",
+          "kind": "buying_trigger",
+          "nl_meaning": "'Jij hebt geen baan voor schoenen van $20.'"
+        },
+        {
+          "text": "I pay $60-70 for the shoes, and $30 for the insoles, and my plantar fasciitis doesn't bother me anymore.",
+          "source_id": "ndd75f4",
+          "kind": "works",
+          "nl_meaning": "Ik betaal $60-70 voor schoenen en $30 voor zolen, en mijn fasciitis heeft geen last meer."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterke opening ('glasscherven') en een kant-en-klare kop: 'Jij hebt geen baan voor schoenen van €20.' Middenklasse schoen + zool werkt."
+    }
+  },
+  {
+    "post_id": "1gq2q2w",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kind zoekt koksschoenen voor vader die 16 uur werkte en pijnstillende crème op rug en voeten smeert.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs Bistro",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Licht en verend, maar zool te zacht",
+          "source_id": "lwv2ali"
+        },
+        {
+          "solution": "Red Wing",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'game changer'",
+          "source_id": "lwv1k6f"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "he just worked 16 hours today and after putting pain relief cream on his back and feet",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Hij werkte vandaag 16 uur en na pijnstillende crème op zijn rug en voeten..."
+        },
+        {
+          "text": "The insoles are way too soft and have no support.  They are easy on your feet but hard on your back.",
+          "source_id": "lwwmjtl",
+          "kind": "fails",
+          "nl_meaning": "De zolen zijn veel te zacht zonder steun. Makkelijk voor je voeten, zwaar voor je rug."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeaukoper (kind voor ouder). 'Zacht = makkelijk voor je voeten, zwaar voor je rug' — perfect voor het stevig-mechanisme."
+    }
+  },
+  {
+    "post_id": "1y1z375",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "Keukenmedewerker vindt Shoes for Crews-schoenen pijnlijker dan haar kapotte oude schoenen; reacties noemen het merk een verzekeringstruc.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hospitality",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Shoes for Crews Cater2",
+          "category": "shoes",
+          "brand_or_product": "Shoes for Crews",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijnlijker dan kapotte schoenen",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen",
+          "source_id": "19szdor6d0hpe"
+        }
+      ],
+      "brands_mentioned": [
+        "Shoes for Crews",
+        "Hoka",
+        "Skechers",
+        "New Balance",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "they hurt my feet so badd, my broken shoes were more comfortablr",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ze doen zo'n pijn; mijn kapotte schoenen zaten comfortabeler."
+        },
+        {
+          "text": "Shoes for crews are just overpriced WalMart specials.",
+          "source_id": "19szej9is7vdw",
+          "kind": "objection",
+          "nl_meaning": "Shoes for Crews zijn gewoon te dure Walmart-koopjes."
+        },
+        {
+          "text": "i dont care about spending money on it",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Het maakt me niet uit hoeveel het kost."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgeversschoenen (Shoes for Crews) hebben een slechte naam; een zool erin is de oplossing zonder nieuwe verplichte schoen."
+    }
+  },
+  {
+    "post_id": "195sw9g",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Herensloffen zoals Glerups.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sloffen, geen voetklacht."
+    }
+  }
+]

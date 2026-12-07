@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 6 december 2026, op basis van 805 gelabelde threads, waarvan 518 relevant, en 1.045 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 7 december 2026, op basis van 835 gelabelde threads, waarvan 537 relevant, en 1.083 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -8,7 +8,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 
 1. **Herkenbare opening in de woorden van de klant.** Pijn (176 citaten) en impact op het leven (81) zijn het talrijkst. Begin met een moment, niet met een product: *"by the time I get home I'm waddling from my truck into my house"*.
 2. **De mislukte oplossingen benoemen.** Er zijn 121 citaten over wat níet werkte. De lezer heeft al dingen geprobeerd, en een advertorial die dat erkent, wint vertrouwen. Voorbeelden: *"I'm about 4 brands in and can't find a decent pair"* en *"I even use Power Step insoles and they (my feet) still hurt after several hours"*.
-3. **Een geloofwaardig mechanisme, geen wonder.** Het sterkste mechanisme in de data is **stevig in plaats van zacht**: *"soft squishy soles feel great for an hour"* (47 upvotes) en *"Crocs have really poor arch support, even though they feel cushy as fuck"* en *"found the memory foam products only made it worse"*. Koper hoort hier als **materiaal** bij (tegen geur en voor frisheid), niet als geneesmiddel.
+3. **Een geloofwaardig mechanisme, geen wonder.** Het sterkste mechanisme in de data is **stevig in plaats van zacht**: *"soft squishy soles feel great for an hour"* (47 upvotes) en *"Crocs have really poor arch support, even though they feel cushy as fuck"* en *"found the memory foam products only made it worse"*. Kort gezegd: *"They are easy on your feet but hard on your back."* Koper hoort hier als **materiaal** bij (tegen geur en voor frisheid), niet als geneesmiddel.
 4. **De bezwaren vóór zijn.** Duurzaamheid is daarbij het grootste gat: "ingezakt/versleten" is de vaakste productklacht (40), en koperzolen van de concurrent zakken in twee maanden in. Er zijn 140 bezwaar-citaten. De vaakste:
    - "Past niet in mijn schoen": *"the shoes are too tight to have inserts"*.
    - "Extra spul in mijn schoen": *"My feet get claustrophobic"*.
@@ -65,6 +65,8 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Meer bevestiging:** *"Keep your chucks. Buy the insole."* (Target, een maand na de start) en *"Just buy insoles. The shoes dont matter."* (Amazon). Daarmee zeggen nu vijf mensen dit los van elkaar.
 - **Opening:** *"I feel like I'm way too young to hurt so bad at the end of a night"*.
 - **Kopidee:** "Schoenen van €30, voeten die het na 10 uur nog doen: waarom bartenders hun zool vervangen en niet hun schoen."
+- **Tweede kop:** *"You don't have a $20 pair of shoes job."* Een kok over zijn oplossing: *"I pay $60-70 for the shoes, and $30 for the insoles, and my plantar fasciitis doesn't bother me anymore."*
+- **Aanbodidee, een 2-pack om af te wisselen:** *"You can also just swap out insole sets. I have to do this with my steel toes since having more than one set would be over $600 lol"*. Dagelijks wisselen laat de zolen drogen, wat goed past bij de koper- en frisheidsclaim.
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

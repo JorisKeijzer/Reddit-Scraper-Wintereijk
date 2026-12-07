@@ -1,0 +1,244 @@
+[
+  {
+    "post_id": "1q4hegw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-medewerkers over de gratis zolen bij de Zappos-schoenvergoeding: 'terrible', voelt als plastic; Dr. Scholl's beter en goedkoper.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard",
+        "toe_box_tight",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Gratis Zappos-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'terrible', 'walking on plastic'",
+          "source_id": "nxsz81d"
+        },
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'10 times better and cheaper'",
+          "source_id": "nxsrcvn"
+        },
+        {
+          "solution": "Reebok-veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Te smal, blaren",
+          "source_id": "nxso75a"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Reebok",
+        "Skechers",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Those insoles are terrible!",
+          "source_id": "nxsz81d",
+          "kind": "fails",
+          "nl_meaning": "Die zolen zijn verschrikkelijk!"
+        },
+        {
+          "text": "Dr Scholls are 10 times better and cheaper. Those things feel like you're walking on plastic",
+          "source_id": "nxsrcvn",
+          "kind": "fails",
+          "nl_meaning": "Dr. Scholl's zijn 10 keer beter en goedkoper. Die dingen voelen alsof je op plastic loopt."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gratis werkgeverszolen worden afgekraakt: ruimte voor een betere zool naast de werkgeversvergoeding."
+    }
+  },
+  {
+    "post_id": "wcp9rf",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Dienstnemen met klompvoet.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Militaire keuring."
+    }
+  },
+  {
+    "post_id": "1b03hdx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Beginnende wandelaar met fasciitis krijgt enorme blaren; wil niet stoppen met wandelen.",
+      "regions": [
+        "toes",
+        "heel",
+        "skin"
+      ],
+      "conditions": [
+        "plantar fasciitis",
+        "blisters"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Leukotape",
+          "category": "taping",
+          "brand_or_product": "Leukotape",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Thru-hiking-standaard",
+          "source_id": "ks5da2q"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I don’t want to give up hiking just because of the pain.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik wil niet stoppen met wandelen alleen vanwege de pijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wandelsegment; niet de kern."
+    }
+  },
+  {
+    "post_id": "1px54yq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Disney-bezoeker zoekt leuke sneakers met boogsteun; een stel kocht halverwege nieuwe Hoka's.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Disney zonder 'wanting to die'",
+          "source_id": "nw9tkzh"
+        },
+        {
+          "solution": "New Balance",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'so miserable', halverwege vervangen",
+          "source_id": "nw8s604"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Brooks",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Something cute but with good arch support!!",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Iets schattigs maar met goede boogsteun!"
+        },
+        {
+          "text": "Compression socks with my Hokas are how I can do Disney without wanting to die at the end of the day!",
+          "source_id": "nw9tkzh",
+          "kind": "works",
+          "nl_meaning": "Compressiesokken met mijn Hoka's: zo overleef ik Disney zonder aan het eind van de dag dood te willen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vakantie/pretpark is een aanpalend koopmoment (piekbelasting)."
+    }
+  }
+]
