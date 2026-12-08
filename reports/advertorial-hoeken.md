@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 7 december 2026, op basis van 835 gelabelde threads, waarvan 537 relevant, en 1.083 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 8 december 2026, op basis van 865 gelabelde threads, waarvan 559 relevant, en 1.154 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -15,7 +15,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
    - De prijs naast een gratis werkschoen: *"the insoles are like half the price of the shoes"*. Weerleg dit met de woorden van zuinige kopers: *"Always buy nice stuff that goes between you and the ground"* en *"I consider my boots by far the best investment I make every year."*
    - "Levenslang zolen maakt mijn voeten zwak". Dit bezwaar komt ook van professionals: *"I too also look at orthotics as a temporary \"crutch\" for the foot and ankle."*
 5. **Een realistische belofte.** Lezers prikken door "pijnvrij" heen: *"there is not a shoe in existence that will keep your feet from hurting after 12 hours"*. Beloof "minder pijn aan het eind van je dienst".
-6. **Bewijs van mensen zoals zij.** "Collega's", "verpleegkundigen op mijn afdeling" en "na 15 jaar alles geprobeerd" overtuigen meer dan claims. Een garantie of proefperiode verlaagt het risico. Darn Tough-sokken worden geprezen om hun levenslange garantie: *"Best socks, best warranty (that’s right, lifetime warranty), best customer service."* Hoka krijgt juist kritiek om lastige garantie. Een zuinige koper: *"I'm willing to pay more for good shoes if I know they will last, because that is actually the more frugal thing to do."* Dure "arch support"-winkels gelden als *"generally a scam"*; een eerlijke prijs wint vertrouwen. Een lange proefperiode wordt spontaan geprezen: *"literally who else has a 100 day trial period?!?"* Verpleegkundigen vervangen hun schoenen *"Every 6 months."*; een herinnering of abonnement na 6 maanden sluit daarop aan.
+6. **Bewijs van mensen zoals zij.** "Collega's", "verpleegkundigen op mijn afdeling" en "na 15 jaar alles geprobeerd" overtuigen meer dan claims. Een garantie of proefperiode verlaagt het risico. Darn Tough-sokken worden geprezen om hun levenslange garantie: *"Best socks, best warranty (that’s right, lifetime warranty), best customer service."* Hoka krijgt juist kritiek om lastige garantie. Een zuinige koper: *"I'm willing to pay more for good shoes if I know they will last, because that is actually the more frugal thing to do."* Dure "arch support"-winkels gelden als *"generally a scam"*; een eerlijke prijs wint vertrouwen. Een lange proefperiode wordt spontaan geprezen: *"literally who else has a 100 day trial period?!?"* Verpleegkundigen vervangen hun schoenen *"Every 6 months."*; een herinnering of abonnement na 6 maanden sluit daarop aan. Voor zolen noemt een winkelmedewerker een korter ritme: *"I also change my insoles every three months"*.
 
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
@@ -26,11 +26,13 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Mislukte oplossingen:** zachte memory-foamzolen, gratis veiligheidsschoenen, en *"DO NOT use the insoles they offer the credit for"*.
 - **Mechanisme:** stevig en vormvast, dun genoeg voor werkschoenen. *"They are super thin but are shaped correctly to relieve pain."*
 - **Haakje inkomen:** *"I wouldn't mind working extra hours but my feet are crying!"* (Amazon-magazijn). Pijnlijke voeten kosten overuren.
+- **Gel in een stijve veiligheidsschoen** (Amazon, 331 upvotes): *"i spent fifty dollars of my own money on thick orthopedic gel insoles. Useless. You cannot cushion a shoe that has zero flex."* Kopidee: "Je kunt een schoen zonder flex niet dempen. Je kunt hem wel vormen."
 - **Bezwaar om te weerleggen:** *"Eight hours on concrete is a different problem than what insoles fix"*. Leg uit dat een stevige zool het zacht-wegzakken oplost.
 
 ### 2. "Je eerste maand op je voeten": starters in retail, horeca en zorg
 - **Sterkste opening:** *"I actually like this job but I dont know how much more pain I can take."* (starter in een winkel met betonvloer). Het bezwaar om te weerleggen: *"My coworkers and friends said it would get better and my feet would get use to it"*.
 - **Haakje:** *"going from 100 steps a day to 15,000 steps a day is killing me"*, *"about a month is average"* en *"The first 3 weeks will always be the worst"*.
+- **Zorgopening:** *"The poop and throw up isn’t even my biggest complaint, it’s my feet."* (nieuwe zorgassistent).
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -63,10 +65,11 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Kerncitaat:** *"Honestly the insoles are what do it for me. I could be wearing 10 dollar non-slip shoes, but I just trade out the insoles for insoles I get online."* (bartender).
 - **Bevestiging:** *"The key is to find a nice expensive insert and then you can wear any crappy shoe comfortably."* (verpleegkundige) en *"I also always suggest Docs BUT never without also suggesting some sweet sweet Dr. Scholls inserts."*
 - **Meer bevestiging:** *"Keep your chucks. Buy the insole."* (Target, een maand na de start) en *"Just buy insoles. The shoes dont matter."* (Amazon). Daarmee zeggen nu vijf mensen dit los van elkaar.
+- **Titel uit de data:** *"Buy Insoles!"* (bartender, 184 upvotes), met *"Insoles have gotten better than shoes and last Mitch longer!"* en *"Never buying over priced shoes again."* Over Hoka als stocker: *"They're 150+ per pair and will get destroyed in months working as a stocker. I fell for this trap and am still upset about it."*
 - **Opening:** *"I feel like I'm way too young to hurt so bad at the end of a night"*.
 - **Kopidee:** "Schoenen van €30, voeten die het na 10 uur nog doen: waarom bartenders hun zool vervangen en niet hun schoen."
 - **Tweede kop:** *"You don't have a $20 pair of shoes job."* Een kok over zijn oplossing: *"I pay $60-70 for the shoes, and $30 for the insoles, and my plantar fasciitis doesn't bother me anymore."*
-- **Aanbodidee, een 2-pack om af te wisselen:** *"You can also just swap out insole sets. I have to do this with my steel toes since having more than one set would be over $600 lol"*. Dagelijks wisselen laat de zolen drogen, wat goed past bij de koper- en frisheidsclaim.
+- **Aanbodidee, een 2-pack om af te wisselen:** *"You can also just swap out insole sets. I have to do this with my steel toes since having more than one set would be over $600 lol"*. Dagelijks wisselen laat de zolen drogen, wat goed past bij de koper- en frisheidsclaim. Op 8 december kwamen er drie onafhankelijke bevestigingen bij: *"Pro level: 2 pairs of shoes with insoles, rotate so the foam decompresses between shifts"* (bartender), *"I have a couple inserts I rotate because I only have one pair of work shoes."* (zorgassistent) en *"The foam decompresses."* (Target).
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

@@ -1,0 +1,341 @@
+[
+  {
+    "post_id": "1xu71de",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon FC, eerste maand, 10-uursdiensten op beton: goede inlegzolen hielpen ~30%, kuiten en benen blijven kapot.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": "1 maand",
+      "previous_fixes": [
+        "inlegzolen",
+        "stretchen"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Ongeveer 30% minder voetpijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen (24 upvotes).",
+          "source_id": "19sikl7akarno"
+        },
+        {
+          "solution": "voeten omhoog na de dienst",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Veel pijn is vasculair.",
+          "source_id": "19siqmdxxwhog"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Good insoles helped my feet maybe 30%.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Goede inlegzolen hielpen mijn voeten misschien 30%."
+        },
+        {
+          "text": "by the time I get home I can barely stand long enough to cook.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Als ik thuiskom kan ik nauwelijks lang genoeg staan om te koken."
+        },
+        {
+          "text": "First two weeks I thought I'd quit every night.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "De eerste twee weken dacht ik elke avond dat ik zou stoppen."
+        },
+        {
+          "text": "Try wearing compression socks too",
+          "source_id": "19sikl7akarno",
+          "kind": "works",
+          "nl_meaning": "Probeer ook compressiesokken."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerlijk precedent: zool alleen = ~30%. Bundel zool + (koper)compressiesok is logisch (hoek 5). 'Thuis nauwelijks kunnen koken' = impact-citaat."
+    }
+  },
+  {
+    "post_id": "1synr0j",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Eerste baan als stocker bij Walmart, voeten doen enorm pijn, neemt ibuprofen mee; discussie Hoka vs. goedkope schoen + goede zool.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "stocker",
+      "situations": [
+        "retail",
+        "warehouse_factory"
+      ],
+      "duration": "eerste weken",
+      "previous_fixes": [
+        "ibuprofen"
+      ],
+      "complaints_about_products": [
+        "too_expensive",
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Fans, maar kapot binnen maanden voor $150+.",
+          "source_id": "oivzv1i"
+        },
+        {
+          "solution": "degelijke werkschoen + goede inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Goedkoper alternatief voor Hoka.",
+          "source_id": "oivzv1i"
+        },
+        {
+          "solution": "ibuprofen",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Draagt een fles bij zich.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "Hoka $150+",
+        "$200-300 per jaar aan werkschoenen"
+      ],
+      "quotes": [
+        {
+          "text": "They're 150+ per pair and will get destroyed in months working as a stocker. I fell for this trap and am still upset about it.",
+          "source_id": "oivzv1i",
+          "kind": "fails",
+          "nl_meaning": "Ze kosten 150+ per paar en zijn binnen maanden kapot als stocker. Ik trapte erin en ben er nog steeds boos over."
+        },
+        {
+          "text": "any shoes you'll wear will be destroyed in 4-8 months,",
+          "source_id": "oixtj1v",
+          "kind": "objection",
+          "nl_meaning": "Welke schoenen je ook draagt, ze zijn binnen 4-8 maanden kapot."
+        },
+        {
+          "text": "Hoka or get some really good insoles.",
+          "source_id": "oivphk4",
+          "kind": "works",
+          "nl_meaning": "Hoka, of koop een paar echt goede inlegzolen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hoek 6 opnieuw: dure schoen is een 'trap', goede zool in degelijke schoen is het slimme alternatief. Levensduur 4-8 maanden."
+    }
+  },
+  {
+    "post_id": "4jnsdl",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Frugal: goedkope maar goede werkschoenen voor 8 uur staan; discussie over 'boots theory' en Dansko/Crocs/Keen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko klompen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Stevig, geen padding, maar steun.",
+          "source_id": "d38s92g"
+        },
+        {
+          "solution": "Red Wings voor $300",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "$50-schoenen gaan 6 maanden mee.",
+          "source_id": "d383aeb"
+        },
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gaan eeuwig mee.",
+          "source_id": "d383ja8"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Red Wing",
+        "Crocs",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$300 Red Wings",
+        "$50 schoenen 6 maanden"
+      ],
+      "quotes": [
+        {
+          "text": "I pay $300 for red wings, because $50 shoes last 6 months.",
+          "source_id": "d383aeb",
+          "kind": "objection",
+          "nl_meaning": "Ik betaal $300 voor Red Wings, want schoenen van $50 gaan 6 maanden mee."
+        },
+        {
+          "text": "Pay me now or pay me later. If you're on your feet for 8 hours a day, don't cheep out on shoes!",
+          "source_id": "d389exx",
+          "kind": "buying_trigger",
+          "nl_meaning": "Nu betalen of later betalen. Sta je 8 uur per dag, bespaar dan niet op schoenen!"
+        },
+        {
+          "text": "Another thing about them that seems counter-intuitive is that they have zero padding in",
+          "source_id": "d38s92g",
+          "kind": "works",
+          "nl_meaning": "Wat tegenintuïtief lijkt: ze hebben nul padding."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Pay me now or pay me later' – bruikbare kop. Dansko: 'zero padding' maar werkt = stevig > zacht."
+    }
+  },
+  {
+    "post_id": "1i2vgeo",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Parket beschermen tegen bedpoten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Meubelpoten."
+    }
+  },
+  {
+    "post_id": "1o1fqn6",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Verpleegkundige met gebroken voet moet van manager komen werken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Breuk en managementconflict, geen product- of staanklacht."
+    }
+  }
+]

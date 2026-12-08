@@ -1,0 +1,313 @@
+[
+  {
+    "post_id": "1m8h7qt",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Tomatenplanten van 6 voet hoog.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voet als lengtemaat."
+    }
+  },
+  {
+    "post_id": "1gpwol7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker: voeten voelen elke dienst als marteling; tips Reebok, Protalus, Dr. Scholl's Work.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "diabetes",
+        "wide_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Protalus + Reebok Flexagon + Red Wing-sokken",
+          "category": "otc_insole",
+          "brand_or_product": "Protalus",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Een jaar lang.",
+          "source_id": "lwto0vw"
+        },
+        {
+          "solution": "Dr. Scholl's Work ($13)",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij brede diabetische voeten.",
+          "source_id": "lwtle88"
+        },
+        {
+          "solution": "stock-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "'killing me'.",
+          "source_id": "lwtju3i"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Protalus",
+        "Red Wing",
+        "Dr. Scholl's",
+        "FitVille"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$60 inlegzolen",
+        "$13 Dr. Scholl's"
+      ],
+      "quotes": [
+        {
+          "text": "Feels like im being tortured throughout the day because of the pain lol",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het voelt alsof ik de hele dag gemarteld word door de pijn."
+        },
+        {
+          "text": "the fuck they are, espically for 60 dollar insoles.",
+          "source_id": "lwtknps",
+          "kind": "objection",
+          "nl_meaning": "Echt niet, zeker niet voor inlegzolen van 60 dollar."
+        },
+        {
+          "text": "The stock insoles are killing me though.",
+          "source_id": "lwtju3i",
+          "kind": "fails",
+          "nl_meaning": "De standaardzolen maken me wel kapot."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsbezwaar: $60 voor zolen voelt duur naast $13 Dr. Scholl's. Prijsanker nodig (vs. schoen van $150)."
+    }
+  },
+  {
+    "post_id": "1o8trtm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Eerste dag als picker bij Amazon: na 4 uur voetpijn; inlegzolen van site nog niet binnen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "orderpicker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": "eerste dag",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's PF-zolen voor mannen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Meest comfortabel, ook zonder PF.",
+          "source_id": "njxiz5m"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The job is stupid easy, but yes your feet hurt like hell in the beginning.",
+          "source_id": "njxh3u5",
+          "kind": "pain",
+          "nl_meaning": "Het werk is belachelijk makkelijk, maar ja, in het begin doen je voeten hels pijn."
+        },
+        {
+          "text": "Are there any insoles you recommend? My site provides them when you order your shoes but they haven’t came in so idk how comfortable they’ll be.",
+          "source_id": "njxhmzd",
+          "kind": "buying_trigger",
+          "nl_meaning": "Raden jullie inlegzolen aan? Mijn locatie levert ze bij de schoenen, maar ze zijn nog niet binnen."
+        },
+        {
+          "text": "I tried a few and finally settled on Dr Scholls men’s plantar fasciitis insoles. I don’t have PF, and I’m a woman, but they are the most comfortable for me.",
+          "source_id": "njxiz5m",
+          "kind": "works",
+          "nl_meaning": "Ik probeerde er een paar en koos uiteindelijk de Dr. Scholl's PF-zolen voor mannen. Ik heb geen PF en ben een vrouw, maar ze zitten het fijnst."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kop: 'Makkelijkste baan... als je niet van je voeten houdt'. Eerste-dag-koopmoment."
+    }
+  },
+  {
+    "post_id": "10wk0nz",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Prijs om dak een paar voet te verhogen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voet als lengtemaat."
+    }
+  },
+  {
+    "post_id": "72g6n4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Lerares in opleiding zoekt comfortabele maar professionele damesschoenen zonder blaren.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "docent in opleiding",
+      "situations": [
+        "teaching"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat",
+        "squeaky"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Clarks/Dansko/Mephisto",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "$100-150.",
+          "source_id": "dnict83"
+        },
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Fijn, maar zweten en piepen.",
+          "source_id": "dnie48q"
+        }
+      ],
+      "brands_mentioned": [
+        "Clarks",
+        "Dansko",
+        "Mephisto",
+        "Crocs",
+        "Birkenstock",
+        "Börn"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I desperately need shoes that are comfortable and won’t blister my feet beyond repair, but will still be professional looking enough",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik heb dringend schoenen nodig die comfortabel zijn en mijn voeten niet kapot laten blaren, maar er toch professioneel uitzien."
+        },
+        {
+          "text": "You spend 30% of your life in bed. Probably another 30% or more in shoes. Dont skimp on either.",
+          "source_id": "dnib34j",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je brengt 30% van je leven in bed door en waarschijnlijk 30% of meer in schoenen. Bespaar op geen van beide."
+        },
+        {
+          "text": "I bought some but my feet sweat more in them and wind up making that squeaking sound lol",
+          "source_id": "dnie48q",
+          "kind": "fails",
+          "nl_meaning": "Ik kocht ze, maar mijn voeten zweten er meer in en ze gaan piepen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode-hoek (4): professioneel + comfortabel. '30% van je leven in schoenen' = bruikbare vergelijking. Zweet en piepen = koper/frisheidshoek."
+    }
+  }
+]

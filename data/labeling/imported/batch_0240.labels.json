@@ -1,0 +1,226 @@
+[
+  {
+    "post_id": "1y5dzrn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker droeg stiekem een maand tennisschoenen zonder pijn; terug op veiligheidsschoenen is de pijn terug.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gewone tennisschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Een maand zonder voetpijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Puma suede veiligheidsschoen met inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voelt als gewone sneaker.",
+          "source_id": "19t6jmo1ln72b"
+        },
+        {
+          "solution": "goedkope Walmart-veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duizend keer beter dan de Amazon-schoenen.",
+          "source_id": "19t6i9p546s90"
+        }
+      ],
+      "brands_mentioned": [
+        "Puma",
+        "Walmart"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Felt like I was walking on clouds and the words foot pain were non existent.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Het voelde alsof ik op wolken liep; voetpijn bestond niet."
+        },
+        {
+          "text": "The Puma suedes with insoles are like wearing any other low top tennis shoe.",
+          "source_id": "19t6jmo1ln72b",
+          "kind": "works",
+          "nl_meaning": "De Puma suedes met inlegzolen voelen als elke andere lage sneaker."
+        },
+        {
+          "text": "I finally bought a cheap pair of Walmart safety shoes and they’re a thousand times better but the damage is done",
+          "source_id": "19t6i9p546s90",
+          "kind": "works",
+          "nl_meaning": "Ik kocht eindelijk goedkope veiligheidsschoenen bij Walmart, duizend keer beter, maar de schade is al gedaan."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Lopen op wolken' is het gewenste gevoel. Veiligheidsschoen + zool = sneakergevoel."
+    }
+  },
+  {
+    "post_id": "1vz3grk",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Collega wast blote voeten in wasbak.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hygiëne-anekdote."
+    }
+  },
+  {
+    "post_id": "14y93lg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Walmart-medewerkster met blauwe plekken, spierpijn en vooral extreme voetpijn vraagt welke schoenen vrouwen dragen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Walmart-medewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "schoenen van $200 elke 6 maanden + goede inserts",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'So worth it'.",
+          "source_id": "jrs92dm"
+        },
+        {
+          "solution": "maatwerkzool via voetarts (verzekering)",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Niet meer mank naar huis.",
+          "source_id": "jrreast"
+        },
+        {
+          "solution": "Dr. Scholl's (meetmachine)",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Pijn direct veel minder.",
+          "source_id": "jrrkqg1"
+        },
+        {
+          "solution": "Brooks",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Werkte een dag.",
+          "source_id": "jrsegc5"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Skechers",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$200 schoenen elke 6 maanden"
+      ],
+      "quotes": [
+        {
+          "text": "I have bruises all over me and my muscles and back are super sore, but the foot pain is on a whole other level.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik zit onder de blauwe plekken en mijn spieren en rug zijn beurs, maar de voetpijn is van een heel ander niveau."
+        },
+        {
+          "text": "Good shoes and good inserts are worth the money. That few hundred dollars will save your life.",
+          "source_id": "jrs92dm",
+          "kind": "works",
+          "nl_meaning": "Goede schoenen en goede inlegzolen zijn het geld waard. Die paar honderd dollar redden je leven."
+        },
+        {
+          "text": "The Dr scholls machine fixed my feet pain immediately.",
+          "source_id": "jrrkqg1",
+          "kind": "works",
+          "nl_meaning": "De Dr. Scholl's-machine loste mijn voetpijn meteen op."
+        },
+        {
+          "text": "I used to limp as i went home every day. Not anymore.",
+          "source_id": "jrreast",
+          "kind": "impact_on_life",
+          "nl_meaning": "Vroeger liep ik elke dag mank naar huis. Nu niet meer."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Voetpijn op een heel ander niveau' dan spierpijn. Vervangritme 6 maanden opnieuw genoemd."
+    }
+  }
+]

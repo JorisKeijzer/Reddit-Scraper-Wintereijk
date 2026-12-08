@@ -1,0 +1,184 @@
+[
+  {
+    "post_id": "x9sxur",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Reisverslag Jordanië.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Reizen, geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1xukoja",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker, 3 jaar, 10,5-uursdiensten: verplichte composite-toe veiligheidsschoenen (Reebok, Timberland PRO, Skechers via Zappos) zijn 'stenen'; $50 aan gel-inlegzolen was nutteloos; nu chronische fasciitis plantaris.",
+      "regions": [
+        "heel",
+        "toes",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "orderpicker Amazon",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "standing_work"
+      ],
+      "duration": "3 jaar",
+      "previous_fixes": [
+        "gel-inlegzolen",
+        "drie merken veiligheidsschoenen"
+      ],
+      "complaints_about_products": [
+        "too_hard",
+        "toe_box_tight",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [
+        "veiligheidsschoen die flexibel is en niet drukt",
+        "zonder pijn naar de auto lopen"
+      ],
+      "solutions": [
+        {
+          "solution": "orthopedische gel-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Werkt niet in een schoen zonder flex.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Zappos-veiligheidsschoenen (Reebok, Timberland PRO, Skechers)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Stijf, zwaar, tenen stoten tegen de kap.",
+          "source_id": "post"
+        },
+        {
+          "solution": "gel-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "'garbage for support' volgens collega.",
+          "source_id": "19sjlm7czkvb8"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Timberland PRO",
+        "Skechers",
+        "Zappos",
+        "Carhartt",
+        "Volcom",
+        "DC"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$50 gel-inlegzolen"
+      ],
+      "quotes": [
+        {
+          "text": "They feel like someone took a meat tenderizer to my heels and ground my small toes into broken glass.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het voelt alsof iemand met een vleeshamer op mijn hielen sloeg en mijn kleine tenen in glasscherven maalde."
+        },
+        {
+          "text": "i spent fifty dollars of my own money on thick orthopedic gel insoles. Useless. You cannot cushion a shoe that has zero flex.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik gaf vijftig dollar uit eigen zak uit aan dikke orthopedische gelzolen. Nutteloos. Je kunt een schoen zonder flex niet dempen."
+        },
+        {
+          "text": "They are bricks. Rigid, heavy plastic boxes strapped to your feet on unyielding concrete.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Het zijn bakstenen. Stijve, zware plastic dozen aan je voeten op onverzettelijk beton."
+        },
+        {
+          "text": "But I have developed chronic plantar fasciitis that makes walking to my car at 5 AM pure AGONY.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Maar ik heb chronische fasciitis plantaris gekregen; om 5 uur 's ochtends naar mijn auto lopen is pure marteling."
+        },
+        {
+          "text": "Also don't buy gel insoles, they are garbage for support.",
+          "source_id": "19sjlm7czkvb8",
+          "kind": "fails",
+          "nl_meaning": "Koop ook geen gelzolen, die zijn waardeloos qua steun."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Zeer sterke rant (331 upvotes): gel bewijst opnieuw te falen. 'Je kunt een schoen zonder flex niet dempen' – een stevige vormende zool i.p.v. demping is het antwoord. Hoek 1 (beton) + gratis werkgeversschoen."
+    }
+  },
+  {
+    "post_id": "1xhn72e",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Grap van trainer over chauffeurs die voeten in wasbak wassen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkplekconflict."
+    }
+  }
+]

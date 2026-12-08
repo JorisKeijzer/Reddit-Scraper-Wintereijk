@@ -1,0 +1,518 @@
+[
+  {
+    "post_id": "w03u9r",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe CNA (zorgassistent): voeten doen meer pijn dan de poep en het braaksel; vraagt om schoenen, inserts, stretches.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "CNA",
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": "net begonnen",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken (Sockwell)",
+          "category": "compression_socks",
+          "brand_or_product": "Sockwell",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duurder maar beter dan nylon.",
+          "source_id": "igcdg0m"
+        },
+        {
+          "solution": "Hoka/Brooks afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Elke dag ander paar.",
+          "source_id": "igc5wwn"
+        },
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "16+ uursdiensten zonder klachten.",
+          "source_id": "igc9c33"
+        },
+        {
+          "solution": "inserts roteren in één paar werkschoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Alternatief voor tweede dure schoen.",
+          "source_id": "igchq7g"
+        }
+      ],
+      "brands_mentioned": [
+        "Sockwell",
+        "Hoka",
+        "Brooks",
+        "On",
+        "Crocs",
+        "Puma",
+        "Hey Dude"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The poop and throw up isn’t even my biggest complaint, it’s my feet.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "De poep en het braaksel zijn niet eens mijn grootste klacht, dat zijn mijn voeten."
+        },
+        {
+          "text": "I have a couple inserts I rotate because I only have one pair of work shoes.",
+          "source_id": "igchq7g",
+          "kind": "desire",
+          "nl_meaning": "Ik heb een paar inlegzolen die ik afwissel, omdat ik maar één paar werkschoenen heb."
+        },
+        {
+          "text": "Compression socks for sure.",
+          "source_id": "igcdg0m",
+          "kind": "works",
+          "nl_meaning": "Compressiesokken, zeker weten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prachtige opening voor de zorg: 'poep en braaksel zijn niet mijn grootste klacht'. Tweede bevestiging voor 2-pack zolen roteren."
+    }
+  },
+  {
+    "post_id": "1mvohtx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok met zeer platte voeten twijfelt tussen Crocs-klompen; Dr. Scholl's Work 'okay'. Ervaringen: Bistro's na 1,5 jaar zonder steun.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet",
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "arch_too_low"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's Work",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "'okay'.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Crocs Bistro",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Na 1,5 jaar zero arch support, vernielt de voeten.",
+          "source_id": "n9rn0yk"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have super flat feet and my heels tend to take a beating after a long day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb superplatte voeten en mijn hielen krijgen het zwaar na een lange dag."
+        },
+        {
+          "text": "I really enjoyed them at first but at this point they are destroying my feet. They have zero arch support",
+          "source_id": "n9rn0yk",
+          "kind": "fails",
+          "nl_meaning": "In het begin vond ik ze heerlijk, maar nu vernielen ze mijn voeten. Ze hebben nul boogsteun."
+        },
+        {
+          "text": "Yes. I had it and it went away on its own, but I guarantee it was from the Crocs.",
+          "source_id": "n9sweu7",
+          "kind": "fails",
+          "nl_meaning": "Ja. Ik had het en het ging vanzelf over, maar ik weet zeker dat het van de Crocs kwam."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Crocs Bistro opnieuw als 'eerst heerlijk, daarna vernield'. Zool in klomp als oplossing."
+    }
+  },
+  {
+    "post_id": "oe8p6l",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster met fasciitis plantaris sinds terugkeer in de bediening; orthesen van podotherapeut helpen, zoekt stevige schoen.",
+      "regions": [
+        "heel",
+        "forefoot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality"
+      ],
+      "duration": "1 maand",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthesen van podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpen, maar nog meer steun nodig.",
+          "source_id": "post"
+        },
+        {
+          "solution": "bevroren waterfles rollen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'100% worked'.",
+          "source_id": "h44vym6"
+        },
+        {
+          "solution": "kuitstretch op traptrede",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Tot de pijn weg is.",
+          "source_id": "h455805"
+        },
+        {
+          "solution": "PF-sokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'amazing'.",
+          "source_id": "h44xe6b"
+        },
+        {
+          "solution": "maatwerkzolen + Keen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij pijn in de voorvoet.",
+          "source_id": "h456kpg"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "New Balance",
+        "Dansko",
+        "Keen",
+        "Merrell",
+        "kybun"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Podiatrist gave me orthotics which are helping but I still think I need more support from a sturdy, comfortable shoe.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "De podotherapeut gaf me steunzolen die helpen, maar ik denk dat ik nog meer steun nodig heb van een stevige, comfortabele schoen."
+        },
+        {
+          "text": "Freeze a water bottle full of water ( disposable plastic type) and roll it under your foot while frozen. It 100% worked for me.",
+          "source_id": "h44vym6",
+          "kind": "works",
+          "nl_meaning": "Vries een fles water in en rol die onder je voet. Werkte 100% voor mij."
+        },
+        {
+          "text": "I had it so bad the first time I missed like five days of work.",
+          "source_id": "h451b3k",
+          "kind": "impact_on_life",
+          "nl_meaning": "De eerste keer was het zo erg dat ik vijf dagen werk miste."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Terugkeer in de bediening = koopmoment. Vijf werkdagen gemist = impact."
+    }
+  },
+  {
+    "post_id": "vf9vf9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Retailmedewerker: voeten 'on fire' tijdens dienst; tips over schoenen, gel- en Aetrex-zolen, zolen elke 3 maanden vervangen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "winkelmedewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gelzolen en gel-hielkussens",
+          "category": "heel_cup_gel_pad",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Foam zakt in.",
+          "source_id": "icuoou4"
+        },
+        {
+          "solution": "Aetrex",
+          "category": "otc_insole",
+          "brand_or_product": "Aetrex",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voeten nooit meer pijn na dienst.",
+          "source_id": "icuktl7"
+        },
+        {
+          "solution": "Hoka One One",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'World of difference'.",
+          "source_id": "icul4px"
+        },
+        {
+          "solution": "compressiesokken + zolen elke 3 maanden vervangen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Tegen vermoeidheid.",
+          "source_id": "icunlq5"
+        }
+      ],
+      "brands_mentioned": [
+        "Trespass",
+        "Skechers",
+        "Hoka",
+        "Aetrex",
+        "Fila"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My shifts would go a lot better if my feet weren’t on fire the whole time.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn diensten zouden veel beter gaan als mijn voeten niet de hele tijd in brand stonden."
+        },
+        {
+          "text": "Don’t bother with foam ones cause they just sink after your weight has been on them for a while.",
+          "source_id": "icuoou4",
+          "kind": "fails",
+          "nl_meaning": "Doe geen moeite met schuimzolen, die zakken gewoon in na een tijdje onder je gewicht."
+        },
+        {
+          "text": "I am loyal to my Aetrex insoles! My feet never hurt after a long shift.",
+          "source_id": "icuktl7",
+          "kind": "works",
+          "nl_meaning": "Ik zweer bij mijn Aetrex-zolen! Mijn voeten doen nooit pijn na een lange dienst."
+        },
+        {
+          "text": "I also change my insoles every three months because I'm on my feet 7-8 hours a day, five da",
+          "source_id": "icunlq5",
+          "kind": "desire",
+          "nl_meaning": "Ik vervang mijn inlegzolen ook elke drie maanden omdat ik 7-8 uur per dag sta, vijf dagen per week."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vervangritme zolen: elke 3 maanden. Abonnement-idee krijgt een concreet interval. Foam zakt in = vormvastheid als belofte."
+    }
+  },
+  {
+    "post_id": "1wsvq92",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Super Target-medewerker loopt 13-19 km per dienst; vraagt comfortabelste schoenen. Tips: roteren, ~8 maanden levensduur, compressiesokken.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Target-medewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "ASICS/Hoka roteren",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Foam herstelt bij afwisselen.",
+          "source_id": "pcoz0mf"
+        },
+        {
+          "solution": "Brooks/Hoka/Asics, vervangen na ~8 maanden",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Kostbaar.",
+          "source_id": "pcoyj31"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Helpen altijd.",
+          "source_id": "pcru59t"
+        }
+      ],
+      "brands_mentioned": [
+        "ASICS",
+        "Hoka",
+        "Brooks",
+        "Skechers",
+        "Dr. Martens"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Make sure you never wear the same pair two days in a row, rotate them each day. The foam decompresses.",
+          "source_id": "pcoz0mf",
+          "kind": "desire",
+          "nl_meaning": "Draag nooit twee dagen achter elkaar hetzelfde paar, wissel elke dag. Het schuim herstelt."
+        },
+        {
+          "text": "They are costly and I find at about 8 months of use I'm ready",
+          "source_id": "pcoyj31",
+          "kind": "objection",
+          "nl_meaning": "Ze zijn duur en na zo'n 8 maanden ben ik toe aan nieuwe."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Derde bron vandaag voor dagelijks roteren. 2-pack zool is goedkoper dan 2 paar Hoka's."
+    }
+  },
+  {
+    "post_id": "18hjgin",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Costco-foto 'from the feet up'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Mode/meme."
+    }
+  }
+]

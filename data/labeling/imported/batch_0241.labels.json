@@ -1,0 +1,319 @@
+[
+  {
+    "post_id": "vkrrk3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe kassamedewerker zoekt schoenen tegen voetpijn; Dr. Scholl's al geprobeerd en afgewezen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kassamedewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "Dr. Scholl's"
+      ],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "'fuckin ass'.",
+          "source_id": "post"
+        },
+        {
+          "solution": "New Balance met inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "idqypi8"
+        },
+        {
+          "solution": "Hoka Bondi 7",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "idr0ml0"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Hoka",
+        "New Balance",
+        "Nike",
+        "Skechers",
+        "Vans"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Shoes are one of the most important pieces of equipment that you carry with you each day, and after becoming a cashier, I've just now realized that.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Schoenen zijn een van de belangrijkste uitrustingsstukken die je elke dag bij je hebt; dat besef ik pas sinds ik kassamedewerker ben."
+        },
+        {
+          "text": "And no, I'm not getting Dr. Scholl's. I've already tried them and they're fuckin ass.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "En nee, ik koop geen Dr. Scholl's. Al geprobeerd en ze zijn waardeloos."
+        },
+        {
+          "text": "New Balance with insoles",
+          "source_id": "idqypi8",
+          "kind": "works",
+          "nl_meaning": "New Balance met inlegzolen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dr. Scholl's polariseert: deel zweert erbij, deel noemt ze waardeloos. Positioneer als 'niet de drogisterijzool'. 'Schoenen als uitrusting' is een bruikbaar frame."
+    }
+  },
+  {
+    "post_id": "16qpfm4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Kassamedewerker, eerste maand, fasciitis plantaris en platvoeten: converse en memory-foam schoenen helpen niet.",
+      "regions": [
+        "heel",
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kassamedewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": "1 maand werk",
+      "previous_fixes": [
+        "Converse",
+        "memory-foam loopschoenen"
+      ],
+      "complaints_about_products": [
+        "too_soft",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "memory-foam schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Nog steeds veel pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen (28 upvotes).",
+          "source_id": "k1yk823"
+        },
+        {
+          "solution": "schoenen wisselen in de lunchpauze + dure inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "k1ykw6b"
+        },
+        {
+          "solution": "harde plastic steunzolen in Hoka's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gewicht niet alleen op bal en hiel.",
+          "source_id": "k1zctl9"
+        },
+        {
+          "solution": "anti-vermoeidheidsmat",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "'barely tolerable'.",
+          "source_id": "k1yle9r"
+        }
+      ],
+      "brands_mentioned": [
+        "Converse",
+        "Superfeet",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve been working as a cashier officially for a month and jesus, I’m in so much pain!",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk nu officieel een maand als kassamedewerker en jezus, wat heb ik een pijn!"
+        },
+        {
+          "text": "Not the cheap ones, the expensive ones that actually work.",
+          "source_id": "k1ykw6b",
+          "kind": "works",
+          "nl_meaning": "Niet de goedkope, de dure die echt werken."
+        },
+        {
+          "text": "I also have some arch support inserts made of hard plastic, so I'm not putting all my weight on the ball of my foot and my heels.",
+          "source_id": "k1zctl9",
+          "kind": "works",
+          "nl_meaning": "Ik heb ook steunzolen van hard plastic, zodat niet al mijn gewicht op mijn voorvoet en hielen staat."
+        },
+        {
+          "text": "Superfeet",
+          "source_id": "k1yk823",
+          "kind": "works",
+          "nl_meaning": "Superfeet."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste-maand-hoek opnieuw. Memory foam faalt; harde steun werkt. Schoen wisselen halverwege de dienst als tip."
+    }
+  },
+  {
+    "post_id": "13gqsm4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Bartender luisterde eindelijk naar advies en kocht inlegzolen: na 2 diensten 'game changer' voor voet-, been- en rugklachten.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'awesome' na 2 diensten.",
+          "source_id": "jk1b2c7"
+        },
+        {
+          "solution": "Superfeet via podotherapeut",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gaan langer mee dan schoenen; geen dure schoenen meer.",
+          "source_id": "jk1akv9"
+        },
+        {
+          "solution": "2 paar schoenen met zolen afwisselen + wollen sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Foam herstelt tussen diensten.",
+          "source_id": "jk24cpm"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "Dr. Scholl's",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've worn them for 2 shifts now and it's absolutely a game changer.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Ik draag ze nu twee diensten en het is echt een gamechanger."
+        },
+        {
+          "text": "Insoles have gotten better than shoes and last Mitch longer!",
+          "source_id": "jk1akv9",
+          "kind": "works",
+          "nl_meaning": "Inlegzolen zijn beter geworden dan schoenen en gaan veel langer mee!"
+        },
+        {
+          "text": "Never buying over priced shoes again.",
+          "source_id": "jk1akv9",
+          "kind": "works",
+          "nl_meaning": "Nooit meer te dure schoenen kopen."
+        },
+        {
+          "text": "Pro level: 2 pairs of shoes with insoles, rotate so the foam decompresses between shifts, and use lightweight wool running socks (don’t smell, don’t chafe when wet).",
+          "source_id": "jk24cpm",
+          "kind": "desire",
+          "nl_meaning": "Pro-niveau: twee paar schoenen met zolen, afwisselen zodat het schuim herstelt tussen diensten, en lichte wollen hardloopsokken (stinken niet, schuren niet als ze nat zijn)."
+        },
+        {
+          "text": "Correct shoes only go so far.",
+          "source_id": "jk1c824",
+          "kind": "objection",
+          "nl_meaning": "Goede schoenen helpen maar tot op zekere hoogte."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Titel 'Buy Insoles!' (184 upvotes) is een kant-en-klare kop. Bevestigt hoek 6 (zool > schoen) en het 2-pack-wisselidee; geur-argument bij afwisselen."
+    }
+  }
+]

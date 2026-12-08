@@ -1,0 +1,329 @@
+[
+  {
+    "post_id": "15y7fch",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Voormalig bezorger (zittend werk) begint als kassamedewerker bij Walmart; voeten kapot.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kassamedewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft",
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "memory-foam inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Na een paar uur papperig, geen steun meer.",
+          "source_id": "jxa1w5e"
+        },
+        {
+          "solution": "Dr. Scholl's Work",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'done wonders'.",
+          "source_id": "jxa1w5e"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Één fan, één die ze haatte.",
+          "source_id": "jxaatu0"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Hoka",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've never had a good experience with memory foam inserts. They get mushy after a couple hours and provide zero cushion or support after that time.",
+          "source_id": "jxa1w5e",
+          "kind": "fails",
+          "nl_meaning": "Nooit goede ervaring met memory-foam zolen. Na een paar uur worden ze papperig en geven ze geen demping of steun meer."
+        },
+        {
+          "text": "The Dr Scholl's \"Work\" inserts have done wonders for me.",
+          "source_id": "jxa1w5e",
+          "kind": "works",
+          "nl_meaning": "De Dr. Scholl's 'Work'-zolen deden wonderen voor mij."
+        },
+        {
+          "text": "It starts off like that then u get used to it then the next part that starts to hurt is your legs",
+          "source_id": "jxa9sve",
+          "kind": "objection",
+          "nl_meaning": "Eerst is het zo, dan went het, en dan gaan je benen pijn doen."
+        },
+        {
+          "text": "I bought some Hokas, horribly disliked them. Reallllly wish I could've tried them on first",
+          "source_id": "jxbvbfj",
+          "kind": "fails",
+          "nl_meaning": "Ik kocht Hoka's en vond ze verschrikkelijk. Had ze echt eerst willen passen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Mushy after a couple hours' – memory foam faalt binnen de dienst, niet pas na maanden. Overstap zittend → staand werk als koopmoment. Spijt zonder passen → proefperiode."
+    }
+  },
+  {
+    "post_id": "1v5un0d",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-medewerker draagt geen veiligheidsschoenen meer vanwege voetpijn; collega's waarschuwen voor ontslag en verwondingen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Air Max i.p.v. veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voeten 'couldn't take that' meer.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike Air Max"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet couldn't take that shit no more y'all boys",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten konden die troep niet meer aan."
+        },
+        {
+          "text": "Nope, not worth the termination or possible loss of toes.",
+          "source_id": "ozlswkb",
+          "kind": "objection",
+          "nl_meaning": "Nee, niet het ontslag of mogelijk verlies van tenen waard."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Mensen riskeren ontslag om van de veiligheidsschoen af te komen. Zool die de verplichte schoen draaglijk maakt = groot verlangen."
+    }
+  },
+  {
+    "post_id": "1x37jcb",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker met zeer brede voeten en platvoeten zoekt vrijstelling van veiligheidsschoenen; tips: metatarsale beschermers, accommodatie via arts.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet",
+        "wide_feet"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "accommodatie via podotherapeut, metatarsale beschermers over sneakers",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen veiligheidsschoenen meer nodig.",
+          "source_id": "pf8hqbc"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have really really wide feet (I’ve tried literally everything trust me) and flat feet, so my own shoes would make my days a lot b",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb echt heel brede voeten (ik heb echt alles geprobeerd) en platvoeten, dus met mijn eigen schoenen zouden mijn dagen veel beter zijn."
+        },
+        {
+          "text": "must be allowed athletic shoe for full range of motion in toe box",
+          "source_id": "pf8hqbc",
+          "kind": "desire",
+          "nl_meaning": "Moet sportschoen mogen dragen voor volledige bewegingsvrijheid in de teenbox."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Brede voeten + verplichte schoen: dun, stevig profiel dat geen extra ruimte inneemt is een eis."
+    }
+  },
+  {
+    "post_id": "9bolyn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Walmart-medewerker loopt ~16 km per dag op beton; Skechers en New Balance helpen niet; branderige pijn bij de eerste stappen na rust.",
+      "regions": [
+        "heel",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "Walmart-medewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "Skechers",
+        "New Balance"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet goed voor OP.",
+          "source_id": "post"
+        },
+        {
+          "solution": "comfortabele schoen + goede inlegzool",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Trial and error.",
+          "source_id": "e54k77s"
+        },
+        {
+          "solution": "Dr. Scholl's Heavy Duty",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hardste foam ooit, perfecte vorm.",
+          "source_id": "e55dbvo"
+        },
+        {
+          "solution": "Motrin tijdens de dienst",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "2 bij start, 2 bij lunch.",
+          "source_id": "e54lw77"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "New Balance",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Find comfortable shoes, then put in a good pair of insoles.",
+          "source_id": "e54k77s",
+          "kind": "works",
+          "nl_meaning": "Zoek comfortabele schoenen en doe er dan een goed paar inlegzolen in."
+        },
+        {
+          "text": "After I have been off of my feet for a time then attempt to stand, my feet burn and I have immense pain.",
+          "source_id": "e54lxk4",
+          "kind": "pain",
+          "nl_meaning": "Als ik een tijdje van mijn voeten ben geweest en dan opsta, branden mijn voeten en heb ik enorme pijn."
+        },
+        {
+          "text": "They're made out of some of the hardest foam I've ever seen, but it's the perfect shape/resist",
+          "source_id": "e55dbvo",
+          "kind": "works",
+          "nl_meaning": "Ze zijn van het hardste schuim dat ik ooit zag, maar het is precies de juiste vorm/weerstand."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Stevig wint weer ('hardste schuim, perfecte vorm'). Pijn bij eerste stappen na rust = klassieke PF-beschrijving."
+    }
+  }
+]

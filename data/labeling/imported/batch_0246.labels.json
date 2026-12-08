@@ -1,0 +1,52 @@
+[
+  {
+    "post_id": "1rsz1ms",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Startende lerares met business-casual dresscode draagt orthesen en vraagt hoeveel paar werkschoenen nodig zijn; orthesen passen niet in veel schoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "docent",
+      "situations": [
+        "teaching"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "sizing_trimming"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wear orthotics and will have  trouble shoving them into a lot of shoe brands.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik draag steunzolen en krijg die in veel schoenmerken moeilijk gepropt."
+        },
+        {
+          "text": "I get new sneakers every year",
+          "source_id": "oaah4fz",
+          "kind": "desire",
+          "nl_meaning": "Ik koop elk jaar nieuwe sneakers."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode + orthese past niet in nette schoenen: dunne zool die in nette schoenen past is een niche (hoek 4)."
+    }
+  }
+]
