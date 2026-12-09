@@ -1,0 +1,169 @@
+[
+  {
+    "post_id": "1dkszgj",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Fibromyalgie: voetpijn is niet 'gewoon moe', maar branden, misselijkheid, bijna tranen na een uur; hoe leg je dat uit?",
+      "regions": [
+        "whole_foot",
+        "nerve"
+      ],
+      "conditions": [
+        "fibromyalgia",
+        "neuropathy",
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gabapentine",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "50% beter functioneren.",
+          "source_id": "l9k97r1"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Like I’m wearing heels filled with nails and rocks.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Alsof ik hakken draag vol spijkers en stenen."
+        },
+        {
+          "text": "I tell people it feels like I am perpetually walking on legos.",
+          "source_id": "l9kg8rd",
+          "kind": "pain",
+          "nl_meaning": "Ik zeg tegen mensen dat het voelt alsof ik constant op legoblokjes loop."
+        },
+        {
+          "text": "My feet had their own pulse and it was loud.",
+          "source_id": "l9mapdz",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten hadden hun eigen hartslag, en die was luid."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Sterke pijnbeelden ('lopen op lego', 'voeten met eigen hartslag' – ex-serveerster). Medische doelgroep: niet direct targeten."
+    }
+  },
+  {
+    "post_id": "177nn21",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bleke/paarse voeten bij EDS.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Doorbloeding, geen product of staanklacht."
+    }
+  },
+  {
+    "post_id": "1nz7tio",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefoot-community over studie: orthesen verkleinen voetspieren 9-17%; 'iedereen met orthesen blijft klagen'.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthesen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Gebruikers blijven klagen; spierafname.",
+          "source_id": "ni0w9jc"
+        },
+        {
+          "solution": "barefoot/minimalistisch",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Tegen platvoetpijn.",
+          "source_id": "ni27gbb"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Everyone I know with orthotics are still always complaining about all their foot problems",
+          "source_id": "ni0w9jc",
+          "kind": "objection",
+          "nl_meaning": "Iedereen die ik ken met steunzolen klaagt nog steeds over al hun voetproblemen."
+        },
+        {
+          "text": "The fact feet is the only place we readily just slap support on as a first fix should raise alarm bells.",
+          "source_id": "ni0qpf1",
+          "kind": "objection",
+          "nl_meaning": "Dat voeten de enige plek zijn waar we meteen steun op plakken als eerste oplossing, zou alarmbellen moeten doen rinkelen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Bezwaar 'zolen maken je voeten zwak' (studie). Positioneer als comfort tijdens de dienst, niet als permanente correctie."
+    }
+  }
+]

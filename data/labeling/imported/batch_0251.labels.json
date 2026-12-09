@@ -1,0 +1,249 @@
+[
+  {
+    "post_id": "5zyo7z",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Actieve baan, Nike Roshe na een jaar: voeten constant pijn, tenen pijn bergaf; zoekt brede schoenen.",
+      "regions": [
+        "toes",
+        "whole_foot"
+      ],
+      "conditions": [
+        "wide_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight",
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance breed",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige comfortabele brede.",
+          "source_id": "df25ifx"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "New Balance",
+        "Saucony",
+        "Asics",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet are constantly hurting and my toes are always in pain going down hills.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen constant pijn en mijn tenen altijd bij het bergaf lopen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Brede voeten: zool moet ook in brede maten/trimbaar zijn."
+    }
+  },
+  {
+    "post_id": "1klbgbt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "12-uursdiensten: schuldgevoel over dure werkschoenen; Frugal zegt massaal: goede schoenen zijn juist zuinig.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede werkschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voorkomt pijn en medische kosten.",
+          "source_id": "ms4wtsn"
+        },
+        {
+          "solution": "Sockwell compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": "Sockwell",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "ms51nxw"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Sockwell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Wearing old shoes on the job can lead to pain, damage to your body and expensive medical bills.",
+          "source_id": "ms4wtsn",
+          "kind": "buying_trigger",
+          "nl_meaning": "Oude schoenen op het werk kunnen leiden tot pijn, schade aan je lichaam en dure medische rekeningen."
+        },
+        {
+          "text": "Wearing bad shoes to work (or other physical activity, but work first ad foremost - it's 8 or more hours a day) is the worst possible case of false economy.",
+          "source_id": "ms581bx",
+          "kind": "buying_trigger",
+          "nl_meaning": "Slechte schoenen op je werk dragen is de ergste vorm van schijnbezuiniging."
+        },
+        {
+          "text": "Nothing is more frugal than increasing your comfort and productivity at work.",
+          "source_id": "ms5ejal",
+          "kind": "buying_trigger",
+          "nl_meaning": "Niets is zuiniger dan je comfort en productiviteit op het werk verhogen."
+        },
+        {
+          "text": "You need to take care of your feet or they will fail you.",
+          "source_id": "ms51nxw",
+          "kind": "desire",
+          "nl_meaning": "Je moet voor je voeten zorgen, anders laten ze je in de steek."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsbezwaar-weerlegging in klantentaal ('false economy', 106 upvotes). Direct bruikbaar in bouwsteen 4."
+    }
+  },
+  {
+    "post_id": "1kvj6oo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Loodgieter kocht na een leven van goedkope schoenen 'pijnlijk dure' werklaarzen; reacties: Nick's genas PF, 'betaal de hoofdprijs voor laarzen en matras'.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "loodgieter",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Nick's Builder Pro",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Genas PF na Red Wing en Danner.",
+          "source_id": "mua7ooi"
+        }
+      ],
+      "brands_mentioned": [
+        "Nick's",
+        "Red Wing",
+        "Danner",
+        "White's",
+        "Wesco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Pay top dollar for two things in life: your boots and your mattress. They’re where you spend 80% of your life.",
+          "source_id": "mu9y6u8",
+          "kind": "buying_trigger",
+          "nl_meaning": "Betaal de hoofdprijs voor twee dingen: je laarzen en je matras. Daar breng je 80% van je leven in door."
+        },
+        {
+          "text": "Never cheap out on the things that keep you off the ground; shoes, bed, and tires",
+          "source_id": "mu9z5s2",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bespaar nooit op de dingen die je van de grond houden: schoenen, bed en banden."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "'Schoen en matras'-wijsheid komt weer terug: universeel koopargument."
+    }
+  },
+  {
+    "post_id": "cevlr7",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Apotheker op pauze met voeten omhoog, klachten over patiënt.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkplekrant."
+    }
+  }
+]

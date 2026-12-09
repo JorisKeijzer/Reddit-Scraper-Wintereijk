@@ -1,0 +1,413 @@
+[
+  {
+    "post_id": "1cf1u9n",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Dierenartsassistent twijfelt over Crocs; reacties: alleen Hoka houdt voeten pijnvrij in 12-14-uursdiensten, maar slijt snel.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "dierenartsassistent",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige schoen voor 12-14 uur.",
+          "source_id": "l1madqz"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Gingen niet lang mee.",
+          "source_id": "l1mndlq"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Crocs",
+        "Clove",
+        "Nike",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the only shoes that I can wear during a 12-14hr shift that will keep my feet from hurting are hokas. They are $$$ but 100% worth it",
+          "source_id": "l1madqz",
+          "kind": "works",
+          "nl_meaning": "De enige schoenen waarmee mijn voeten geen pijn doen in een dienst van 12-14 uur zijn Hoka's. Duur, maar 100% waard."
+        },
+        {
+          "text": "I purchased a pair of Hokas. Nice, but they didn't last with all the footwork I did. A shame really.",
+          "source_id": "l1mndlq",
+          "kind": "fails",
+          "nl_meaning": "Ik kocht Hoka's. Fijn, maar ze hielden het niet met al het lopen. Jammer."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hoka: werkt maar slijt (weer). Zool als goedkoper vervangbaar onderdeel."
+    }
+  },
+  {
+    "post_id": "1ilwty0",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "CNA op cardiologie gaat van 8- naar 12-uursdiensten; voeten, heupen en knieën pijn; Hoka's 1,5 jaar oud; overweegt Cloves.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "CNA",
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Clove",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Eerst comfortabel, na 2 jaar versleten en stinkend.",
+          "source_id": "mbyjj4x"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'big game changer'.",
+          "source_id": "mbymyls"
+        },
+        {
+          "solution": "stretchen voor, tijdens en na dienst",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "15 minuten.",
+          "source_id": "mbylj2t"
+        }
+      ],
+      "brands_mentioned": [
+        "Clove",
+        "Brooks",
+        "Hoka",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Mentally i’m usually doing okay but physically i just hurt.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mentaal gaat het meestal wel, maar fysiek doet alles pijn."
+        },
+        {
+          "text": "But I wore them for 2 years each shift, they wore and made my feet smell.",
+          "source_id": "mbyjj4x",
+          "kind": "fails",
+          "nl_meaning": "Maar ik droeg ze twee jaar elke dienst, ze sleten en lieten mijn voeten stinken."
+        },
+        {
+          "text": "I highly suggest getting compression socks.. Seriously they are a big game changer.",
+          "source_id": "mbymyls",
+          "kind": "works",
+          "nl_meaning": "Echt, koop compressiesokken. Ze zijn een gamechanger."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Langere diensten (8→12 uur) = koopmoment. Clove: geur na slijtage → koper/frisheid."
+    }
+  },
+  {
+    "post_id": "75ka0q",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Cadeau voor kok die 10-12 uur staat met been- en voetpijn door verkeerde schoenen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock Profi",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na inloopperiode fantastisch.",
+          "source_id": "do6tqxx"
+        },
+        {
+          "solution": "Skechers $40 met uitneembare zolen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "1,5 jaar bij 70 uur/week.",
+          "source_id": "do728ic"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Dansko",
+        "Crocs",
+        "Shoes for Crews",
+        "Mozo",
+        "Keen",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My friend is a cook who stands for about 10-12 hours on his feet a day and has leg and feet pain from wearing the wrong type of shoes.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn vriend is kok, staat 10-12 uur per dag en heeft been- en voetpijn door verkeerde schoenen."
+        },
+        {
+          "text": "I wear a $40 pair of skechers. They last me a year and a half usually and I put in 70 hours a week on average.",
+          "source_id": "do728ic",
+          "kind": "works",
+          "nl_meaning": "Ik draag Skechers van $40. Ze gaan meestal anderhalf jaar mee bij gemiddeld 70 uur per week."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeau-koper (partner/vriend) als doelgroep: 'cadeau voor iemand die de hele dag staat'."
+    }
+  },
+  {
+    "post_id": "bzkh6r",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Serveerster na meerdere dubbele diensten op rij: zoveel pijn dat staan pijn doet.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen als schoenen te duur zijn",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "eqt3ame"
+        },
+        {
+          "solution": "Skechers + Dr. Scholl's + Excedrin",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij dubbele diensten.",
+          "source_id": "eqt76hd"
+        },
+        {
+          "solution": "Shoes for Crews met Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "10-15 jaar.",
+          "source_id": "eqt4wuy"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Dr. Scholl's",
+        "Shoes for Crews"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m in so much pain it hurts to fucking STAND right now and it’s insane.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb zoveel pijn dat zelfs STAAN nu pijn doet, het is waanzin."
+        },
+        {
+          "text": "If you can’t afford quality shoes buy insoles.",
+          "source_id": "eqt3ame",
+          "kind": "works",
+          "nl_meaning": "Als je geen kwaliteitsschoenen kunt betalen, koop inlegzolen."
+        },
+        {
+          "text": "I usually swap out the insoles for some Dr Scholl’s fo",
+          "source_id": "eqt4wuy",
+          "kind": "works",
+          "nl_meaning": "Ik vervang de zolen meestal door Dr. Scholl's."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hoek 6 opnieuw: 'kun je geen goede schoenen betalen, koop zolen'."
+    }
+  },
+  {
+    "post_id": "taopsi",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster: voeten 'killing me', zoekt schoenen; populairste tip compressiesokken, daarna Dansko en Crocs.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'amazing' (22 upvotes).",
+          "source_id": "i027msx"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Lange inloop.",
+          "source_id": "i02gsfi"
+        },
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Nooit pijn.",
+          "source_id": "i02gsfi"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Crocs",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Not shoes, but compression socks are amazing for long shifts!",
+          "source_id": "i027msx",
+          "kind": "works",
+          "nl_meaning": "Geen schoenen, maar compressiesokken zijn geweldig voor lange diensten!"
+        },
+        {
+          "text": "I wear crocs mostly and they may be ugly as fuck but I’m never in pain!",
+          "source_id": "i02gsfi",
+          "kind": "works",
+          "nl_meaning": "Ik draag meestal Crocs, lelijk als de nacht, maar ik heb nooit pijn!"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Compressiesok weer topadvies in horeca (hoek 5)."
+    }
+  }
+]

@@ -1,0 +1,267 @@
+[
+  {
+    "post_id": "iq2l9c",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Magnesiumglycinaat 1000 mg per dag.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Supplement."
+    }
+  },
+  {
+    "post_id": "18l4u7d",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vermoeidheid en tekort aan koper, chroom en mangaan.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Koper als supplement, niet als materiaal."
+    }
+  },
+  {
+    "post_id": "1ebtg9b",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Supplementenstack beoordelen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Supplement."
+    }
+  },
+  {
+    "post_id": "13ly6f0",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker: sinds de verplichte veiligheidsschoenen 'lopen op vuur'; zoekt Zappos-schoen onder $110-tegoed.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard",
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Timberland PRO composite",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Meest genoemd; zolen slijten wel bij veel lopen.",
+          "source_id": "jkt1s8v"
+        },
+        {
+          "solution": "Keen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'solid'.",
+          "source_id": "jks72zl"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Keen",
+        "Timberland PRO",
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$110 Zappos-tegoed"
+      ],
+      "quotes": [
+        {
+          "text": "The shoes I’ve been wearing since they mandated the safety shoes feel like my feet are walking on fire.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Sinds de veiligheidsschoenen verplicht zijn, voelt het alsof mijn voeten over vuur lopen."
+        },
+        {
+          "text": "Though I will say if you’re in a position where you do a lot of walking you will wear the insol",
+          "source_id": "jkt1s8v",
+          "kind": "objection",
+          "nl_meaning": "Al zeg ik wel: als je veel loopt, slijt je de zolen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplichte veiligheidsschoen = pijnmoment. Tegoed dekt de schoen; de zool is de upgrade die de werknemer zelf koopt."
+    }
+  },
+  {
+    "post_id": "1tuodxv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Zappos-tegoed reset bij Amazon: welke schoenen en gebruikt iemand de gratis groene inlegzolen? Voorraad op, truc met twee bestellingen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Keen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'Anything Keen'.",
+          "source_id": "opawpd4"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Keen",
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "And do y’all use the free insoles they give us?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "En gebruiken jullie de gratis inlegzolen die we krijgen?"
+        },
+        {
+          "text": "Can’t find anything within the credit in my size",
+          "source_id": "opb69wl",
+          "kind": "objection",
+          "nl_meaning": "Kan niets vinden binnen het tegoed in mijn maat."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Tegoedreset (januari) is een jaarlijks koopmoment bij Amazon; timing voor advertenties."
+    }
+  },
+  {
+    "post_id": "4g6clh",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wandelfoto met woordgrap 'My feet hurt'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grap, geen inhoud."
+    }
+  }
+]

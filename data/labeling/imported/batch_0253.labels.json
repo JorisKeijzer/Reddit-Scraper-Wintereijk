@@ -1,0 +1,420 @@
+[
+  {
+    "post_id": "5a4lam",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Walmart-medewerker kan nauwelijks een dienst staan; al zolen, New Balance, compressiesokken en ibuprofen geprobeerd. Discussie memory foam vs. stevige steun.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Walmart-medewerker",
+      "situations": [
+        "retail",
+        "standing_work",
+        "overweight"
+      ],
+      "duration": "paar weken",
+      "previous_fixes": [
+        "winkelzolen",
+        "New Balance",
+        "compressiesokken",
+        "ibuprofen",
+        "voetenbad"
+      ],
+      "complaints_about_products": [
+        "too_soft",
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "winkelinlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Onvoldoende.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Skechers memory foam",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Werkt voor de een; bij de ander zakte het in.",
+          "source_id": "d9dna2m"
+        },
+        {
+          "solution": "stevige steunzool (300+ lb)",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'support is insane', redt benen, voeten en rug.",
+          "source_id": "d9dvk2r"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Skechers",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My problem however, is that I can barely handle standing the entire shift.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn probleem is dat ik nauwelijks de hele dienst kan staan."
+        },
+        {
+          "text": "A lot of people don't think about it,  but it takes time for the memory foam to spring back.",
+          "source_id": "d9dzut4",
+          "kind": "fails",
+          "nl_meaning": "Veel mensen denken er niet aan, maar memory foam heeft tijd nodig om terug te veren."
+        },
+        {
+          "text": "The support is insane. No they dont massage your feet, but they give you proper support and absolutely save your legs, feet, and back. Well worth the cost.",
+          "source_id": "d9dvk2r",
+          "kind": "works",
+          "nl_meaning": "De steun is waanzinnig. Ze masseren je voeten niet, maar geven echte steun en redden je benen, voeten en rug. Het geld meer dan waard."
+        },
+        {
+          "text": "Just a word of advice, keep another pair of shoes around when the memory foam breaks down one day you will be glad you had something else.",
+          "source_id": "d9dz5j1",
+          "kind": "fails",
+          "nl_meaning": "Advies: houd een tweede paar klaar; als het memory foam het op een dag begeeft, ben je blij dat je iets anders hebt."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Stevig > zacht in klantentaal ('ze masseren niet, ze steunen'). Memory foam moet herstellen → afwisselen (2-pack)."
+    }
+  },
+  {
+    "post_id": "9t1nkh",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "Costco verkoopt Resa 3D-geprinte maatwerkzolen; reviews negatief: geretourneerd, pijn erger, technici onkundig. Superfeet-fans.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Resa 3D-geprinte custom zolen",
+          "category": "custom_orthotic",
+          "brand_or_product": "Resa",
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Na een week geretourneerd.",
+          "source_id": "e8t3bte"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'No other inserts have come close.'",
+          "source_id": "e8t03zu"
+        },
+        {
+          "solution": "maatwerk via podotherapeut (verzekerd)",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Elk jaar nieuw paar.",
+          "source_id": "e8t2ceb"
+        }
+      ],
+      "brands_mentioned": [
+        "Resa",
+        "Superfeet",
+        "Costco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The technicians didn't know anything and the insoles made my feet hurt worse rather than feeling better.",
+          "source_id": "e8t3bte",
+          "kind": "fails",
+          "nl_meaning": "De technici wisten niets en de zolen maakten mijn voeten erger in plaats van beter."
+        },
+        {
+          "text": "It'd take a lot to get me away from superfeet insoles. No other inserts have come close.",
+          "source_id": "e8t03zu",
+          "kind": "works",
+          "nl_meaning": "Er is veel voor nodig om mij van Superfeet af te krijgen. Geen andere zool komt in de buurt."
+        },
+        {
+          "text": "It helps to ease into wearing them full",
+          "source_id": "e8t7f4l",
+          "kind": "objection",
+          "nl_meaning": "Het helpt om ze geleidelijk de hele dag te gaan dragen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Custom 3D-scan'-concurrent faalt; inloopadvies (geleidelijk opbouwen) hoort in de handleiding/belofte."
+    }
+  },
+  {
+    "post_id": "18dbjnn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker: voeten en schoenen stinken ondanks wassen; tips antibacteriële zeep, schoenen binnenin wassen, geurboompjes, wasdoekjes.",
+      "regions": [
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "antibacteriële zeep (Dial)",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "kcgbcvt"
+        },
+        {
+          "solution": "binnenkant schoenen wassen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Schone voeten helpen niet als de schoen vies is.",
+          "source_id": "kcgdgif"
+        },
+        {
+          "solution": "drogerdoekjes in schoenen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Dagelijks vervangen.",
+          "source_id": "kcgfznc"
+        }
+      ],
+      "brands_mentioned": [
+        "Dial"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wash my feet but shoes still end up smelling horrible any one get some tips and advice I can’t stand it",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik was mijn voeten, maar mijn schoenen gaan toch verschrikkelijk stinken. Tips? Ik kan er niet tegen."
+        },
+        {
+          "text": "It doesn't matter how clean your feet are if the inside of your shore isn't clean.",
+          "source_id": "kcgdgif",
+          "kind": "desire",
+          "nl_meaning": "Het maakt niet uit hoe schoon je voeten zijn als de binnenkant van je schoen niet schoon is."
+        },
+        {
+          "text": "Ugh, the whole break room at my DC smells like stinky feet right now",
+          "source_id": "kcgsrza",
+          "kind": "impact_on_life",
+          "nl_meaning": "Bah, de hele pauzeruimte in mijn DC ruikt nu naar zweetvoeten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Koperhoek (3): 'het probleem zit in de schoen, niet je voet' – zool als bron van geur = verwisselbare antibacteriële (koper) toplaag. Pauzeruimte = sociaal schaamte-haakje."
+    }
+  },
+  {
+    "post_id": "1citlbj",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Partner werkt 6 maanden bij Amazon, voetpijn ondanks zolen, schoenen, MRI's; dokter verwijst naar psychiater. Reacties: pijn begon met verplichte veiligheidsschoenen.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "inlegzolen",
+        "oefeningen",
+        "andere schoenen",
+        "MRI",
+        "röntgen"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "diverse inlegzolen en schoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Pijn blijft.",
+          "source_id": "post"
+        },
+        {
+          "solution": "operatie na jaar PF",
+          "category": "surgery",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Scheur in fascie.",
+          "source_id": "l2bwsvc"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "His doctor referred him to psychiatry...",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Zijn dokter verwees hem naar de psychiater..."
+        },
+        {
+          "text": "My foot problems started with the mandatory safety shoes. No problems before it was mandatory, when I wore my own running shoes.",
+          "source_id": "l2byo5f",
+          "kind": "pain",
+          "nl_meaning": "Mijn voetproblemen begonnen met de verplichte veiligheidsschoenen. Daarvoor, met mijn eigen hardloopschoenen, had ik niets."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": true,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Gevoel 'niet geloofd worden' is een emotioneel haakje. Veiligheidsschoen als oorzaak vaak genoemd."
+    }
+  },
+  {
+    "post_id": "suydq9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker mist zijn Ultraboosts: voeten doen na 2 dagen veiligheidsschoenen meer pijn dan vroeger na 4.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok Sublite Cushion Work, halve maat groter",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "hxepkbd"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas Ultraboost",
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My fuckin feet hurt worse than they used to after 4 days and im not even done day two.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen nu meer pijn dan vroeger na 4 dagen, en ik ben nog niet eens klaar met dag twee."
+        },
+        {
+          "text": "Get Reebok sublite cushion work. .5 size up.",
+          "source_id": "hxepkbd",
+          "kind": "works",
+          "nl_meaning": "Neem Reebok Sublite Cushion Work, een halve maat groter."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Veiligheidsschoen vs. sneakergevoel: zool die Ultraboost-gevoel in veiligheidsschoen brengt."
+    }
+  }
+]

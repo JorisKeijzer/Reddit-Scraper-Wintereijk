@@ -1,0 +1,211 @@
+[
+  {
+    "post_id": "1rylbqq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Lange diensten, ernstige voetpijn en pijnlijke bulten aan de zijkant; wil schoenen die niet na 6 maanden vervangen hoeven.",
+      "regions": [
+        "forefoot",
+        "toes"
+      ],
+      "conditions": [
+        "bunion"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "schoenen elke 6 maanden vervangen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Versleten schoenen = pijn (labtech).",
+          "source_id": "obfcrfo"
+        },
+        {
+          "solution": "brede teenbox",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Minder druk op bulten.",
+          "source_id": "obfwvfv"
+        },
+        {
+          "solution": "twee paar afwisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Drogen volledig.",
+          "source_id": "obgvoxf"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Hoka",
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm looking for shoes that I won't have to replace in 6 months.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik zoek schoenen die ik niet na 6 maanden hoef te vervangen."
+        },
+        {
+          "text": "If you’re using your shoes as much as you say you are, replacing them every 6 months would actually be a good thing.",
+          "source_id": "obfcrfo",
+          "kind": "objection",
+          "nl_meaning": "Als je je schoenen zoveel gebruikt als je zegt, is ze elke 6 maanden vervangen juist goed."
+        },
+        {
+          "text": "I’ve read that having 2 pairs and cycling between them so they have the chance to dry out completely before being warn again is good too",
+          "source_id": "obgvoxf",
+          "kind": "desire",
+          "nl_meaning": "Ik las dat twee paar afwisselen, zodat ze helemaal kunnen drogen, ook goed is."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer: 6-maandenritme en twee paar afwisselen om te drogen (2-pack + frisheid). Wens: 'niet na 6 maanden vervangen' = vormvastheid."
+    }
+  },
+  {
+    "post_id": "p5my24",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Barefoot-liefhebber kreeg fasciitis plantaris na lange blote-voetwandelingen; podotherapeut verbiedt minimalistische schoenen, terug naar demping en steun.",
+      "regions": [
+        "heel",
+        "arch",
+        "midfoot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "stretchen",
+        "pauzes"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Lems/barefoot",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Lange blote-voetwandelingen gaven PF.",
+          "source_id": "post"
+        },
+        {
+          "solution": "normale schoenen met steun en demping",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt tegen pijn, maar hij haat het.",
+          "source_id": "post"
+        },
+        {
+          "solution": "bevroren fles rollen + kuitstretch",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Voorschrift podotherapeut.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Lems",
+        "Correct Toes"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Back in June I took a few long barefoot walks and developed plantar fasciitis. Big mistake...",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "In juni maakte ik een paar lange blote-voetwandelingen en kreeg fasciitis plantaris. Grote fout..."
+        },
+        {
+          "text": "I hate it so much but it at least helps with pain relief.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Ik haat het, maar het helpt in elk geval tegen de pijn."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Barefoot kan PF uitlokken; steun 'helpt tegen de pijn' zelfs bij tegenstanders."
+    }
+  },
+  {
+    "post_id": "gvv6cv",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Goedkope tip tegen droge huid onder de voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Huidverzorging."
+    }
+  }
+]
