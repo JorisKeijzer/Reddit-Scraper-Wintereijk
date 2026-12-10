@@ -1,0 +1,297 @@
+[
+  {
+    "post_id": "1nqdns8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuw in commerciële bouw: eerste veiligheidslaarzen, 20.000 stappen per dag, brede voeten; pijn al voor de lunch.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "wide_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": "net begonnen",
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Timberland PRO breed",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Comfortabel, maar gaat niet lang mee.",
+          "source_id": "ng63qjk"
+        },
+        {
+          "solution": "Keen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Teenbox als Crocs.",
+          "source_id": "ng6skl5"
+        }
+      ],
+      "brands_mentioned": [
+        "Timberland PRO",
+        "Keen",
+        "Thorogood"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m doing nearly 20,000 steps a day, i get to lunch time and they’re already hurting.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik zet bijna 20.000 stappen per dag; tegen de lunch doen ze al pijn."
+        },
+        {
+          "text": "an insole isn't going to solve the problem of boots being to narrow for my feet.",
+          "source_id": "ng63p7k",
+          "kind": "objection",
+          "nl_meaning": "Een inlegzool lost niet op dat laarzen te smal zijn voor mijn voeten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste baan met veiligheidslaarzen = koopmoment. Bezwaar: zool lost smalle schoen niet op – beloof geen pasvorm."
+    }
+  },
+  {
+    "post_id": "1p17vvn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Leraar (60) op privéschool, geen sneakers toegestaan, zoekt comfortabele ondersteunende schoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "docent",
+      "situations": [
+        "teaching",
+        "aging"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "steunzool in schoen met uitneembare zool",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen via hardloopwinkel.",
+          "source_id": "npo4sk1"
+        },
+        {
+          "solution": "Clarks",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Unisex, ~$50 in de aanbieding.",
+          "source_id": "npo1pi5"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'huge difference'.",
+          "source_id": "npo4azl"
+        }
+      ],
+      "brands_mentioned": [
+        "Clarks",
+        "Keen",
+        "Toms",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Male teacher, 60, on my feet all day, seeking super comfortable and supportive shoes. Traditional sneakers not allowed (private school)",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Mannelijke docent, 60, de hele dag op de been, zoekt superfijne en ondersteunende schoenen. Gewone sneakers niet toegestaan (privéschool)."
+        },
+        {
+          "text": "Then find any shoe with a removable insole and replace with the new one.",
+          "source_id": "npo4sk1",
+          "kind": "works",
+          "nl_meaning": "Zoek dan een schoen met uitneembare zool en vervang die door de nieuwe."
+        },
+        {
+          "text": "never wear the same shoe 2 days in a row.",
+          "source_id": "npo5rg1",
+          "kind": "desire",
+          "nl_meaning": "Draag nooit twee dagen achter elkaar dezelfde schoen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode (hoek 4) + leeftijd. 'Elke schoen met uitneembare zool' = hoek 6."
+    }
+  },
+  {
+    "post_id": "kckasp",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Postbode zoekt manier om voeten droog te houden.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Natte voeten, geen pijnklacht."
+    }
+  },
+  {
+    "post_id": "79iolw",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Soldaat zoekt minimalistische hardloopschoenen binnen reglement.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Reglement."
+    }
+  },
+  {
+    "post_id": "1smgsdt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Soldaat: 'investeer in je voeten' – goede maat, schoenen tijdig vervangen, eigen inlegzolen, wollen sokken.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "militair",
+      "situations": [
+        "work_boots",
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Darn Tough-sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": "Darn Tough",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na 22 jaar eindelijk geen blaren.",
+          "source_id": "ogefbi7"
+        }
+      ],
+      "brands_mentioned": [
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Seriously, stop buying the cheapest shit you can find and putting it on your feet. You're gonna be in for a lifetime of pain.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Stop echt met het goedkoopste spul kopen voor je voeten. Je krijgt er een leven lang pijn van."
+        },
+        {
+          "text": "Get properly sized boots and insoles for your own feet",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Koop laarzen in de juiste maat en inlegzolen voor je eigen voeten."
+        },
+        {
+          "text": "It took me 22 years to realize that a simple sock upgrade would give a huge QOL update for both PT and work.",
+          "source_id": "ogefbi7",
+          "kind": "works",
+          "nl_meaning": "Het kostte me 22 jaar om te beseffen dat betere sokken een enorme verbetering van mijn kwaliteit van leven geven."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Investeer in je voeten' als frame; sokupgrade als bundelargument."
+    }
+  }
+]

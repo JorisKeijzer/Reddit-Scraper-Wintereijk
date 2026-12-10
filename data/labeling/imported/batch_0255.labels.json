@@ -1,0 +1,275 @@
+[
+  {
+    "post_id": "16h1d0r",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Toekomstige AT-wandelaar loopt 16-26 km per dag op het werk; trekt telkens iets onder de voet van bal tot boog. Reacties: fasciitis plantaris.",
+      "regions": [
+        "arch",
+        "forefoot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "walking_work",
+        "hiking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "steunzolen + bevroren fles",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'is the cure'.",
+          "source_id": "k0b5enb"
+        },
+        {
+          "solution": "kuitstretches",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Rekken fascie mee.",
+          "source_id": "k0b2jq4"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Is there a stretch I can do to help relieve it, or do I need better arch support or something?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Is er een stretch die helpt, of heb ik betere boogsteun nodig?"
+        },
+        {
+          "text": "Arch support insoles and stretching with the frozen water bottle is the cure",
+          "source_id": "k0b5enb",
+          "kind": "works",
+          "nl_meaning": "Steunzolen en rekken met de bevroren waterfles is de oplossing."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Klassieke PF-beschrijving; steunzool + routine als combinatie."
+    }
+  },
+  {
+    "post_id": "1f63lz1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "28 weken zwanger, voeten beginnen pijn te doen; sloffen helpen niet. Tips Birkenstock, Oofos, Crocs.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "swelling"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "pregnancy"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "sloffen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpen niet.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstock binnen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Op advies podotherapeut bij PF.",
+          "source_id": "lkxgebi"
+        },
+        {
+          "solution": "Crocs met hielbandje",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies podotherapeut.",
+          "source_id": "lkxfpgd"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Oofos",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "28 weeks currently and well, my feet are beginning to hurt sadly. Bought some bedroom shoes, they just aren't doing it.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "28 weken nu en mijn voeten beginnen helaas pijn te doen. Sloffen gekocht, maar die doen het niet."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Thuis-segment: steun in huis. Geen kernmarkt."
+    }
+  },
+  {
+    "post_id": "11sgh25",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Foto van voeten van vader met reuma.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medische foto."
+    }
+  },
+  {
+    "post_id": "16qcun0",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Waar kopen mannen met maat 48 schoenen?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Maatvraag, geen pijn."
+    }
+  },
+  {
+    "post_id": "6ynf8h",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Füße hoch' – Oostenrijkse meme.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "1vwz988",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Collega met voetfetisj?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fetisj."
+    }
+  }
+]

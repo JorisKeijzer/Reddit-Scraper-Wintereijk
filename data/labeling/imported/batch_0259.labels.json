@@ -1,0 +1,363 @@
+[
+  {
+    "post_id": "k85zpz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Target-medewerker deelt 5 tips: degelijke schoen <$60, compressiesokken, Dr. Scholl's gelzolen elke paar maanden vervangen, Aleve, minder lopen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Target-medewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's gelzolen, elke paar maanden nieuw",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "< $15.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken tot de knie",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "~$10.",
+          "source_id": "post"
+        },
+        {
+          "solution": "twee merken afwisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "110K stappen per week.",
+          "source_id": "gewaj8y"
+        },
+        {
+          "solution": "Aleve voor de dienst",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Haalt het scherpe randje eraf.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Nike",
+        "Vans",
+        "Dr. Scholl's",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "schoenen < $60",
+        "compressiesokken ~$10",
+        "zolen < $15"
+      ],
+      "quotes": [
+        {
+          "text": "Vans or cheap $20 shoes will kill your feet.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Vans of goedkope schoenen van $20 maken je voeten kapot."
+        },
+        {
+          "text": "Use Dr. Scholl's gel insoles and replace them every few months.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Gebruik Dr. Scholl's gelzolen en vervang ze om de paar maanden."
+        },
+        {
+          "text": "If at all possible have two different brands or styles of shoes to rotate daily.",
+          "source_id": "gewaj8y",
+          "kind": "desire",
+          "nl_meaning": "Heb indien mogelijk twee verschillende merken of modellen om dagelijks af te wisselen."
+        },
+        {
+          "text": "Sneakers have an \"expiration\" after certain mileage/step count.",
+          "source_id": "gewkwyx",
+          "kind": "objection",
+          "nl_meaning": "Sneakers hebben een 'houdbaarheidsdatum' na een bepaald aantal stappen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Starterspakket' van een medewerker zelf: schoen + compressiesok + zool + rotatie (hoek 2 en 5). 'Houdbaarheidsdatum' als frame voor abonnement."
+    }
+  },
+  {
+    "post_id": "1h1chv2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-picker met 60-uursweken: Amazon-zolen en diverse schoenen lossen de pijn niet op; compressiesokken en ibuprofen ook niet.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "orderpicker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "Amazon-inlegzolen",
+        "diverse schoenen",
+        "compressiesokken",
+        "ibuprofen"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Amazon-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Lost het niet op.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken en ibuprofen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Meerdere varianten geprobeerd.",
+          "source_id": "lzagvsa"
+        },
+        {
+          "solution": "Red Wing BOA Ecolite",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Licht, aluminium neus.",
+          "source_id": "lzaurpn"
+        },
+        {
+          "solution": "6 paar roteren",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Nooit 2 dagen achter elkaar.",
+          "source_id": "lzanynt"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "These 60 hr pick weeks are going to be near impossible for me to get through if I cant solve my pain problem.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Die pickweken van 60 uur kom ik bijna onmogelijk door als ik mijn pijnprobleem niet oplos."
+        },
+        {
+          "text": "I've tried the amazon issued insoles along with many different shoes but nothing seems to truly solve the problem.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb de inlegzolen van Amazon geprobeerd en veel verschillende schoenen, maar niets lost het echt op."
+        },
+        {
+          "text": "I never wear the same pair 2 days in a row, never.",
+          "source_id": "lzanynt",
+          "kind": "desire",
+          "nl_meaning": "Ik draag nooit twee dagen achter elkaar hetzelfde paar. Nooit."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Piekseizoen (60-uursweken, Q4) = koopmoment. Gratis Amazon-zolen falen weer."
+    }
+  },
+  {
+    "post_id": "1uhj9xm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Foto van versleten Amazon-inlegzool (188 upvotes); reacties: koop kwaliteitszolen, niet de gratis; Zappos-schoenen niet gemaakt voor harde vloeren.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gratis Amazon-zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Versleten, stinken.",
+          "source_id": "ou8dujz"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "That why you buy quality ones and not the ones they give you for free. Protect your feet",
+          "source_id": "ou8dujz",
+          "kind": "buying_trigger",
+          "nl_meaning": "Daarom koop je kwaliteitszolen en niet de gratis exemplaren. Bescherm je voeten."
+        },
+        {
+          "text": "That shit reek you know it",
+          "source_id": "ou8buxd",
+          "kind": "pain",
+          "nl_meaning": "Dat ding stinkt, dat weet je."
+        },
+        {
+          "text": "The most annoying part is Amazon owns Zappos and how do they not make shoes made for walking on hard surfaces is beyond me.",
+          "source_id": "ou8ijfi",
+          "kind": "objection",
+          "nl_meaning": "Het irritantste is dat Amazon Zappos bezit en geen schoenen maakt voor lopen op harde vloeren."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gratis werkgeverszool = versleten en stinkend. Koperzool als 'wat de gratis zool niet is'."
+    }
+  },
+  {
+    "post_id": "10hkyxv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon: hoe laat je je voeten rusten in de pauze? Vooral grappen; een tip: schoenen uit, compressiesokken aan, massagepistool.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "schoenen uit + massagepistool in pauze",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Voelt goed, effect wisselend.",
+          "source_id": "j59g6ec"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I usually take shoes off, leave compression socks on, and hit them with massage gun.",
+          "source_id": "j59g6ec",
+          "kind": "works",
+          "nl_meaning": "Ik doe meestal mijn schoenen uit, laat de compressiesokken aan en gebruik een massagepistool."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Pauze als moment van verlichting; geen sterke productinzichten."
+    }
+  },
+  {
+    "post_id": "q904jq",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Leerling fotografeerde voeten van docent.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Incident."
+    }
+  }
+]

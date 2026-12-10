@@ -1,0 +1,91 @@
+[
+  {
+    "post_id": "wx0bad",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Beveiliger (LPO) loopt 8 uur op beton: hielen en achillespees in brand; zoekt schoenen met veel demping.",
+      "regions": [
+        "heel",
+        "achilles"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "beveiliger",
+      "situations": [
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthesen via verzekering",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "iloexcz"
+        },
+        {
+          "solution": "verwisselbare inlegzolen tussen schoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'a hell of a difference'.",
+          "source_id": "ilozze7"
+        },
+        {
+          "solution": "Superfeet Trailblazer",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij boogklachten.",
+          "source_id": "ilofhmc"
+        }
+      ],
+      "brands_mentioned": [
+        "Magnum",
+        "5.11",
+        "Under Armour",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "8 hours of walking around on concrete....  OMG I am in agony. My heels, and Achilles are on fire!",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "8 uur rondlopen op beton... ik verga van de pijn. Mijn hielen en achillespezen staan in brand!"
+        },
+        {
+          "text": "A couple of customer made inserts that you can change from shoe to shoe - makes a hell of a difference.",
+          "source_id": "ilozze7",
+          "kind": "works",
+          "nl_meaning": "Een paar inlegzolen die je van schoen naar schoen kunt wisselen maakt een enorm verschil."
+        },
+        {
+          "text": "I personally use Superfeet Trailblazer insoles and they worked great for me.",
+          "source_id": "ilofhmc",
+          "kind": "works",
+          "nl_meaning": "Ik gebruik Superfeet Trailblazer-zolen en die werken geweldig voor mij."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beveiliging = nieuw beroep voor hoek 1 (beton) en 4 (uniform). Zool die je tussen schoenen wisselt."
+    }
+  }
+]

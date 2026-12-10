@@ -1,0 +1,241 @@
+[
+  {
+    "post_id": "bggn03",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vijfjarige review van Thorogood-laarzen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Schoenreview zonder klacht."
+    }
+  },
+  {
+    "post_id": "ybtw30",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Verwijderde post over platvoeten; reacties over voetkracht.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Post verwijderd."
+    }
+  },
+  {
+    "post_id": "1jynose",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "(Vermoedelijk bot-)vraag naar beste schoenen voor de hele dag staan; echte reacties: EVA-loopschoenen te zacht om in te staan, Hoka via verpleegkundige.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft",
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "EVA-hardloopschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Te zacht, breken snel af.",
+          "source_id": "mmzvj60"
+        },
+        {
+          "solution": "Hoka Bondi",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Verpleegkundige, wel laten aanmeten.",
+          "source_id": "mmzznnf"
+        },
+        {
+          "solution": "Merrell",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "20 jaar fan vs. niet comfortabel.",
+          "source_id": "mn00tni"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Brooks",
+        "ASICS",
+        "New Balance",
+        "Skechers",
+        "Nike",
+        "On",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I honestly think EVA running shoes are horrible to stand in all day, too soft and break down so painfully quickly.",
+          "source_id": "mmzvj60",
+          "kind": "fails",
+          "nl_meaning": "Ik vind EVA-hardloopschoenen eerlijk gezegd vreselijk om de hele dag in te staan: te zacht en ze breken pijnlijk snel af."
+        },
+        {
+          "text": "You'll need 4 new pair per year on top of a couple pair to rotate through at a time.",
+          "source_id": "mmzvj60",
+          "kind": "objection",
+          "nl_meaning": "Je hebt 4 nieuwe paren per jaar nodig, bovenop een paar om af te wisselen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Staan ≠ hardlopen: zachte loopschoenen falen bij stilstaan. Kosten: 4 paar per jaar."
+    }
+  },
+  {
+    "post_id": "1baer12",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Pas afgestudeerde verpleegkundige: ondanks Brooks Glycerin en compressiesokken hielpijn vanaf uur 8; vrije dagen gaan op aan herstel.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": "net begonnen",
+      "previous_fixes": [
+        "Brooks Glycerin",
+        "compressiesokken"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks Glycerin + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Hielen doen nog pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "72 uur gewerkt, voeten ok.",
+          "source_id": "ku21a4q"
+        },
+        {
+          "solution": "steunzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "10k+ stappen zonder klachten.",
+          "source_id": "ku21y24"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Dansko",
+        "Fleet Feet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Guys my feet hurt so bad by hour 8. I have good shoes (brooks glycerin) and wear compression socks but my heels kill me by the end of the day",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen zo'n pijn vanaf uur 8. Ik heb goede schoenen (Brooks Glycerin) en draag compressiesokken, maar mijn hielen vermoorden me aan het eind van de dag."
+        },
+        {
+          "text": "And I’m spending my day off letting",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "En mijn vrije dag besteed ik aan herstellen."
+        },
+        {
+          "text": "Doesn't matter how good the shoes are, if it's not the right fit, it will hurt like hell at the end of your shift.",
+          "source_id": "ku25b7p",
+          "kind": "objection",
+          "nl_meaning": "Hoe goed de schoenen ook zijn, als ze niet passen doen ze hels pijn aan het eind van je dienst."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Titel 'I wanna cut my feet off' = sterke opening (eerste-maand-hoek). 'Goede schoenen' alleen is niet genoeg."
+    }
+  }
+]

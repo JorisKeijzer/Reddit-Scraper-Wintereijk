@@ -1,0 +1,172 @@
+[
+  {
+    "post_id": "1njuklx",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Herstel na bunionoperatie, sportadvies.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Postoperatief."
+    }
+  },
+  {
+    "post_id": "1x95z1f",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vraag naar Amazon-vrijstelling voor veiligheidsschoenen (metatarsale kapjes); een collega met PF en peesontsteking kreeg die via de podotherapeut.",
+      "regions": [
+        "heel",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "tendinitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard",
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "composite-veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Podotherapeut: direct stoppen.",
+          "source_id": "phiprp5"
+        },
+        {
+          "solution": "opgemeten bij Fleet Feet",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na maanden pijn.",
+          "source_id": "phirbrm"
+        }
+      ],
+      "brands_mentioned": [
+        "Fleet Feet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My podiatrist told me to immediately stop wearing the composite toed shoes and said they're terrible for our feet.",
+          "source_id": "phiprp5",
+          "kind": "fails",
+          "nl_meaning": "Mijn podotherapeut zei dat ik direct moest stoppen met de composite-veiligheidsschoenen; ze zijn vreselijk voor onze voeten."
+        },
+        {
+          "text": "It's a lot of pain that pain reliever doesn't take away.",
+          "source_id": "phirbrm",
+          "kind": "pain",
+          "nl_meaning": "Het is veel pijn die pijnstillers niet wegnemen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Veiligheidsschoen als vijand: opnieuw bevestigd door podotherapeut."
+    }
+  },
+  {
+    "post_id": "1y5f29q",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Altijd koude voeten in de bouw.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Doorbloeding."
+    }
+  },
+  {
+    "post_id": "15gpmt2",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardloper over blaren in wedstrijdschoen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Racingschoen-review."
+    }
+  }
+]

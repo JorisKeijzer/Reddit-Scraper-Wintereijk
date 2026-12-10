@@ -1,0 +1,463 @@
+[
+  {
+    "post_id": "q23jqo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Arts in opleiding: Allbirds of Ultraboost voor 12+ uur in het ziekenhuis; reacties: Ultraboost, cushions slijten na 6-8 maanden, orthese nodig.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "arts in opleiding",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen voet- of beenpijn meer.",
+          "source_id": "hfirnex"
+        },
+        {
+          "solution": "Allbirds, elke 6-8 maanden nieuw",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Wanneer de demping slijt.",
+          "source_id": "hfindns"
+        },
+        {
+          "solution": "Powerstep/Superfeet in Ultraboost",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Pas comfortabel met zool.",
+          "source_id": "hfj4lve"
+        }
+      ],
+      "brands_mentioned": [
+        "Allbirds",
+        "Adidas",
+        "Crocs",
+        "Powerstep",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m tired of having achy feet when I get home!",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik ben het zat om met pijnlijke voeten thuis te komen!"
+        },
+        {
+          "text": "They sell the cushions separately, in case you weren’t aware. Could help you cut down on shoe waste, and also less expensive!",
+          "source_id": "hfj6aw7",
+          "kind": "works",
+          "nl_meaning": "Ze verkopen de zolen los. Minder schoenverspilling en goedkoper!"
+        },
+        {
+          "text": "I own a pair of ultra boosts which were only made comfortable with the use of an orthotic",
+          "source_id": "hfj4lve",
+          "kind": "works",
+          "nl_meaning": "Mijn Ultraboosts werden pas comfortabel met een steunzool."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Allbirds verkoopt losse zolen: precedent voor vervangzolen-abonnement en duurzaamheidsargument ('minder schoenverspilling')."
+    }
+  },
+  {
+    "post_id": "1aj5eod",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Apotheker met orthesen en Brooks Adrenaline heeft nog steeds pijnlijke voeten na diensten; overweegt basketbalschoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "orthesen",
+        "Brooks Adrenaline"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthesen + Brooks Adrenaline",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Toch pijnlijke voeten.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken + Dansko + voetmassageapparaat",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "koyx50y"
+        },
+        {
+          "solution": "rotatie van merken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen enkel antwoord; 30 jaar ervaring.",
+          "source_id": "koyxv20"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Werkt niet voor mij.",
+          "source_id": "koyzfls"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Dansko",
+        "Hoka",
+        "Allbirds",
+        "Oofos",
+        "Orthofeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve got orthotics, I wear Brooke’s adrenaline shoes and yet I’m still nursing aching feet at the end of my shifts.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb steunzolen en draag Brooks Adrenaline, en toch heb ik na elke dienst pijnlijke voeten."
+        },
+        {
+          "text": "I’ve tried EVERYTHING. Fittings, inserts, danskos.",
+          "source_id": "koz66ka",
+          "kind": "fails",
+          "nl_meaning": "Ik heb ALLES geprobeerd. Aanmeten, inlegzolen, Danskos."
+        },
+        {
+          "text": "You’d think these would be reasonable things to provide as an employer",
+          "source_id": "koz3mfd",
+          "kind": "objection",
+          "nl_meaning": "Je zou denken dat een werkgever dit redelijkerwijs zou regelen."
+        },
+        {
+          "text": "I have found that the [cheapo compression socks](https://amzn.to/3w4NMyU) are good but don't last very long.",
+          "source_id": "kozixio",
+          "kind": "objection",
+          "nl_meaning": "Goedkope compressiesokken zijn goed maar gaan niet lang mee."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Apotheker-hoek (4). 'Alles geprobeerd' = mislukte-oplossingen-blok."
+    }
+  },
+  {
+    "post_id": "wtxndl",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Apotheekmedewerker: Crocs zijn de enige schoenen die geen pijn doen (ingegroeide nagels), maar mogen niet meer; zoekt dichte variant.",
+      "regions": [
+        "toes",
+        "whole_foot"
+      ],
+      "conditions": [
+        "ingrown_toenail"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheekmedewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige schoen zonder pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Crocs On The Clock (zonder gaten)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Toegestaan alternatief.",
+          "source_id": "il6qlo0"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Dansko",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Crocs are the only shoes I wear at work that don't hurt my feet, especially my ingrown toenails.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Crocs zijn de enige werkschoenen die mijn voeten geen pijn doen, vooral mijn ingegroeide nagels."
+        },
+        {
+          "text": "But now I'm not allowed to wear crocs.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Maar nu mag ik geen Crocs meer dragen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode verbiedt favoriete schoen: zool die nette dichte schoen comfortabel maakt (hoek 4)."
+    }
+  },
+  {
+    "post_id": "1lnkr60",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe CNA in verpleeghuis kocht goedkope Walmart-schoenen tot het eerste loon; enkels en knieën doen zo'n pijn dat ze overweegt op creditcard te kopen.",
+      "regions": [
+        "ankle",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "CNA",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": "net begonnen",
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goedkope Walmart-schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Enkels en knieën pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Bondi 9 + Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Kan aan het eind van de dienst weer opstaan.",
+          "source_id": "n0fyszp"
+        },
+        {
+          "solution": "Skechers, elke 6 maanden vervangen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "n0g545t"
+        }
+      ],
+      "brands_mentioned": [
+        "Walmart",
+        "Hoka",
+        "Dr. Scholl's",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Boyyyyy when I tell you my ankles and knees hurt so bad I might just have to charge a pair on my credit card.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn enkels en knieën doen zo'n pijn dat ik misschien een paar op mijn creditcard moet zetten."
+        },
+        {
+          "text": "they cost a pretty penny but i can actually get up and walk by the end of my shift without pulling myself up with an object around me.",
+          "source_id": "n0fyszp",
+          "kind": "works",
+          "nl_meaning": "Ze kosten flink wat, maar aan het eind van mijn dienst kan ik weer opstaan en lopen zonder me ergens aan op te trekken."
+        },
+        {
+          "text": "My usual bit of advice on shoes: DON'T SKIMP ON SHOES!!!!!!",
+          "source_id": "n0g8wby",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn vaste advies: BEZUINIG NIET OP SCHOENEN!"
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Starter zonder geld (wacht op loon): betaalbare zool als brug, of 'betaal later'. Sterk impactcitaat ('zonder me op te trekken')."
+    }
+  },
+  {
+    "post_id": "1w1jpwt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok zoekt duurzame keukenschoenen met steun; sneakers en Crocs Bistro hielpen niet. Tip: twee paar, halverwege wisselen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs Bistro",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Een tijdje comfortabel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "twee paar, halverwege de dienst wisselen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'real pro move' (23 upvotes).",
+          "source_id": "p6la91w"
+        },
+        {
+          "solution": "Blundstone + elke 4-6 maanden nieuwe zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voetpijn 'basically cured'.",
+          "source_id": "p6ler9i"
+        },
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'a good friend'.",
+          "source_id": "p6l8fy5"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Blundstone",
+        "Birkenstock",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The real pro move is two pairs-  switch halfway through your shift-",
+          "source_id": "p6la91w",
+          "kind": "desire",
+          "nl_meaning": "De echte pro-zet: twee paar, halverwege je dienst wisselen."
+        },
+        {
+          "text": "Blundstones Chelsea boots, basically cured my foot pain with good boots and fresh insoles every 4-6 months",
+          "source_id": "p6ler9i",
+          "kind": "works",
+          "nl_meaning": "Blundstones: goede laarzen en elke 4-6 maanden verse zolen hebben mijn voetpijn zo goed als opgelost."
+        },
+        {
+          "text": "They were comfortable for awhile but my feet still hurt.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ze waren een tijdje comfortabel, maar mijn voeten doen nog steeds pijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vervangritme zolen: elke 4-6 maanden (vgl. 3 maanden eerder). Wisselen halverwege = 2-pack-gebruik."
+    }
+  }
+]
