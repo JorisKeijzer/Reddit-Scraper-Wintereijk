@@ -1,0 +1,384 @@
+[
+  {
+    "post_id": "1rxbm1q",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Target-medewerkers delen stappen (16-35k per dienst) en voet- en rugpijn; zonder twee vrije dagen op rij geen herstel.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Target-medewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede Skechers",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Alleen thuis nog lichte pijn.",
+          "source_id": "ob5v5xo"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Day-after foot and back pain is real. Not having 2 consecutive off days is not sustainable bc i spend the first day recovering and the second day actually doing things lol",
+          "source_id": "ob5vj34",
+          "kind": "impact_on_life",
+          "nl_meaning": "Voet- en rugpijn de dag erna is echt. Zonder twee vrije dagen achter elkaar houd ik het niet vol: de eerste dag herstel ik, pas de tweede doe ik iets."
+        },
+        {
+          "text": "My feet hurt at first, but I got over that...Now, it's my back",
+          "source_id": "ob5wabt",
+          "kind": "pain",
+          "nl_meaning": "Eerst deden mijn voeten pijn, daar ben ik overheen... nu is het mijn rug."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Mijn vrije dag gaat op aan herstel' (vaker gezien) = impact-hoek. Haakje: 'krijg je vrije dag terug'."
+    }
+  },
+  {
+    "post_id": "1tv9wuu",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Cold feet' foto bij Costco.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Meme."
+    }
+  },
+  {
+    "post_id": "1u54lly",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker in 12-uursrooster verstopt zich, voeten 'vallen eraf'; tips: goede sokken, andere veiligheidsschoenen, juiste maat.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "sizing_trimming"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede sokken voor de hele week",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'big difference'.",
+          "source_id": "orimo3f"
+        },
+        {
+          "solution": "Timberland PRO Radius",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen.",
+          "source_id": "orim2r9"
+        }
+      ],
+      "brands_mentioned": [
+        "Timberland PRO",
+        "Reebok",
+        "Volcom"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Socks make a big difference I’m not joking.",
+          "source_id": "orimo3f",
+          "kind": "works",
+          "nl_meaning": "Sokken maken echt een groot verschil, geen grap."
+        },
+        {
+          "text": "You made a poor choice in safety shoes.",
+          "source_id": "orim2r9",
+          "kind": "objection",
+          "nl_meaning": "Je hebt slechte veiligheidsschoenen gekozen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "12-uursroosters; sok + schoen + zool als systeem."
+    }
+  },
+  {
+    "post_id": "scwlx3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-site maakt veiligheidsschoenen verplicht; ervaringen: Reebok steel-toe gaf bunion op 29, dokter adviseerde lichte sneakers.",
+      "regions": [
+        "forefoot",
+        "toes"
+      ],
+      "conditions": [
+        "bunion"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "Amazon-medewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse",
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok steel-toe sneakers",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Bunion op 29.",
+          "source_id": "hua3ckn"
+        },
+        {
+          "solution": "Skechers-veiligheidsschoenen (aluminium neus)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Doet geen pijn.",
+          "source_id": "hu97jpp"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Skechers",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Yeah those shitty steel toe Reebok sneakers gave me a literal bunion at 29 yrs old.",
+          "source_id": "hua3ckn",
+          "kind": "fails",
+          "nl_meaning": "Die waardeloze stalen-neus-Reeboks gaven me op mijn 29e letterlijk een bunion."
+        },
+        {
+          "text": "Some people have actual issues exacerbated by steel toes tho. Bunions etc. insoles rarely have anything to do with that",
+          "source_id": "hua3668",
+          "kind": "objection",
+          "nl_meaning": "Sommige mensen hebben echte klachten die door stalen neuzen verergeren. Bunions enzo; inlegzolen hebben daar zelden mee te maken."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Bezwaar: zool helpt niet tegen druk van de neus – beloof dat niet."
+    }
+  },
+  {
+    "post_id": "wq9gau",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Rekruut (AIT) met ernstige fasciitis plantaris sinds week 4 van basic training; kan niet meer rennen of staan zonder pijn; Superfeet PF helpt deels.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": false,
+      "occupation": "militair",
+      "situations": [
+        "work_boots",
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "inserts"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet PF-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpen, maar niet genoeg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Verlichten maar tijdelijk; voelen comfortabel.",
+          "source_id": "ikla011"
+        },
+        {
+          "solution": "kuitstretches",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "iklavi6"
+        },
+        {
+          "solution": "kuitkracht (calf raises)",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Belangrijker dan rekken.",
+          "source_id": "iklpu62"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I can no longer run, jog, walk, or stand without my foot feeling broken for a couple days afterwards.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik kan niet meer rennen, joggen, lopen of staan zonder dat mijn voet dagen daarna als gebroken voelt."
+        },
+        {
+          "text": "Now I feel like im not really earning my pay, or carrying my weight",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Nu heb ik het gevoel dat ik mijn loon niet verdien en mijn deel niet draag."
+        },
+        {
+          "text": "Can all this have come from the boots we're issued at basic?",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Kan dit allemaal komen door de laarzen die we in de basistraining kregen?"
+        },
+        {
+          "text": "I have inserts but they only relieve the pain for a while... they do feel very comfortable",
+          "source_id": "ikla011",
+          "kind": "objection",
+          "nl_meaning": "Ik heb inlegzolen, maar ze verlichten de pijn maar even... al voelen ze heel comfortabel."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Uitgereikte laarzen als oorzaak (vgl. Amazon). Zool + kuitroutine; realistisch beloven."
+    }
+  },
+  {
+    "post_id": "4w28z3",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voeten insmeren bij diabetes.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Huidverzorging."
+    }
+  }
+]

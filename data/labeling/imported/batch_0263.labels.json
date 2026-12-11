@@ -1,0 +1,157 @@
+[
+  {
+    "post_id": "n4rgfc",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Chinook-helikopters in Denali.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voet als maat."
+    }
+  },
+  {
+    "post_id": "2samop",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Zijn voeten waren koud' – legerfoto.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Meme."
+    }
+  },
+  {
+    "post_id": "18j52f3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Wildland-brandweerman (21) heeft achillespeesontsteking in beide voeten na een seizoen hielpijn; vraagt of hij kan doorgaan.",
+      "regions": [
+        "achilles",
+        "heel"
+      ],
+      "conditions": [
+        "achilles_tendinitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": "brandweerman",
+      "situations": [
+        "work_boots",
+        "hiking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "cortisone voor het seizoen",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Suggestie.",
+          "source_id": "kdhzzub"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m a wildland firefighter and pretty much all season I had pain in my heels",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben wildland-brandweerman en had bijna het hele seizoen pijn in mijn hielen."
+        },
+        {
+          "text": "Short answer: Take care of yourself and you'll be fine.",
+          "source_id": "kdhufxj",
+          "kind": "desire",
+          "nl_meaning": "Kort antwoord: zorg goed voor jezelf, dan komt het goed."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Medische context; alleen achtergrond voor hulpdiensten-hoek."
+    }
+  },
+  {
+    "post_id": "53jlh0",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Grap over warmte aan voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Meme."
+    }
+  }
+]

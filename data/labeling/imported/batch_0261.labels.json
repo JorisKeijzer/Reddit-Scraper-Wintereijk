@@ -1,0 +1,206 @@
+[
+  {
+    "post_id": "5l0zd3",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bruidsschoenen zoeken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bruiloft."
+    }
+  },
+  {
+    "post_id": "1csrn6a",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Uitgaven van moeder.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "q9cys7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Militair (355 upvotes): je koopt laarzen van $160 maar sokken van $0,50; investeer in goede sokken. Darn Tough massaal geprezen.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "militair",
+      "situations": [
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Darn Tough-sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": "Darn Tough",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen voetproblemen op Ranger School; drogen snel.",
+          "source_id": "hgv6o5n"
+        }
+      ],
+      "brands_mentioned": [
+        "Darn Tough",
+        "Fox River",
+        "Feetures"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$160 laarzen",
+        "$0,50 sokken",
+        "$26 sokken"
+      ],
+      "quotes": [
+        {
+          "text": "You spend $160 on good boots, but you still buy the basic training green socks.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Je geeft $160 uit aan goede laarzen, maar koopt nog steeds de groene standaardsokken."
+        },
+        {
+          "text": "Your feet will perform some of the toughest labor of any body part for nearly your entire life. Treasure them and treat them well.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je voeten doen bijna je hele leven het zwaarste werk van je hele lichaam. Koester ze en behandel ze goed."
+        },
+        {
+          "text": "Fox River makes my feet sweat way too much. And with Darn Tough if you’re in the field you can take them off for 15 minutes and they’re already dry",
+          "source_id": "hgvdaws",
+          "kind": "works",
+          "nl_meaning": "Van Fox River zweten mijn voeten veel te veel. Darn Toughs zijn na 15 minuten uit al droog."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Het 'dure schoen, goedkope binnenkant'-argument werkt ook voor zolen: wat het dichtst bij je voet zit, verdient de investering. Zweet/droog = koperhoek."
+    }
+  },
+  {
+    "post_id": "kl7tcq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Militair toont nieuwe hardloopschoenen ('je voeten zijn het waard'); reacties: Brooks Ghost tegen enkel-, scheen- en kniepijn; inserts nodig bij scheve slijtage.",
+      "regions": [
+        "legs_knees_back",
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "militair",
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks Ghost",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Weg met enkel-, scheen- en kniepijn.",
+          "source_id": "gh7norb"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Hoka",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Brooks Ghost. Goodbye ankle/shin/knee pain.",
+          "source_id": "gh7norb",
+          "kind": "works",
+          "nl_meaning": "Brooks Ghost. Dag enkel-, scheen- en kniepijn."
+        },
+        {
+          "text": "Real talk, I do need them good inserts. My shoes wear like a dodge stratus tires with a bad alignment.",
+          "source_id": "gh7c0td",
+          "kind": "desire",
+          "nl_meaning": "Eerlijk, ik heb echt goede inlegzolen nodig. Mijn schoenen slijten als banden van een auto met een slechte uitlijning."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beeldspraak 'slijt als banden met slechte uitlijning' = bruikbaar voor scheve-slijtage-uitleg."
+    }
+  }
+]

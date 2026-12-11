@@ -1,0 +1,124 @@
+[
+  {
+    "post_id": "2wos7m",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardlopen op sokken als openbaring.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Barefoot-anekdote."
+    }
+  },
+  {
+    "post_id": "mlhec3",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefoot-hardloper met nieuwe hielpijn na sprints.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sportblessure."
+    }
+  },
+  {
+    "post_id": "z8cfxh",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vader met doorgezakte voeten wil barefoot-schoenen maar vreest gebrek aan steun; community: versterken helpt, veel stopten met orthesen.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "aging"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "barefoot-schoenen",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Comfortabeler dan orthesen na 15 jaar.",
+          "source_id": "iyazk8r"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "He got fallen arches and was always told he needs shoes/sandals with a lot of arch support.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Hij heeft doorgezakte bogen en kreeg altijd te horen dat hij schoenen met veel boogsteun nodig heeft."
+        },
+        {
+          "text": "I find barefoot shoes to be significantly more comfortable and quickly tossed all t",
+          "source_id": "iyazk8r",
+          "kind": "objection",
+          "nl_meaning": "Ik vind barefoot-schoenen veel comfortabeler en gooide al mijn steunzolen snel weg."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Barefoot-tegenbeweging: 'versterken i.p.v. steunen'. Positioneer als hulp tijdens lange diensten, niet als levenslange oplossing."
+    }
+  }
+]

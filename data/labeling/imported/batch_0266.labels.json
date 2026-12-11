@@ -1,0 +1,404 @@
+[
+  {
+    "post_id": "4jk5dn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Sneakerliefhebber haat nette schoenen ('de maatschappij dwingt me mijn voeten te straffen') en zoekt de comfortabelste.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "office"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Ecco nette schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Comfort, duurzaamheid en prijs.",
+          "source_id": "d37dsov"
+        },
+        {
+          "solution": "Rockport / Cole Haan",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Comfortabel.",
+          "source_id": "d37ath0"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Ecco",
+        "Rockport",
+        "Cole Haan"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "But I'm grown up now and society dictates that I punish my feet by wearing the dam",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Maar ik ben nu volwassen en de maatschappij schrijft voor dat ik mijn voeten straf met die verdomde nette schoenen."
+        },
+        {
+          "text": "I have to wear dress shoes everyday for work. I've had very good luck with Ecco dress shoes in terms of comfort, durability, and value for the cost.",
+          "source_id": "d37dsov",
+          "kind": "works",
+          "nl_meaning": "Ik moet elke dag nette schoenen dragen voor werk. Ecco bevalt me goed qua comfort, duurzaamheid en prijs."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode-hoek: 'je voeten straffen voor de dresscode'. Kopidee: 'Nette schoen, geen straf.'"
+    }
+  },
+  {
+    "post_id": "8e0o31",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Student twijfelt over $180 schoenen voor zomerbaan van 200+ uur per maand; Frugal zegt ja (Vimes boot theory, Thorogood na 2 jaar nog goed).",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Thorogood-werklaarzen $180",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na 2 jaar nog even comfortabel.",
+          "source_id": "dxrkcq1"
+        }
+      ],
+      "brands_mentioned": [
+        "Thorogood",
+        "Converse",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$180 schoenen"
+      ],
+      "quotes": [
+        {
+          "text": "Yes, I know it's a lot to spend on shoes, but if you're on your feet all day you'll need quality shoes.",
+          "source_id": "dxrh2ju",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ja, het is veel geld voor schoenen, maar als je de hele dag staat heb je kwaliteit nodig."
+        },
+        {
+          "text": "Having screwed up my feet wearing Converse for years outside of work I now have to buy some damn good shoes for work and everyday use.",
+          "source_id": "dxrp25e",
+          "kind": "fails",
+          "nl_meaning": "Na jarenlang Converse dragen heb ik mijn voeten verpest en moet ik nu verdomd goede schoenen kopen."
+        },
+        {
+          "text": "It is so very worth it to have no pain in me feet after a day of work.",
+          "source_id": "dxrp25e",
+          "kind": "works",
+          "nl_meaning": "Het is het zo waard om na een werkdag geen pijn in mijn voeten te hebben."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer prijsweerlegging vanuit Frugal (Vimes boot theory)."
+    }
+  },
+  {
+    "post_id": "lbnu76",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Zorgmedewerker: werklaarzen doen pijn aan voeten en knieën; zoekt sneakers voor afwisseling. Tips: rotatie Brooks/KURU, Crocs Professional, laten aanmeten.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "zorgmedewerker",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "rotatie Brooks/KURU/Crocs Professional",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Rotatie.",
+          "source_id": "glv2kbe"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Redden voeten en onderrug.",
+          "source_id": "glvozkv"
+        },
+        {
+          "solution": "aanmeten en looppatroon in hardloopwinkel",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Iedereen is anders.",
+          "source_id": "glvang1"
+        }
+      ],
+      "brands_mentioned": [
+        "Bala",
+        "Brooks",
+        "KURU",
+        "Crocs",
+        "Hoka",
+        "Clove",
+        "Under Armour",
+        "Asics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m on my feet a lot at work and these boots are a pain in my feet, and knees.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik sta veel op mijn werk en deze laarzen doen pijn aan mijn voeten en knieën."
+        },
+        {
+          "text": "Hokas have saved my feet and lower back. They are kind of ugly, but so super comfortable!",
+          "source_id": "glvozkv",
+          "kind": "works",
+          "nl_meaning": "Hoka's hebben mijn voeten en onderrug gered. Een beetje lelijk, maar superfijn!"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Rotatie als norm in de zorg."
+    }
+  },
+  {
+    "post_id": "14jzg0k",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Bartender (7-8 jaar horeca) kocht eindelijk goede antislipschoenen met goede zool: na 8 uur voeten prima, minder rugpijn.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": "7-8 jaar",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede antislipschoenen met goede zool",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "'GAME CHANGER'.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken 25-35 mmHg",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbevolen (45 upvotes).",
+          "source_id": "jpocdtb"
+        },
+        {
+          "solution": "Shoes for Crews",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Behandelt voeten goed.",
+          "source_id": "jpo2jep"
+        }
+      ],
+      "brands_mentioned": [
+        "Shoes for Crews"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I got my first pair of actually good nonslip shoes with a good sole. THIS IS A GAME CHANGER.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Ik kocht mijn eerste paar echt goede antislipschoenen met een goede zool. DIT IS EEN GAMECHANGER."
+        },
+        {
+          "text": "8 hours into my shift today my feet feel great, my back doesn’t hurt as much",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Na 8 uur dienst voelen mijn voeten zich prima en doet mijn rug minder pijn."
+        },
+        {
+          "text": "Amazing how your feet can affect the rest of your body isn't it?",
+          "source_id": "jpo0nch",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ongelooflijk hoe je voeten de rest van je lichaam beïnvloeden, hè?"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Ervaringsverhaal 'na 7 jaar eindelijk' = advertorial-structuur. 'Voeten beïnvloeden je hele lichaam' = mechanisme-haakje (rug)."
+    }
+  },
+  {
+    "post_id": "vmg1y4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Na 2 jaar thuiswerken begonnen bij Target: invaliderende pijn na elke dienst, bijna huilend; voelt zich een 'baby' omdat collega's er geen last van lijken te hebben.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "Target-medewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": "net begonnen",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers GoWalk",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Werkte een dag, later beter.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'walking on pillows'.",
+          "source_id": "ie1furp"
+        },
+        {
+          "solution": "voeten omhoog in pauze en thuis",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bloedtoevoer.",
+          "source_id": "ie1o4bc"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just started at Target after being WFH for two years and I am in debilitating pain after every shift, mainly my feet.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben net begonnen bij Target na twee jaar thuiswerken en heb na elke dienst invaliderende pijn, vooral aan mijn voeten."
+        },
+        {
+          "text": "Everyone else seems so unbothered so I feel like such a baby",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Iedereen lijkt er geen last van te hebben, dus ik voel me zo'n baby."
+        },
+        {
+          "text": "When I first started there were times when I got home and it took everything I had just to get out of the car and walk into the house.",
+          "source_id": "ie0xyw0",
+          "kind": "impact_on_life",
+          "nl_meaning": "In het begin kostte het me soms alles om uit de auto te stappen en naar binnen te lopen."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste-maand-hoek: overgang thuiswerk → staand werk; schaamte ('voel me een baby') = emotioneel haakje."
+    }
+  }
+]
