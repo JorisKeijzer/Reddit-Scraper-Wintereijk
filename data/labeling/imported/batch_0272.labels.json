@@ -1,0 +1,188 @@
+[
+  {
+    "post_id": "vs29s9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bergwandelaar met fasciitis na lange tochten (ochtendpijn in boog en hiel) draagt al 2 jaar dezelfde Columbia-boots; wil blijven wandelen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's PF-inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Pijn binnen een paar weken weg.",
+          "source_id": "ieyo58z"
+        },
+        {
+          "solution": "schoenen met veel boogsteun",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Bleef fasciitis houden.",
+          "source_id": "iez83di"
+        }
+      ],
+      "brands_mentioned": [
+        "Columbia",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wake up with pain in my arches and heels that subside throughout the day",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik word wakker met pijn in mijn bogen en hielen die gedurende de dag afneemt."
+        },
+        {
+          "text": "Dr Scholl's plantar fasciitis insoles fixed my pain within a couple of weeks.",
+          "source_id": "ieyo58z",
+          "kind": "works",
+          "nl_meaning": "De fasciitis-zolen van Dr. Scholl's losten mijn pijn binnen een paar weken op."
+        },
+        {
+          "text": "I got plantar when I started wearing a shoe with 0 arch support.",
+          "source_id": "ieyq2k7",
+          "kind": "pain",
+          "nl_meaning": "Ik kreeg fasciitis toen ik schoenen zonder boogsteun ging dragen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Ochtendpijn = klassiek herkenningsmoment. Twee jaar oude boots = versleten binnenkant."
+    }
+  },
+  {
+    "post_id": "1wxnjr9",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wandelschoenen voor vrouwen met grote voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Maatvraag."
+    }
+  },
+  {
+    "post_id": "tqjggv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw zoekt nieuwe wandelboots voor echtgenoot met slopende hielpijn; denkt dat oude boots te weinig flex en demping hebben.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Keen + Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voor hielsteun.",
+          "source_id": "i2hkwyw"
+        },
+        {
+          "solution": "oefeningen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Tegen hielpijn bij fasciitis.",
+          "source_id": "i2hu979"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Oboz",
+        "Hoka",
+        "Keen",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Then get some Super Feet for heel support.",
+          "source_id": "i2hkwyw",
+          "kind": "works",
+          "nl_meaning": "Neem er dan Superfeet bij voor hielsteun."
+        },
+        {
+          "text": "If it’s planters fasciitis, his problem is more than the wrong boots or shoes.",
+          "source_id": "i2hu979",
+          "kind": "objection",
+          "nl_meaning": "Als het fasciitis is, gaat zijn probleem verder dan de verkeerde schoenen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner als koper: vrouw zoekt voor man. Advertorial kan partner aanspreken."
+    }
+  }
+]

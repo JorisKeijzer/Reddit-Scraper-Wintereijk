@@ -1,0 +1,265 @@
+[
+  {
+    "post_id": "1vjqz2i",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Wandelaar krijgt al na 6.000-8.000 stappen pijnlijke voeten terwijl anderen 20.000 doen; draagt waterdichte Merrells en wisselt al tussen twee paar.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks Ghost Max",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Kan zonder niet 10.000 stappen.",
+          "source_id": "p2nfxoc"
+        },
+        {
+          "solution": "stretchen/PT-oefeningen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hielp.",
+          "source_id": "p2nu61x"
+        },
+        {
+          "solution": "schoenen elke 500 mijl vervangen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Wekenlang pijn tot hij dat ging doen.",
+          "source_id": "p2ny0qf"
+        }
+      ],
+      "brands_mentioned": [
+        "Merrell",
+        "Brooks",
+        "Asics",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$109"
+      ],
+      "quotes": [
+        {
+          "text": "I see many posts about people doing upwards of 20,000 steps, but my feet hurt between 6000 and 8000 steps!",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik zie veel posts over mensen die 20.000 stappen doen, maar mijn voeten doen al pijn na 6000 tot 8000 stappen!"
+        },
+        {
+          "text": "Make sure you're replacing your shoes every 500 miles. I used to not do this and I dealt with the pain for weeks bc I just though I walked a lot.",
+          "source_id": "p2ny0qf",
+          "kind": "buying_trigger",
+          "nl_meaning": "Vervang je schoenen elke 500 mijl. Ik deed dat niet en had wekenlang pijn omdat ik dacht dat het kwam doordat ik veel liep."
+        },
+        {
+          "text": "Brooks Ghost Max! I can't do my 10,000 steps a day without them.",
+          "source_id": "p2nfxoc",
+          "kind": "works",
+          "nl_meaning": "Brooks Ghost Max! Zonder kan ik mijn 10.000 stappen niet halen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Ik dacht dat het gewoon van het vele lopen kwam' = herkenbaar moment; versleten demping als verborgen oorzaak, vervangritme als koopmoment."
+    }
+  },
+  {
+    "post_id": "1v9xz5p",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Oproep aan genezen fasciitis-patiënten: wat hielp het meest? Antwoorden: rust + podotherapeut-zolen, kuitstretches, nieuwe schoenen, custom inserts van $500.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "rust en orthesen van podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Daarna geleidelijk opbouwen.",
+          "source_id": "p0h6r6g"
+        },
+        {
+          "solution": "kuitstretches",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na alle andere middelen het enige dat hielp.",
+          "source_id": "p0hc6e5"
+        },
+        {
+          "solution": "custom orthotics $500 + minder lopen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Binnen 10 dagen genezen.",
+          "source_id": "p0hrqov"
+        },
+        {
+          "solution": "nieuwe schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Kort antwoord.",
+          "source_id": "p0hkoos"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$500"
+      ],
+      "quotes": [
+        {
+          "text": "Tried pretty much every other remedy and nothing fixed it until I started stretching my calves properly.",
+          "source_id": "p0hc6e5",
+          "kind": "works",
+          "nl_meaning": "Bijna elk ander middel geprobeerd en niets hielp tot ik mijn kuiten goed ging rekken."
+        },
+        {
+          "text": "Once I caved and bought the $500 orthotic custom molded inserts, along with easing up on walking for a bit (as exercise), within 10 days I was completely cured.",
+          "source_id": "p0hrqov",
+          "kind": "buying_trigger",
+          "nl_meaning": "Toen ik eindelijk toegaf en de custom inlegzolen van $500 kocht, en wat minder ging wandelen, was ik binnen 10 dagen volledig genezen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "'Toen ik eindelijk toegaf' = uitstelgedrag tot de pijn wint. $500 custom als prijsanker. Genezingsclaims niet overnemen."
+    }
+  },
+  {
+    "post_id": "1kfh003",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wandelaar (241 upvotes) moet elke twee maanden $150+ uitgeven aan nieuwe orthopedische schoenen (300 mijl); vraagt om betaalbare alternatieven.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking",
+        "after_injury"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthesen van podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies: corrigeert gang en spaart schoenen.",
+          "source_id": "mqqp4cm"
+        },
+        {
+          "solution": "Hoka om te lopen, Oofos thuis",
+          "category": "shoes",
+          "brand_or_product": "Hoka/Oofos",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Oofos zijn voor herstel, niet voor beton.",
+          "source_id": "mqr0a9r"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Oofos",
+        "Fleet Feet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150 per twee maanden"
+      ],
+      "quotes": [
+        {
+          "text": "Growing up is realizing I will have to buy expensive orthopedic shoes every few months.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Volwassen worden is beseffen dat ik om de paar maanden dure orthopedische schoenen moet kopen."
+        },
+        {
+          "text": "However I won’t lie that I’m super bummed to have to spend over $150 every two months to keep up with my walking habits.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik ga niet liegen: ik baal ervan dat ik elke twee maanden meer dan $150 moet uitgeven om te blijven wandelen."
+        },
+        {
+          "text": "They can help fix your gait and save your shoes (and back and knees.)",
+          "source_id": "mqqp4cm",
+          "kind": "desire",
+          "nl_meaning": "Ze kunnen je gang verbeteren en je schoenen sparen (en je rug en knieën)."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterke kosten-hoek: $150 per twee maanden voor schoenen vs. een zool vervangen. 'Spaar je schoenen' als bijkomend voordeel."
+    }
+  }
+]

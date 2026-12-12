@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 11 december 2026, op basis van 955 gelabelde threads, waarvan 611 relevant, en 1.284 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 12 december 2026, op basis van 985 gelabelde threads, waarvan 630 relevant, en 1.334 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -8,7 +8,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 
 1. **Herkenbare opening in de woorden van de klant.** Pijn (176 citaten) en impact op het leven (81) zijn het talrijkst. Begin met een moment, niet met een product: *"by the time I get home I'm waddling from my truck into my house"*.
 2. **De mislukte oplossingen benoemen.** Er zijn 121 citaten over wat níet werkte. De lezer heeft al dingen geprobeerd, en een advertorial die dat erkent, wint vertrouwen. Voorbeelden: *"I'm about 4 brands in and can't find a decent pair"* en *"I even use Power Step insoles and they (my feet) still hurt after several hours"*.
-3. **Een geloofwaardig mechanisme, geen wonder.** Het sterkste mechanisme in de data is **stevig in plaats van zacht**: *"soft squishy soles feel great for an hour"* (47 upvotes) en *"Crocs have really poor arch support, even though they feel cushy as fuck"* en *"found the memory foam products only made it worse"*. Kort gezegd: *"They are easy on your feet but hard on your back."* Staan is iets anders dan lopen: *"I honestly think EVA running shoes are horrible to stand in all day, too soft and break down so painfully quickly."* En positief: *"No they dont massage your feet, but they give you proper support and absolutely save your legs, feet, and back."* Koper hoort hier als **materiaal** bij (tegen geur en voor frisheid), niet als geneesmiddel.
+3. **Een geloofwaardig mechanisme, geen wonder.** Het sterkste mechanisme in de data is **stevig in plaats van zacht**: *"soft squishy soles feel great for an hour"* (47 upvotes) en *"Crocs have really poor arch support, even though they feel cushy as fuck"* en *"found the memory foam products only made it worse"*. Kort gezegd: *"They are easy on your feet but hard on your back."* Staan is iets anders dan lopen: *"I honestly think EVA running shoes are horrible to stand in all day, too soft and break down so painfully quickly."* En positief: *"No they dont massage your feet, but they give you proper support and absolutely save your legs, feet, and back."* Dikke foam voelt in de winkel goed en valt later tegen: *"They were comfortable at first, but the thick foamy bottoms actually ended up causing me issues."* Koper hoort hier als **materiaal** bij (tegen geur en voor frisheid), niet als geneesmiddel.
 4. **De bezwaren vóór zijn.** Duurzaamheid is daarbij het grootste gat: "ingezakt/versleten" is de vaakste productklacht (40), en koperzolen van de concurrent zakken in twee maanden in. Er zijn 140 bezwaar-citaten. De vaakste:
    - "Past niet in mijn schoen": *"the shoes are too tight to have inserts"*.
    - "Extra spul in mijn schoen": *"My feet get claustrophobic"*.
@@ -35,6 +35,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Haakje:** *"going from 100 steps a day to 15,000 steps a day is killing me"*, *"about a month is average"* en *"The first 3 weeks will always be the worst"*.
 - **Zorgopening:** *"The poop and throw up isn’t even my biggest complaint, it’s my feet."* (nieuwe zorgassistent).
 - **Schaamte als haakje:** *"Everyone else seems so unbothered so I feel like such a baby"* (Target, na twee jaar thuiswerken). Kopidee: "Je bent geen aansteller."
+- **Keuken:** een nieuwe lijnkok: *"I was only there for 6 hours and my feet were killing me! It took all night of resting to finally feel normal again."* Een collega als prijsargument: *"Spending some money on good shoes is cheaper than back/knee/foot surgery in the future"*.
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -75,6 +76,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Kopidee:** "Schoenen van €30, voeten die het na 10 uur nog doen: waarom bartenders hun zool vervangen en niet hun schoen."
 - **Tweede kop:** *"You don't have a $20 pair of shoes job."* Een kok over zijn oplossing: *"I pay $60-70 for the shoes, and $30 for the insoles, and my plantar fasciitis doesn't bother me anymore."*
 - **Aanbodidee, een 2-pack om af te wisselen:** *"You can also just swap out insole sets. I have to do this with my steel toes since having more than one set would be over $600 lol"*. Dagelijks wisselen laat de zolen drogen, wat goed past bij de koper- en frisheidsclaim. Op 8 december kwamen er drie onafhankelijke bevestigingen bij: *"Pro level: 2 pairs of shoes with insoles, rotate so the foam decompresses between shifts"* (bartender), *"I have a couple inserts I rotate because I only have one pair of work shoes."* (zorgassistent) en *"The foam decompresses."* (Target).
+- **Kostenhoek (12 december):** een wandelaar (241 upvotes): *"I’m super bummed to have to spend over $150 every two months"* aan nieuwe schoenen. Het antwoord in een andere thread: *"Have you looked into insoles, rather than new shoes entirely?"* en *"Expensive (for insoles) but worth it, and cheaper than new shoes."* Kopidee: "Elke twee maanden €150 voor nieuwe schoenen? Vervang de zool, niet de schoen."
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

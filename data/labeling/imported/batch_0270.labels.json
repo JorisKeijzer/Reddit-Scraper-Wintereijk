@@ -1,0 +1,171 @@
+[
+  {
+    "post_id": "1hxj6fg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Weekendwandelaar met fasciitis zoekt inlegzolen voor nieuwe Salomons; antwoorden: stretches, lacrossebal, nachtspalk, custom orthotics, Stride Soles.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "stretches + goede binnenschoenen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "90% van het herstel buiten de inserts.",
+          "source_id": "m69pu33"
+        },
+        {
+          "solution": "lacrossebal rollen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Game changer; tennisbal te zacht.",
+          "source_id": "m69s67v"
+        },
+        {
+          "solution": "nachtspalken",
+          "category": "night_splint",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hielp het meest na fysio, podotherapeut en chirurg.",
+          "source_id": "m6a90tw"
+        },
+        {
+          "solution": "operatie",
+          "category": "surgery",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Werkte niet.",
+          "source_id": "m69njg6"
+        },
+        {
+          "solution": "Stride Soles",
+          "category": "otc_insole",
+          "brand_or_product": "Stride Soles",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "DPT ziet meer succes dan met Powerstep.",
+          "source_id": "mg4hseq"
+        }
+      ],
+      "brands_mentioned": [
+        "Salomon",
+        "Stride Soles",
+        "Powerstep"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "90% of what helped my PF was stuff I did outside of special inserts.",
+          "source_id": "m69pu33",
+          "kind": "objection",
+          "nl_meaning": "90% van wat mijn fasciitis hielp, deed ik buiten speciale inlegzolen om."
+        },
+        {
+          "text": "Game changer for me. It was a lacrosse ball.",
+          "source_id": "m69s67v",
+          "kind": "works",
+          "nl_meaning": "Voor mij een game changer: een lacrossebal."
+        },
+        {
+          "text": "I have started prescribing Stride Soles to my patients (i'm a DPT), and they have found more success with those insoles than the powersteps which I used to recommend.",
+          "source_id": "mg4hseq",
+          "kind": "works",
+          "nl_meaning": "Ik schrijf mijn patiënten nu Stride Soles voor (ik ben fysiotherapeut); daarmee hebben ze meer succes dan met de Powersteps die ik vroeger aanraadde."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Bezwaar: 'de zool is maar 10%'. Positioneer zool als onderdeel van een routine (rollen, rekken)."
+    }
+  },
+  {
+    "post_id": "ltgv9v",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Carbonplaat-racers voor brede voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wedstrijdschoenen."
+    }
+  },
+  {
+    "post_id": "n1hb95",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Carbon racing-schoenen voor brede voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wedstrijdschoenen."
+    }
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "post_id": "1hol3e3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Hoka Clifton 9 (na 3D-scan aanbevolen) geven na een mijl al pijn in boog en hiel; komt van platte Brooks zonder steun.",
+      "regions": [
+        "arch",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Clifton 9",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijn in boog en hiel na een mijl.",
+          "source_id": "post"
+        },
+        {
+          "solution": "terug naar Brooks",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hoka's geretourneerd.",
+          "source_id": "m4amu73"
+        },
+        {
+          "solution": "Saucony",
+          "category": "shoes",
+          "brand_or_product": "Saucony",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Licht en comfortabel; Hoka en On deden pijn.",
+          "source_id": "m4am4j8"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Brooks",
+        "On",
+        "Saucony"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "After about a mile my feet were hurting pretty badly in the arch and towards my heel.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na ongeveer een mijl deden mijn voeten flink pijn in de boog en richting de hiel."
+        },
+        {
+          "text": "Every pair of Hokas I’ve had hurt my feet so bad. ON shoes are just as bad.",
+          "source_id": "m4am4j8",
+          "kind": "fails",
+          "nl_meaning": "Elk paar Hoka's dat ik had, deed vreselijk pijn. On-schoenen zijn net zo erg."
+        },
+        {
+          "text": "going from an unsupportive shoe to a highly supportive/orthopedic running shoe would require a bit of a transition period.",
+          "source_id": "m4aebbt",
+          "kind": "objection",
+          "nl_meaning": "Van een schoen zonder steun naar een sterk ondersteunende schoen vraagt een overgangsperiode."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wenperiode benoemen: nieuwe steun kan eerst onwennig zijn. Ook 3D-scan garandeert geen succes, dus proefperiode is belangrijk."
+    }
+  },
+  {
+    "post_id": "1qy323k",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wandelschoenen met brede neus gezocht.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Pasvorm, geen pijn."
+    }
+  },
+  {
+    "post_id": "i0jjb9",
+    "label": {
+      "relevant": true,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Duitser overweegt Barfußschuhe voor betere houding; goedkope Amazon-variant voelt niet echt blootsvoets en houding blijft slecht.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goedkope barefoot-schoenen (WHITIN)",
+          "category": "barefoot_minimal",
+          "brand_or_product": "WHITIN",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Meer verwacht.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Wildling",
+          "category": "barefoot_minimal",
+          "brand_or_product": "Wildling",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Vriendin en kennissen zweren erbij.",
+          "source_id": "fzps7go"
+        },
+        {
+          "solution": "tenen trainen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Schoen alleen is niet genoeg.",
+          "source_id": "fzps1qe"
+        }
+      ],
+      "brands_mentioned": [
+        "WHITIN",
+        "Wildling",
+        "Vivobarefoot",
+        "Skinners"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "80-100€"
+      ],
+      "quotes": [
+        {
+          "text": "habe ich das gefühl, ich stehe da genauso haltungsgeschädigt drin, wie in normalen Schuhen und irgendwie habe ich insgesamt mehr erwartet.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb het gevoel dat ik er net zo slecht in sta als in gewone schoenen; ik had meer verwacht."
+        },
+        {
+          "text": "Mit Schuhen alleine ist die Sache nicht getan.",
+          "source_id": "fzps1qe",
+          "kind": "objection",
+          "nl_meaning": "Met schoenen alleen ben je er niet."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "DE-markt: Barfuß-trend; Wildling-prijsniveau €80-100. 'Mehr erwartet' = teleurstelling over goedkope oplossing."
+    }
+  },
+  {
+    "post_id": "1sksac4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Levenslange Skechers-drager krijgt pijn in de voorvoet; slip-ins helpen niet. Advies: eerst inlegzolen (Superfeet) i.p.v. nieuwe schoenen; Skechers werd memory foam.",
+      "regions": [
+        "forefoot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duur voor een zool, maar goedkoper dan nieuwe schoenen.",
+          "source_id": "og1j3q4"
+        },
+        {
+          "solution": "gel-hielcups",
+          "category": "heel_cup_gel_pad",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Game changer.",
+          "source_id": "og1rdp2"
+        },
+        {
+          "solution": "Skechers met memory foam",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Moest stoppen met Skechers.",
+          "source_id": "og1q8tg"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Superfeet",
+        "Hoka",
+        "Sorel",
+        "Keen",
+        "Merrell",
+        "Asics",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Have you looked into insoles, rather than new shoes entirely?",
+          "source_id": "og1j3q4",
+          "kind": "buying_trigger",
+          "nl_meaning": "Heb je naar inlegzolen gekeken in plaats van helemaal nieuwe schoenen?"
+        },
+        {
+          "text": "Expensive (for insoles) but worth it, and cheaper than new shoes.",
+          "source_id": "og1j3q4",
+          "kind": "objection",
+          "nl_meaning": "Duur (voor inlegzolen), maar het waard, en goedkoper dan nieuwe schoenen."
+        },
+        {
+          "text": "I had to give up Skechers when they moved to memory foam.",
+          "source_id": "og1q8tg",
+          "kind": "fails",
+          "nl_meaning": "Ik moest stoppen met Skechers toen ze overstapten op memory foam."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsframing: 'goedkoper dan nieuwe schoenen'. Memory foam faalt opnieuw (vgl. eerdere runs)."
+    }
+  },
+  {
+    "post_id": "1aqduxo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe lijnkok: voeten 'killing me' na 6 uur; vraagt of het went. Advies: goede schoenen/inlegzolen, op rubbermatten blijven, compressiesokken; eerste dagen zijn het zwaarst.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": "dagen",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede schoenen en/of inlegzolen + rubbermatten",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Op de matten blijven hielp echt.",
+          "source_id": "kqcbm8o"
+        },
+        {
+          "solution": "compressiesokken/-sleeves",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Helpt tegen zwelling na 10 uur staan.",
+          "source_id": "kqcfmy3"
+        },
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Rugklachten verdwenen.",
+          "source_id": "kqdq3p1"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I was only there for 6 hours and my feet were killing me! It took all night of resting to finally feel normal again.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik was er maar 6 uur en mijn voeten deden vreselijk pijn! Ik moest de hele nacht rusten om me weer normaal te voelen."
+        },
+        {
+          "text": "Spending some money on good shoes is cheaper than back/knee/foot surgery in the future",
+          "source_id": "kqcc7kp",
+          "kind": "buying_trigger",
+          "nl_meaning": "Wat geld uitgeven aan goede schoenen is goedkoper dan later een rug-, knie- of voetoperatie."
+        },
+        {
+          "text": "your feet are extra sore the first few days you’re using them more, then, gradually, they become less and less sore as time goes on.",
+          "source_id": "kqcdrcf",
+          "kind": "objection",
+          "nl_meaning": "De eerste dagen zijn je voeten extra pijnlijk, daarna wordt het geleidelijk minder."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kern-doelgroep: eerste week in een staande baan = koopmoment (bevestigt eerdere bevinding). 'Goedkoper dan een operatie later' als prijsargument."
+    }
+  }
+]

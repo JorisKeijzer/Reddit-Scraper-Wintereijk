@@ -1,0 +1,208 @@
+[
+  {
+    "post_id": "e0nqw8",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Beste/slechtste hardloopschoenen ooit.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sportschoenkeuze."
+    }
+  },
+  {
+    "post_id": "1v1rupv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wandelaar met schoenen van $90 en platvoet rechts voelt pijn en vermoeidheid aan het eind van lange wandelingen; vraagt hoeveel anderen uitgeven.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's inserts in goedkope boots",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen klachten bij 6-10 mijl.",
+          "source_id": "oyprywp"
+        },
+        {
+          "solution": "twee paar afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Wisselt elke 6-8 maanden, rouleert 2 paar.",
+          "source_id": "oypms56"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Skechers",
+        "Brooks",
+        "Nike",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$90",
+        "$170",
+        "$175",
+        "$140",
+        "$70",
+        "$75"
+      ],
+      "quotes": [
+        {
+          "text": "I’m mindful that, as an avid walker, my foot health is crucial. I’m just trying to get a better picture of what it means to prioritize my foot health.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Als fervent wandelaar weet ik dat mijn voetgezondheid cruciaal is. Ik wil beter begrijpen wat het betekent om die voorop te zetten."
+        },
+        {
+          "text": "I bought hiking boots from Amazon under $100 I added dr scholls inserts. I’m not having any issues.",
+          "source_id": "oyprywp",
+          "kind": "works",
+          "nl_meaning": "Ik kocht wandelboots onder de $100 op Amazon en deed er Dr. Scholl's-inlegzolen in. Geen problemen."
+        },
+        {
+          "text": "I rotate between 2 pair of Nike Pegasus 41’s",
+          "source_id": "oypms56",
+          "kind": "works",
+          "nl_meaning": "Ik wissel tussen twee paar Nike Pegasus 41."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsanker: mensen betalen $140-175 voor schoenen; goedkope schoen + goede zool wordt als alternatief genoemd. Rouleren van 2 paar keert terug."
+    }
+  },
+  {
+    "post_id": "1keytan",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Barefoot-schoenen losten kniepijn op, maar bij langere afstanden ging de enkel pijn doen; hoge stack doet knieën pijn.",
+      "regions": [
+        "ankle",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "barefoot-schoenen",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Kniepijn weg, enkelpijn bij >4 mijl.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Clifton 9",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Fasciitis beter bij de een, knieën kapot bij de ander.",
+          "source_id": "mqmyk6y"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Asics",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I switched to barefoot shoes a while back and they solved my knee pain but when I started doing longer distances (4 miles or more) my ankle started hurting.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik ben overgestapt op barefoot-schoenen; die losten mijn kniepijn op, maar bij langere afstanden ging mijn enkel pijn doen."
+        },
+        {
+          "text": "My plantar fasciitis has never been better thanks to the Clifton 9",
+          "source_id": "mqmyk6y",
+          "kind": "works",
+          "nl_meaning": "Mijn fasciitis plantaris is nog nooit zo goed geweest dankzij de Clifton 9."
+        },
+        {
+          "text": "The high stack or the ultra cushioning wreaked havoc on my knees.",
+          "source_id": "mqmnw1h",
+          "kind": "fails",
+          "nl_meaning": "De hoge zool of de extreme demping richtte ravage aan in mijn knieën."
+        },
+        {
+          "text": "Every foot is different. Every body type is different.",
+          "source_id": "mqmw67u",
+          "kind": "objection",
+          "nl_meaning": "Elke voet is anders. Elk lichaam is anders."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bezwaar 'elke voet is anders' komt steeds terug: bied proefperiode/garantie. Extreme demping helpt niet iedereen."
+    }
+  }
+]

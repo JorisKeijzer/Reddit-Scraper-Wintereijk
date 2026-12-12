@@ -1,0 +1,245 @@
+[
+  {
+    "post_id": "1jj8nwi",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon (257 lbs, aan het afvallen) met X-benen en platvoeten heeft pijn bij lopen; geprobeerde inlegzolen voelden raar of maakten het erger.",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "orthotic insoles"
+      ],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthopedische inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Voelen raar of verergeren pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Opbouwen, elke dag een beetje.",
+          "source_id": "mjlg9gi"
+        },
+        {
+          "solution": "fysiotherapeut",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "mjlh9bg"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "insoles.com"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Orthotic insoles — I’ve tried some, but they either feel awkward or make the pain worse.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Orthopedische inlegzolen: ik heb er een paar geprobeerd, maar ze voelen raar of maken de pijn erger."
+        },
+        {
+          "text": "Super feet 🦶 insoles- they are found at rei and Dicks etc. they are worth it! Work up to them a little each day.",
+          "source_id": "mjlg9gi",
+          "kind": "works",
+          "nl_meaning": "Superfeet-zolen, te koop bij REI en Dick's: ze zijn het waard! Bouw ze elke dag een beetje op."
+        },
+        {
+          "text": "for knock knees u wanna look for shoes with; arch support, deep heel cups, firm midsoles and medial posting.",
+          "source_id": "mjl8hzu",
+          "kind": "desire",
+          "nl_meaning": "Bij X-benen wil je schoenen met boogsteun, diepe hielkom, stevige tussenzool en mediale steun."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gewichtsverlies-doelgroep: wil bewegen maar voeten remmen. 'Opbouwen' als gebruiksinstructie tegen het 'voelt raar'-bezwaar."
+    }
+  },
+  {
+    "post_id": "1xj4tj2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met gediagnosticeerde fasciitis zoekt heel comfortabele schoenen voor lange afstanden; Brooks, Hoka, Finn Comfort en Orthofit worden genoemd.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks (60 paar weggegeven)",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Draagt alleen nog Brooks.",
+          "source_id": "19rv1errton9c"
+        },
+        {
+          "solution": "Brooks Ghost Max",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hielp.",
+          "source_id": "19rv1wua7hoea"
+        },
+        {
+          "solution": "Orthofit-schoenen",
+          "category": "shoes",
+          "brand_or_product": "Orthofit",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Een jaar gedragen; fasciitis weg.",
+          "source_id": "19rvq08x8c2pw"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Hoka",
+        "Finn Comfort",
+        "Orthofit"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I donated 60 pairs of shoes and bought 6 pairs of Brooks. That is all I wear. If I’m invited somewhere that I cannot wear brooks, I’m not going lol",
+          "source_id": "19rv1errton9c",
+          "kind": "works",
+          "nl_meaning": "Ik heb 60 paar schoenen weggegeven en 6 paar Brooks gekocht. Meer draag ik niet. Kan ik ergens geen Brooks aan, dan ga ik niet."
+        },
+        {
+          "text": "Will always recommend getting your feet scanned at a running store",
+          "source_id": "19rv93mta4lok",
+          "kind": "desire",
+          "nl_meaning": "Ik raad altijd aan je voeten te laten scannen bij een hardloopwinkel."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "'Ik ga niet als ik mijn schoenen niet aan mag' = pijn bepaalt sociaal leven. Sterke opening voor advertorial."
+    }
+  },
+  {
+    "post_id": "9iz5gv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Beginnende hardloper met zeer hoge voetbogen krijgt pijn onder de boog; arts adviseert inlegzolen; reacties: podotherapeut en custom orthotics, verzekering betaalt niet.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "custom orthotics via podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen OTC-optie werkt bij hoge bogen.",
+          "source_id": "e6njgz6"
+        },
+        {
+          "solution": "tennisbal/shiatsu-massage",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Uitrollen.",
+          "source_id": "e6nu8oy"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have very high arches and no over the counter option",
+          "source_id": "e6njgz6",
+          "kind": "fails",
+          "nl_meaning": "Ik heb heel hoge bogen en geen enkele zool uit de winkel..."
+        },
+        {
+          "text": "My insurance won't pay for mine and my arches are also incredibly high.",
+          "source_id": "e6nlg7z",
+          "kind": "objection",
+          "nl_meaning": "Mijn verzekering betaalt de mijne niet, en mijn bogen zijn ook ontzettend hoog."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hoge bogen voelen zich vergeten door standaardzolen; verzekering vergoedt custom niet = prijsgat."
+    }
+  }
+]

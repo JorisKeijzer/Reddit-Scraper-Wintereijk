@@ -1,0 +1,182 @@
+[
+  {
+    "post_id": "gbxrqv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Discussie over platvoeten: stabiliteitsschoenen vs. neutraal; meerdere lopers vinden stabiliteit of custom orthotics juist schadelijk.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "stabiliteitsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Een 'vreselijke fout'.",
+          "source_id": "fp8faau"
+        },
+        {
+          "solution": "custom orthotics",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Veroorzaakten meer blessures.",
+          "source_id": "fp8gliz"
+        },
+        {
+          "solution": "Hoka Clifton 6 neutraal",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Werkt goed bij platvoet.",
+          "source_id": "fp8hyk3"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I must emphasize that using stability shoes was a terrible mistake for me.",
+          "source_id": "fp8faau",
+          "kind": "fails",
+          "nl_meaning": "Ik moet benadrukken dat stabiliteitsschoenen voor mij een vreselijke fout waren."
+        },
+        {
+          "text": "Got custom orthodics but it only caused more injuries for me.",
+          "source_id": "fp8gliz",
+          "kind": "fails",
+          "nl_meaning": "Ik kreeg custom orthesen, maar die veroorzaakten alleen meer blessures."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bezwaar: meer steun ≠ beter. Niet beloven dat een zool platvoeten 'corrigeert'."
+    }
+  },
+  {
+    "post_id": "cd55sc",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Schoenen voor voorvoetlanders.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlooptechniek."
+    }
+  },
+  {
+    "post_id": "3kse4y",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Hardloper lag dagen in bed door pijn in de voorvoet na veel staan en lopen; vraagt hoe je voeten versterkt.",
+      "regions": [
+        "forefoot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "handdoek met tenen oprapen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "cv02ft7"
+        },
+        {
+          "solution": "touwtjespringen, blootsvoets op gras",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "cv026hg"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've had some bad problems with my feet this week, having been on them so much",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik had deze week flinke problemen met mijn voeten omdat ik er zoveel op heb gestaan."
+        },
+        {
+          "text": "The pain's mostly in the balls of my feet",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "De pijn zit vooral in mijn voorvoet."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Klein signaal: veel op de been → voorvoetpijn."
+    }
+  }
+]
