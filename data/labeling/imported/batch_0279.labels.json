@@ -1,0 +1,376 @@
+[
+  {
+    "post_id": "dnm4xm",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Overgeven aan de voeten van verloofde.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zwangerschapsanekdote."
+    }
+  },
+  {
+    "post_id": "1yhrw3e",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vijfde Disney-reis: koopt elke keer nieuwe schoenen maar voeten blijven pijn doen; overweegt nu inlegzolen (heel of alleen hiel) in nieuwe Brooks.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "nieuwe schoenen",
+        "diverse merken sportschoenen"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "nieuwe schoenen per reis",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Nog nooit een manier gevonden.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hele dag lopen zonder pijn.",
+          "source_id": "19txeiz62k0qp"
+        },
+        {
+          "solution": "voetroller, epsomzout, ibuprofen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Bij veel pijn.",
+          "source_id": "19txea58bbhz5"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve yet to discover a way to keep my feet from aching due to all the walking.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb nog steeds geen manier gevonden om te voorkomen dat mijn voeten pijn doen van al het lopen."
+        },
+        {
+          "text": "considering trying insoles. Either the kind that fills the whole shoe, or just the heel. Any theories on if either would help or not?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik overweeg inlegzolen. Een hele zool of alleen voor de hiel. Heeft iemand een idee of dat helpt?"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Reis/vakantie als koopmoment (Kerst-trip). Vraag 'hele zool of hielstuk' = educatie-kans."
+    }
+  },
+  {
+    "post_id": "zph4d8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Verpleegkundige kocht Clove-schoenen na lovende recensies; deden pijn. Reacties: Asics, Hoka, Brooks; inserts nodig, zweet, kreukels.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Clove-schoenen",
+          "category": "shoes",
+          "brand_or_product": "Clove",
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Zelfs met inserts pijn en zweet.",
+          "source_id": "j0syejg"
+        },
+        {
+          "solution": "Asics Gel Nimbus",
+          "category": "shoes",
+          "brand_or_product": "Asics",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "16 uur zonder pijn.",
+          "source_id": "j0t2f0d"
+        }
+      ],
+      "brands_mentioned": [
+        "Clove",
+        "Asics",
+        "Hoka",
+        "Brooks",
+        "On",
+        "Crocs",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Save yourself the pain and money.  Walk around in shoes before you buy 'em.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Bespaar jezelf de pijn en het geld. Loop in schoenen rond voordat je ze koopt."
+        },
+        {
+          "text": "Got suckered with the Black Friday deal. I also had to put inserts into them. My feet hurt. My feet are sweaty.",
+          "source_id": "j0syejg",
+          "kind": "fails",
+          "nl_meaning": "Erin getrapt met de Black Friday-deal. Ik moest er ook inserts in doen. Mijn voeten doen pijn. Mijn voeten zweten."
+        },
+        {
+          "text": "Gel nimbus FTW. I can work 16hrs without foot pain or discomfort.",
+          "source_id": "j0t2f0d",
+          "kind": "works",
+          "nl_meaning": "Gel Nimbus wint. Ik kan 16 uur werken zonder voetpijn."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wantrouwen tegen hype-merken met 'mooie reviews' → bewijs uit collega's en proefperiode. Zweet = koperhoek."
+    }
+  },
+  {
+    "post_id": "tftmfj",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok in goedkope Walmart-croc-slippers zonder demping: voeten 'dying', paars na de dienst, vermoedt fasciitis.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko-klompen",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Merkt zijn voeten niet meer.",
+          "source_id": "i0xtnfp"
+        },
+        {
+          "solution": "compressiesokken tot de knie",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen zwelling en kloppen meer.",
+          "source_id": "i0yv8kb"
+        },
+        {
+          "solution": "2-3 paar afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Stinken minder, drukpunten verschuiven.",
+          "source_id": "i0y6abp"
+        }
+      ],
+      "brands_mentioned": [
+        "Walmart",
+        "Dansko",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet are dying. I'm currently wearing cheap Walmart Croc style slips with no cushioning.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten gaan dood. Ik draag nu goedkope Walmart-crocs zonder demping."
+        },
+        {
+          "text": "your feet are essential tools for work that you literally cannot afford to lose.",
+          "source_id": "i0xtnfp",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je voeten zijn essentieel gereedschap voor je werk dat je je letterlijk niet kunt veroorloven te verliezen."
+        },
+        {
+          "text": "they won’t stink as bad if you give them time to dry by alternating.",
+          "source_id": "i0y6abp",
+          "kind": "works",
+          "nl_meaning": "Ze stinken minder als je ze tijd geeft om te drogen door af te wisselen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Voeten zijn gereedschap' = sterke kop. Afwisselen tegen geur sluit aan op 2-pack + koperfrisheid."
+    }
+  },
+  {
+    "post_id": "17cbp3o",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Plus-size stagiaire (27) in een hotelpatisserie, 9 uur x 6 dagen, heeft na vijf dagen slopende voetpijn. Advies: goede inlegzolen, elke paar maanden vervangen, twee sets afwisselen, geen dure custom.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "patissier",
+      "situations": [
+        "standing_work",
+        "hospitality",
+        "overweight"
+      ],
+      "duration": "5 dagen",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede inlegzolen, elke paar maanden vervangen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "k5owlj9"
+        },
+        {
+          "solution": "custom orthotics",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Niet beter dan goede kant-en-klare.",
+          "source_id": "k5pf21l"
+        },
+        {
+          "solution": "twee sets afwisselen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Om de dag wisselen.",
+          "source_id": "k5pdzb2"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "You need good insoles. And switch them out every couple.of months.",
+          "source_id": "k5owlj9",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je hebt goede inlegzolen nodig. En vervang ze om de paar maanden."
+        },
+        {
+          "text": "Do not, however, pay hundreds of dollars for “custom foot orthotics”. They do not work any better than good off-the-shelf ones.",
+          "source_id": "k5pf21l",
+          "kind": "objection",
+          "nl_meaning": "Betaal echter geen honderden dollars voor custom orthesen. Die werken niet beter dan goede kant-en-klare."
+        },
+        {
+          "text": "Get 2 sets and switch them every other day",
+          "source_id": "k5pdzb2",
+          "kind": "works",
+          "nl_meaning": "Neem twee sets en wissel ze om de dag."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Perfect voor hoek 2 en 6: starter, eerste week, advies '2 sets wisselen' + 'vervang elke paar maanden' (abonnement). Custom = te duur en niet beter."
+    }
+  }
+]

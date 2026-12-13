@@ -1,0 +1,302 @@
+[
+  {
+    "post_id": "d75egr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw (30) met reumatoïde artritis draagt altijd Asics met orthesen; zoekt nette werkschoenen en boots waar het ook in kan.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [
+        "rheumatoid arthritis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "office"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko Shaina-klomp",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Groot verschil op het werk.",
+          "source_id": "f0xlkj8"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Dansko",
+        "Ecco",
+        "Fly London",
+        "Kork-Ease",
+        "Blondo",
+        "Palladium"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I feel like I keep on buying the wrong shoes!",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb het gevoel dat ik steeds de verkeerde schoenen koop!"
+        },
+        {
+          "text": "My feet were screaming at work each day until I got the Dansko Shaina clog.",
+          "source_id": "f0xlkj8",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten schreeuwden elke dag op het werk tot ik de Dansko Shaina-klomp kreeg."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "'Steeds de verkeerde schoenen kopen' = frustratie; zool die in nette schoenen past (hoek 4)."
+    }
+  },
+  {
+    "post_id": "1ng54sj",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Waarschuwing voor voetfetisjisten in DM's.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Meta."
+    }
+  },
+  {
+    "post_id": "wng912",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Advies in hardloopwinkels: wel of niet?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Winkelervaring."
+    }
+  },
+  {
+    "post_id": "qkrhzv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Barefoot-loper kan 10 km pijnloos blootsvoets rennen, maar na vijf minuten in sokken en schoenen doen boog en hiel veel pijn; fasciitis.",
+      "regions": [
+        "arch",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "golfbal-massage",
+        "ijs",
+        "stretchen"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "golfbal, ijs, stretchen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Weinig verbetering in een week.",
+          "source_id": "post"
+        },
+        {
+          "solution": "magnesium",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Partner hoefde geen tweede injectie.",
+          "source_id": "hiyc4ar"
+        }
+      ],
+      "brands_mentioned": [
+        "Xero"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I can run 10 km with zero pain, but wearing socks and shoes for five minutes and my arch and heal are in serious pain.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik kan 10 km zonder pijn rennen, maar na vijf minuten in sokken en schoenen doen mijn boog en hiel flink pijn."
+        },
+        {
+          "text": "I used to get this when I'd wear shoes that didn't have a wide toe box.",
+          "source_id": "hiyq8qq",
+          "kind": "pain",
+          "nl_meaning": "Dat kreeg ik vroeger als ik schoenen zonder brede teenruimte droeg."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Barefoot-niche; weinig bruikbaar voor doelgroep."
+    }
+  },
+  {
+    "post_id": "5rkqu9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bezorger (1,93 m, 180 kg) loopt 10-11 km per dag en stapt 50+ keer in en uit; 'vernietigt' binnenkant van schoenen in 2 maanden; inlegzolen gaan 3-5 weken mee.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bezorger",
+      "situations": [
+        "walking_work",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs (10+ paar)",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Enige lichte schoen die 2 maanden meegaat.",
+          "source_id": "post"
+        },
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpen maar beperkt, 3-5 weken.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Keens",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij 163 kg nooit versleten.",
+          "source_id": "dd9u1n7"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Thorogood",
+        "Chippewa",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150 per jaar aan Crocs"
+      ],
+      "quotes": [
+        {
+          "text": "I literally destroy the internal structure of the sole or something and my feet begin to hurt. Bad.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik vernietig letterlijk de interne structuur van de zool of zo, en dan gaan mijn voeten pijn doen. Erg."
+        },
+        {
+          "text": "Insoles only help so much and last 3 to 5 weeks tops.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Inlegzolen helpen maar beperkt en gaan hooguit 3 tot 5 weken mee."
+        },
+        {
+          "text": "Most of my shoes still look fine even new when i give them away.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "De meeste van mijn schoenen zien er nog prima, zelfs nieuw, uit als ik ze weggeef."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zwaardere gebruikers: demping is onzichtbaar op; vormvastheid is de belofte. 'Ziet er nog nieuw uit' = verborgen slijtage."
+    }
+  }
+]

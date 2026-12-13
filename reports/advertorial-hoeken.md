@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 12 december 2026, op basis van 985 gelabelde threads, waarvan 630 relevant, en 1.334 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 13 december 2026, op basis van 1.015 gelabelde threads, waarvan 649 relevant, en 1.383 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -34,8 +34,9 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Sterkste opening:** *"I actually like this job but I dont know how much more pain I can take."* (starter in een winkel met betonvloer). Het bezwaar om te weerleggen: *"My coworkers and friends said it would get better and my feet would get use to it"*.
 - **Haakje:** *"going from 100 steps a day to 15,000 steps a day is killing me"*, *"about a month is average"* en *"The first 3 weeks will always be the worst"*.
 - **Zorgopening:** *"The poop and throw up isn’t even my biggest complaint, it’s my feet."* (nieuwe zorgassistent).
-- **Schaamte als haakje:** *"Everyone else seems so unbothered so I feel like such a baby"* (Target, na twee jaar thuiswerken). Kopidee: "Je bent geen aansteller."
+- **Schaamte als haakje:** *"Everyone else seems so unbothered so I feel like such a baby"* (Target, na twee jaar thuiswerken) en *"Maybe I’m just being dramatic."* (serveerster na een dubbele dienst). Kopidee: "Je bent geen aansteller."
 - **Keuken:** een nieuwe lijnkok: *"I was only there for 6 hours and my feet were killing me! It took all night of resting to finally feel normal again."* Een collega als prijsargument: *"Spending some money on good shoes is cheaper than back/knee/foot surgery in the future"*.
+- **Patisserie-stagiaire (dag 5, 9 uur x 6 dagen):** de reacties geven het aanbod zelf: *"You need good insoles. And switch them out every couple.of months."* en *"Get 2 sets and switch them every other day"*.
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -45,6 +46,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Nederlandse opening:** *"Dermate erg dat het onfris ruikt terwijl ik schoenen aan heb."* en *"Als ik dit zelf ruik, kunnen anderen het ook ruiken, en dat wil ik niet."* Hij probeerde sprays, schoenendrogers, de zon en de vriezer: *"niets helpt lang genoeg"*. Zijn beperking: *"op een werkdag van 8+ uur is tussentijds wisselen niet handig"*. Kopidee: "Sprays, schoenendrogers, zelfs de vriezer: waarom je schoenen na een werkdag van 8 uur nog steeds ruiken."
 - **Mislukte oplossingen:** Odor Eaters (*"these didn't"* [help]), wassen en voetenbad, en *"it looks like my feet have been soaking in a tub all day"*.
 - **Geur zit in de schoen:** *"It doesn't matter how clean your feet are if the inside of your shore isn't clean."* en, als schaamtehaakje, *"the whole break room at my DC smells like stinky feet right now"* (Amazon). Kopidee: "Je voeten zijn schoon. Je zool niet."
+- **Zweet in werkboots (13 december):** een nieuwe mijnwerker: *"these 12-hour shifts are an absolute shocker for my feet."* en *"Anyone found a solid pair of socks that actually wicks moisture and doesn't just act like a sponge?"* Een kok: *"they won’t stink as bad if you give them time to dry by alternating."* Merino-sokken (Darn Tough) zijn hier de concurrent.
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
 - **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
@@ -77,6 +79,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Tweede kop:** *"You don't have a $20 pair of shoes job."* Een kok over zijn oplossing: *"I pay $60-70 for the shoes, and $30 for the insoles, and my plantar fasciitis doesn't bother me anymore."*
 - **Aanbodidee, een 2-pack om af te wisselen:** *"You can also just swap out insole sets. I have to do this with my steel toes since having more than one set would be over $600 lol"*. Dagelijks wisselen laat de zolen drogen, wat goed past bij de koper- en frisheidsclaim. Op 8 december kwamen er drie onafhankelijke bevestigingen bij: *"Pro level: 2 pairs of shoes with insoles, rotate so the foam decompresses between shifts"* (bartender), *"I have a couple inserts I rotate because I only have one pair of work shoes."* (zorgassistent) en *"The foam decompresses."* (Target).
 - **Kostenhoek (12 december):** een wandelaar (241 upvotes): *"I’m super bummed to have to spend over $150 every two months"* aan nieuwe schoenen. Het antwoord in een andere thread: *"Have you looked into insoles, rather than new shoes entirely?"* en *"Expensive (for insoles) but worth it, and cheaper than new shoes."* Kopidee: "Elke twee maanden €150 voor nieuwe schoenen? Vervang de zool, niet de schoen."
+- **Nog meer bewijs voor rouleren (13 december):** *"One thing that really helps me is to switch shoes partway through the day."* (768 upvotes, Disneyland), *"this will make two pairs of shoes last as long as three"* (bartender) en *"Your shoes literally need time to decompress and relax."*
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)
@@ -85,6 +88,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Niet koppelen aan grounding, doorbloeding of energie.** Daar reageert men met *"Apparently they all want magic pills"*.
 - **Geen "levenslang" en geen "corrigeert je voet".** Lezers vrezen zwakkere voeten. Positioneer de zool als hulp voor lange werkdagen.
 - **Geen "pijnvrij".** Beloof "minder pijn aan het eind van je dienst".
+- **Geen blessurepreventie.** Een veelgedeeld nieuwsbericht stelt *"Runners’ insoles ‘are useless’ at stopping injury"*. Claim comfort en vormvastheid, niet "voorkomt blessures".
 
 ## Wat de cijfers zeggen
 

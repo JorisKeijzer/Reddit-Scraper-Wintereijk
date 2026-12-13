@@ -1,0 +1,491 @@
+[
+  {
+    "post_id": "sefrx4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Serveerster na een dubbele dienst: 'OH MY FEET' ondanks nieuwe New Balance; vraagt wat normaal is. Reacties: Danskos, schoenwissel, zwetende/vervellende voeten.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Danskos",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "mixed",
+          "first_hand": false,
+          "reason": "Beste, maar pijn na drukke doubles blijft.",
+          "source_id": "huj2hjz"
+        },
+        {
+          "solution": "halverwege van schoen wisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Helpt veel.",
+          "source_id": "hujo1gp"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just finished a double - OH MY FEET. I thought I had good shoes…",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb net een dubbele dienst gedraaid. O, mijn voeten. Ik dacht dat ik goede schoenen had..."
+        },
+        {
+          "text": "Maybe I’m just being dramatic.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Misschien doe ik gewoon dramatisch."
+        },
+        {
+          "text": "no shoe will absorb the impact of 20k steps in a shift haha.",
+          "source_id": "huj2hjz",
+          "kind": "objection",
+          "nl_meaning": "Geen schoen vangt de impact van 20.000 stappen in een dienst op."
+        },
+        {
+          "text": "my feet sweat too much and get swampy during the day, then the skin falls off.",
+          "source_id": "hujqqft",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zweten te veel en worden overdag drassig, daarna vervelt de huid."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Misschien doe ik dramatisch' = zelfde schaamtehaakje als 'I feel like such a baby'. Zweet/huid = koperhoek."
+    }
+  },
+  {
+    "post_id": "7kyan3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartenders over beste werkschoenen: Danskos, Shoes for Crews, en het advies twee paar af te wisselen zodat ze decomprimeren.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Danskos",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Vraag het chefs of verpleegkundigen.",
+          "source_id": "drierpk"
+        },
+        {
+          "solution": "twee paar afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Twee paar gaan zo lang mee als drie.",
+          "source_id": "dric56a"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "New Balance",
+        "Shoes for Crews"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Buy two good pairs of shoes and wear one pair the first day, the other pair the second day etc etc. this will make two pairs of shoes last as long as three",
+          "source_id": "dric56a",
+          "kind": "works",
+          "nl_meaning": "Koop twee goede paar schoenen en wissel ze per dag. Zo gaan twee paar net zo lang mee als drie."
+        },
+        {
+          "text": "Your shoes literally need time to decompress and relax.",
+          "source_id": "drj1ikz",
+          "kind": "works",
+          "nl_meaning": "Je schoenen hebben letterlijk tijd nodig om te decomprimeren en te ontspannen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer een onafhankelijke bron voor rouleren en decompressie: '2 paar = levensduur van 3' is een sterk 2-pack-argument."
+    }
+  },
+  {
+    "post_id": "1wlznjq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe mijnwerker met diensten van 12 uur in standaard werkschoenen: zweet is 'mental', voeten voelen soppig; zoekt vochtafvoerende sokken.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "mijnwerker",
+      "situations": [
+        "work_boots",
+        "construction"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "merino-sokken (Darn Tough, Smartwool, Kirkland)",
+          "category": "lifestyle_other",
+          "brand_or_product": "Darn Tough",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen zweetvoeten.",
+          "source_id": "pb31656"
+        },
+        {
+          "solution": "sokken wisselen tijdens lunch",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Fris voor de tweede helft.",
+          "source_id": "pb31fdk"
+        },
+        {
+          "solution": "twee paar boots afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Dagelijks wisselen.",
+          "source_id": "pb32152"
+        }
+      ],
+      "brands_mentioned": [
+        "Darn Tough",
+        "Smartwool",
+        "Kirkland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "these 12-hour shifts are an absolute shocker for my feet.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Deze diensten van 12 uur zijn een regelrechte ramp voor mijn voeten."
+        },
+        {
+          "text": "Anyone found a solid pair of socks that actually wicks moisture and doesn't just act like a sponge?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Heeft iemand sokken gevonden die echt vocht afvoeren en niet als een spons werken?"
+        },
+        {
+          "text": "Ideally have 2 pairs of boots that you alternate daily.",
+          "source_id": "pb32152",
+          "kind": "works",
+          "nl_meaning": "Idealiter heb je twee paar boots die je dagelijks afwisselt."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterk voor koper/frisheid-hoek: zweet in werkboots bij lange diensten, nieuwe baan. Merino is de concurrent-oplossing."
+    }
+  },
+  {
+    "post_id": "1wyiw4f",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bouwvakker met gezwollen voeten vol blaren na 27k+ stappen in nieuwe, niet-ingelopen boots bij 38°C+.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "work_boots",
+        "construction"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "geen synthetische sokken + juiste maat",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "pe32in6"
+        },
+        {
+          "solution": "sokken wisselen bij lunch",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "pe354ya"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just never broke them in and then took 27k+ steps in 100+ degree weather",
+          "source_id": "pe336m6",
+          "kind": "pain",
+          "nl_meaning": "Ik heb ze nooit ingelopen en zette toen 27.000+ stappen bij meer dan 38 graden."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe boots als risico; zweet en hitte. Klein signaal."
+    }
+  },
+  {
+    "post_id": "1fd9puy",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Kapper (8 jaar, midden 30) heeft sinds zes maanden hielpijn ('lopen op een blauwe plek') en achillespijn, ondanks Red Wings of sneakers met betere inlegzolen.",
+      "regions": [
+        "heel",
+        "achilles"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kapper",
+      "situations": [
+        "standing_work"
+      ],
+      "duration": "6 maanden",
+      "previous_fixes": [
+        "upgraded insoles"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "betere inlegzolen in Red Wings/sneakers",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Pijn blijft.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken + hielversterking",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Op advies van fysio.",
+          "source_id": "lme6ucb"
+        },
+        {
+          "solution": "New Balance 990 v5",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'Changed my life'.",
+          "source_id": "lme8el4"
+        },
+        {
+          "solution": "meerdere paren rouleren + dikke matten",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "lme687w"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing",
+        "New Balance",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've been experiencing some pain in my heels (almost like walking on a bruise) and achilles tendons the last six months or so.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb het afgelopen halfjaar pijn in mijn hielen (bijna alsof ik op een blauwe plek loop) en achillespezen."
+        },
+        {
+          "text": "get multiple pairs of shoes that your feet like and rotate wearing them.",
+          "source_id": "lme687w",
+          "kind": "works",
+          "nl_meaning": "Koop meerdere paar schoenen die je voeten fijn vinden en wissel ze af."
+        },
+        {
+          "text": "I describe it for me as I’m stepping on a steel spike it’s always really bad in the morning or after sitting a w",
+          "source_id": "lme8uik",
+          "kind": "pain",
+          "nl_meaning": "Ik omschrijf het als stappen op een stalen pin; het is altijd erg 's ochtends of na een tijdje zitten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe beroepsgroep: kappers/barbiers (staan op één plek). 'Lopen op een blauwe plek' en 'stalen pin' = sterke pijnbeelden."
+    }
+  },
+  {
+    "post_id": "1dnf01j",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Postbode wil via podotherapeut een briefje om de verplichte, oncomfortabele en dure 'green tag' postschoenen niet te hoeven dragen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "postbode",
+      "situations": [
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen van podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Haalt nieuwe op.",
+          "source_id": "post"
+        },
+        {
+          "solution": "doktersbriefje tegen postschoenen",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'Kan geen postschoenen dragen.'",
+          "source_id": "la2bcbk"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the incredibly uncomfortable and overpriced green tag postal shoes",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "De ongelooflijk oncomfortabele en te dure 'green tag' postschoenen."
+        },
+        {
+          "text": "Due to a chronic disease my patient cannot wear postal issued shoes.",
+          "source_id": "la2bcbk",
+          "kind": "fails",
+          "nl_meaning": "Door een chronische aandoening kan mijn patiënt geen door de post verstrekte schoenen dragen."
+        },
+        {
+          "text": "I’ll never buy them, my excuse is they are too fucking expensive",
+          "source_id": "la22nz9",
+          "kind": "objection",
+          "nl_meaning": "Ik koop ze nooit; mijn excuus is dat ze veel te duur zijn."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplichte werkschoenen gehaat (vgl. leger, Amazon). Zool die in de verplichte schoen past = oplossing zonder gedoe."
+    }
+  }
+]

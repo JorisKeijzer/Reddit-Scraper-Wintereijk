@@ -1,0 +1,188 @@
+[
+  {
+    "post_id": "5ke5ht",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Nieuwsartikel: 'inlegzolen voor hardlopers zijn nutteloos tegen blessures' (meta-analyse, vooral militaire studies). Reacties: contour-zolen werken wél, schokdempende niet.",
+      "regions": [
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "contour-inlegzolen (Superfeet, custom)",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Volgens reageerder het verschil met zachte zolen.",
+          "source_id": "dbnbwe0"
+        },
+        {
+          "solution": "schokdempende zolen (Dr. Scholl's)",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Zacht laagje.",
+          "source_id": "dbnbwe0"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Runners’ insoles ‘are useless’ at stopping injury",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Inlegzolen voor hardlopers zijn 'nutteloos' tegen blessures."
+        },
+        {
+          "text": "Well yeah contoured inserts actually work, those are what custom orthotics are and some higher end over the counters(like superfeet).",
+          "source_id": "dbnbwe0",
+          "kind": "works",
+          "nl_meaning": "Ja, maar contour-inserts werken wél; dat zijn custom orthesen en een paar betere kant-en-klare (zoals Superfeet)."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Belangrijk bezwaar: wetenschap zegt 'zolen voorkomen geen blessures'. Claim dus comfort, geen blessurepreventie. Stevig/contour > zacht."
+    }
+  },
+  {
+    "post_id": "6r3yuf",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Schoenen voor veel lopen op reis.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Reisadvies zonder pijn."
+    }
+  },
+  {
+    "post_id": "3m0y7d",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Sneakerliefhebber deelt schoenadvies voor Disneyland (Ultraboost $180); reacties: Keens, Boost; memory-foam Skechers comfortabel maar slijten snel.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zeer comfortabel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Keens",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Dagen lopen zonder pijn.",
+          "source_id": "cvb2vci"
+        },
+        {
+          "solution": "memory-foam Skechers",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Comfortabel, maar gaan niet lang mee.",
+          "source_id": "cvbg79b"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Keen",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$180"
+      ],
+      "quotes": [
+        {
+          "text": "I also get really sore feet and when that happens I get SO cranky.",
+          "source_id": "cvb1aju",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik krijg ook echt pijnlijke voeten en dan word ik ZO chagrijnig."
+        },
+        {
+          "text": "My only complaint is that these shoes never last me long",
+          "source_id": "cvbg79b",
+          "kind": "fails",
+          "nl_meaning": "Mijn enige klacht is dat deze schoenen nooit lang meegaan."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Chagrijnig door pijnlijke voeten' = gezinsimpact. Memory foam slijt snel (duurzaamheidsgat)."
+    }
+  }
+]

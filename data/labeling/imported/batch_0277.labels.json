@@ -1,0 +1,222 @@
+[
+  {
+    "post_id": "1ho31ab",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Supplementen en acne.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "14jtkkz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Disneyland-bezoeker (566 upvotes, 1.022 reacties) vraagt welke schoenen geen 'killer feet pain' geven; topadvies: halverwege de dag van schoen wisselen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "halverwege de dag van schoen wisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Andere drukpunten.",
+          "source_id": "jpn3gfa"
+        },
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "12 uur dansen en lopen zonder voetpijn.",
+          "source_id": "jpn3tmg"
+        },
+        {
+          "solution": "Crocs met dikke sokken",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "10 dagen park zonder pijn.",
+          "source_id": "jpn7531"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Hoka",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "One thing that really helps me is to switch shoes partway through the day. Just different pressure points on the feet instead of wearing at the same spots all day.",
+          "source_id": "jpn3gfa",
+          "kind": "works",
+          "nl_meaning": "Wat mij echt helpt is halverwege de dag van schoenen wisselen. Andere drukpunten, in plaats van de hele dag op dezelfde plekken."
+        },
+        {
+          "text": "you can’t go from sitting 90% of the day to walking 10-15 miles and not expect some pain.",
+          "source_id": "jpn9dpr",
+          "kind": "objection",
+          "nl_meaning": "Je kunt niet van 90% van de dag zitten naar 15-25 km lopen gaan zonder wat pijn te verwachten."
+        },
+        {
+          "text": "i work at starbucks so it could be due to me being on my feet every single day",
+          "source_id": "jpn7531",
+          "kind": "objection",
+          "nl_meaning": "Ik werk bij Starbucks, dus het kan komen doordat ik elke dag op mijn voeten sta."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wisselen (768 upvotes) = sterk bewijs voor 2-pack/rouleren. 'Van zitten naar staan' bevestigt starters-hoek."
+    }
+  },
+  {
+    "post_id": "t2y2ku",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Pinruilers bezetten bankjes in Disneyland.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1ql9d2z",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Fitte ouder op dag 2 van 3 in Disneyland heeft zoveel voetpijn dat lopen of staan nauwelijks lukt; advies: betere schoenen, niet twee dagen achter elkaar dezelfde.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee goede paren afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voelt veel beter.",
+          "source_id": "o1cm8q2"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m pretty fit and not overweight but it’s painful to walk or stand anymore.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben behoorlijk fit en niet te zwaar, maar lopen of staan doet gewoon pijn."
+        },
+        {
+          "text": "Need better shoes. Shoes are everything",
+          "source_id": "o1cl6hw",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je hebt betere schoenen nodig. Schoenen zijn alles."
+        },
+        {
+          "text": "I never wear the same shoes two days in a row at the park.",
+          "source_id": "o1cm8q2",
+          "kind": "works",
+          "nl_meaning": "Ik draag in het park nooit twee dagen achter elkaar dezelfde schoenen."
+        },
+        {
+          "text": "You can be in great shape and your feet will hurt if you try and tackle Disneyland in bad shoes.",
+          "source_id": "o1cm7o6",
+          "kind": "objection",
+          "nl_meaning": "Je kunt in topvorm zijn en toch voetpijn krijgen als je Disneyland in slechte schoenen doet."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Fit zijn beschermt je voeten niet' = weerlegt 'ligt aan mijn conditie'. Rouleren weer genoemd."
+    }
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "post_id": "jjmduv",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Zwanger met 'cold feet' (twijfel).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "155qvms",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bezoeker: Crocs van $30 met sokken hielden voeten pijnvrij in twee dagen van 12-14 uur; reacties verdeeld: geen boogsteun vs. juist goed bij fasciitis.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs met sokken",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Werkt voor OP; anderen missen boogsteun.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstocks",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij fasciitis en platvoet.",
+          "source_id": "jswxum2"
+        },
+        {
+          "solution": "schoenwissel in de middag",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Volledige reset.",
+          "source_id": "jsxiads"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Birkenstock",
+        "Teva"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$30",
+        "$60"
+      ],
+      "quotes": [
+        {
+          "text": "After two 12-14 hour days, everything on my body was tired except for my feet.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Na twee dagen van 12-14 uur was alles aan mijn lichaam moe behalve mijn voeten."
+        },
+        {
+          "text": "Am I the only person here that finds that Crocs have zero support? They have cushioning, but they have no arch support",
+          "source_id": "jswarex",
+          "kind": "fails",
+          "nl_meaning": "Ben ik de enige die vindt dat Crocs nul steun bieden? Ze hebben demping, maar geen boogsteun."
+        },
+        {
+          "text": "My secret is a shoe change.",
+          "source_id": "jsxiads",
+          "kind": "works",
+          "nl_meaning": "Mijn geheim is van schoen wisselen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsanker $30 Crocs. Demping ≠ steun blijft het debat. 'Alles moe behalve mijn voeten' = mooie testimonialvorm."
+    }
+  },
+  {
+    "post_id": "1s5liof",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Walt Disney over parkontwerp.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geschiedenis."
+    }
+  }
+]
