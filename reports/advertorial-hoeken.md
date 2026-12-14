@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 13 december 2026, op basis van 1.015 gelabelde threads, waarvan 649 relevant, en 1.383 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 14 december 2026, op basis van 1.045 gelabelde threads, waarvan 664 relevant, en 1.424 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+- **Duurzaamheid letterlijk (14 december, bouwvakker):** *"Some things help for a while, but most seem to flatten out or stop making a difference."* en *"what actually helped long term, and what was a total waste of money?"*
 *Staand werk komt voor in 138 relevante threads, werk met veel lopen in 73 en magazijn of fabriek in 49.*
 - **Kopideeën:** "Waarom je voeten na 8 uur op beton meer pijn doen dan na 20 km wandelen" en "De magazijnmedewerker die 40.000 stappen per dag zet, en waarom zachte zolen hem niet hielpen".
 - **Opening (citaat):** *"als ik na mn werk de volgende ochtend wakker wordt kan ik oprecht niet rechtop staan"* (NL, magazijn).
@@ -37,6 +38,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Schaamte als haakje:** *"Everyone else seems so unbothered so I feel like such a baby"* (Target, na twee jaar thuiswerken) en *"Maybe I’m just being dramatic."* (serveerster na een dubbele dienst). Kopidee: "Je bent geen aansteller."
 - **Keuken:** een nieuwe lijnkok: *"I was only there for 6 hours and my feet were killing me! It took all night of resting to finally feel normal again."* Een collega als prijsargument: *"Spending some money on good shoes is cheaper than back/knee/foot surgery in the future"*.
 - **Patisserie-stagiaire (dag 5, 9 uur x 6 dagen):** de reacties geven het aanbod zelf: *"You need good insoles. And switch them out every couple.of months."* en *"Get 2 sets and switch them every other day"*.
+- **Cadeau-haakje (14 december):** een zorgassistent: *"I too was resistant due to the price but they made a huge difference. I also got them as a gift since my boyfriend knew I was too stingy to buy them."* Kopidee voor de feestdagen: "Het cadeau voor wie 12 uur op de been staat."
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -78,6 +80,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Kopidee:** "Schoenen van €30, voeten die het na 10 uur nog doen: waarom bartenders hun zool vervangen en niet hun schoen."
 - **Tweede kop:** *"You don't have a $20 pair of shoes job."* Een kok over zijn oplossing: *"I pay $60-70 for the shoes, and $30 for the insoles, and my plantar fasciitis doesn't bother me anymore."*
 - **Aanbodidee, een 2-pack om af te wisselen:** *"You can also just swap out insole sets. I have to do this with my steel toes since having more than one set would be over $600 lol"*. Dagelijks wisselen laat de zolen drogen, wat goed past bij de koper- en frisheidsclaim. Op 8 december kwamen er drie onafhankelijke bevestigingen bij: *"Pro level: 2 pairs of shoes with insoles, rotate so the foam decompresses between shifts"* (bartender), *"I have a couple inserts I rotate because I only have one pair of work shoes."* (zorgassistent) en *"The foam decompresses."* (Target).
+- **"Buitenkant goed, binnenkant op" (14 december):** *"the outer soles are always fine and not worn down but I’m thinking it’s the inner soles that have worn down"* en *"I can’t afford to buy a new pair of shoes  right now"* (Frugal). Ook: *"even good quality shoes don’t have good insoles these days."* Eerlijk bezwaar: *"Replacing the insole won't fix a worn out midsole."*
 - **Kostenhoek (12 december):** een wandelaar (241 upvotes): *"I’m super bummed to have to spend over $150 every two months"* aan nieuwe schoenen. Het antwoord in een andere thread: *"Have you looked into insoles, rather than new shoes entirely?"* en *"Expensive (for insoles) but worth it, and cheaper than new shoes."* Kopidee: "Elke twee maanden €150 voor nieuwe schoenen? Vervang de zool, niet de schoen."
 - **Nog meer bewijs voor rouleren (13 december):** *"One thing that really helps me is to switch shoes partway through the day."* (768 upvotes, Disneyland), *"this will make two pairs of shoes last as long as three"* (bartender) en *"Your shoes literally need time to decompress and relax."*
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.

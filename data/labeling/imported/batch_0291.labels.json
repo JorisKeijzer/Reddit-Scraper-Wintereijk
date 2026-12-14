@@ -1,0 +1,136 @@
+[
+  {
+    "post_id": "arux3p",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Rekruut (27 dagen voor vertrek) met stijve heupen en kuiten en vermoedelijke fasciitis/hielspoor; advies: hielcups of inserts via arts.",
+      "regions": [
+        "heel",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "militair",
+      "situations": [
+        "running",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "hielcups/inserts via arts",
+          "category": "heel_cup_gel_pad",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "'Will save your life.'",
+          "source_id": "egpwn3e"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I had plantar fasciitis at the ending of basic training what I recommend is having the doctor prescribe you some heel cups/ foot inserts to help you, this will save your life.",
+          "source_id": "egpwn3e",
+          "kind": "works",
+          "nl_meaning": "Ik had fasciitis aan het eind van de basistraining; laat de arts hielcups of inlegzolen voorschrijven, dat redt je leven."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Klein signaal: militaire basistraining → fasciitis."
+    }
+  },
+  {
+    "post_id": "xkaf2y",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Wandelaar heeft al 7 maanden branderige pijn (middenvoet, boog, hiel); reacties: custom zolen voelden als bergen maar hielpen na 6 maanden; injecties pijnlijker dan de kwaal.",
+      "regions": [
+        "arch",
+        "heel",
+        "midfoot",
+        "nerve"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking"
+      ],
+      "duration": "7 maanden",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "custom inlegzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Eerst zeer oncomfortabel, na 6 maanden over.",
+          "source_id": "ipct391"
+        },
+        {
+          "solution": "steroïde-injecties",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Deden bijna meer pijn dan de kwaal.",
+          "source_id": "ipdd0eb"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve been dealing with this for 7 months.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb hier al 7 maanden last van."
+        },
+        {
+          "text": "Custom insoles did feel like mountains - hugely uncomfortable - but I stuck it out through them and the issues resolved after about 6 months.",
+          "source_id": "ipct391",
+          "kind": "objection",
+          "nl_meaning": "Custom zolen voelden als bergen, enorm oncomfortabel, maar ik zette door en na ongeveer 6 maanden was het over."
+        },
+        {
+          "text": "I had to have steroid shots in my feet. They hurt almost worse than the problem itself.",
+          "source_id": "ipdd0eb",
+          "kind": "fails",
+          "nl_meaning": "Ik moest steroïde-injecties in mijn voeten. Die deden bijna meer pijn dan het probleem zelf."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Custom zolen 'voelen als bergen' = bezwaar tegen harde steun; wenperiode benoemen."
+    }
+  }
+]

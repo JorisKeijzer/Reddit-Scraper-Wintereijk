@@ -1,0 +1,442 @@
+[
+  {
+    "post_id": "14leixz",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Fysiotherapeuten over collega die bijna iedereen hielverhoging voorschrijft.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vakdiscussie."
+    }
+  },
+  {
+    "post_id": "1k7u6u3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe zorgassistent gaat 12-uursdiensten draaien in een ziekenhuis; huidige schoenen doen pijn. Reacties: Hoka na lang twijfelen om de prijs.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "zorgassistent",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Game changer na prijsweerstand.",
+          "source_id": "mp1074h"
+        },
+        {
+          "solution": "Asics",
+          "category": "shoes",
+          "brand_or_product": "Asics",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Goedkoper dan Hoka/Brooks.",
+          "source_id": "mp12v42"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "On",
+        "Asics",
+        "Brooks",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "i just landed a job at a hospital and i’ll be working 12s, what is a good pair of shoes for this? the ones i have currently make my feet hurt.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik heb net een baan in een ziekenhuis en ga 12-uursdiensten draaien; welke schoenen zijn goed? Mijn huidige doen pijn."
+        },
+        {
+          "text": "I steered away from the hype for a long time, I couldn’t see spending so much money on a pair of shoes.",
+          "source_id": "mp1074h",
+          "kind": "objection",
+          "nl_meaning": "Ik heb de hype lang ontweken; ik zag het niet zitten zoveel geld aan schoenen uit te geven."
+        },
+        {
+          "text": "I too was resistant due to the price but they made a huge difference. I also got them as a gift since my boyfriend knew I was too stingy to buy them.",
+          "source_id": "mp1tb5j",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik had ook weerstand vanwege de prijs, maar ze maakten een enorm verschil. Ik kreeg ze cadeau omdat mijn vriend wist dat ik te gierig was."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeau-hoek: partner koopt wat zij zelf te duur vindt (feestdagen!). Prijsbezwaar wordt overwonnen na ervaring."
+    }
+  },
+  {
+    "post_id": "5g3vj8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "LPT in de keuken: bij een dag van 12 uur maakt een sokkenwissel halverwege 'all the difference'; ook schoenen rouleren en voetpoeder.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "sokken wisselen halverwege",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "post"
+        },
+        {
+          "solution": "schoenen dagelijks rouleren",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Twee paar die je wisselt gaan langer mee.",
+          "source_id": "dapi71k"
+        },
+        {
+          "solution": "voetpoeder in voeten en schoenen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Helpt ook.",
+          "source_id": "dapcajp"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "When Working a 12 Hour Day, a Midday Sock Change Can Make All the Difference.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Bij een werkdag van 12 uur kan een sokkenwissel halverwege het verschil maken."
+        },
+        {
+          "text": "2 pairs rotated daily last longer than 2 pairs worn sequentially",
+          "source_id": "dapi71k",
+          "kind": "works",
+          "nl_meaning": "Twee paar die je dagelijks afwisselt gaan langer mee dan twee paar na elkaar gedragen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Frisheid halverwege de dienst = koperhoek. Rouleren-argument opnieuw onafhankelijk bevestigd."
+    }
+  },
+  {
+    "post_id": "pzf0es",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok na de eerste dienst: knieën en voeten 'agony'; vraagt naar schoenen en trucs. Tips: compressiesokken, epsomzout, ballen rollen, Birkenstock-kurk, inserts.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": "eerste dienst",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken, epsomzout, rollen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Opsomming.",
+          "source_id": "hf0drio"
+        },
+        {
+          "solution": "Birkenstock met harde kurk",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Eerst oncomfortabel, daarna goed.",
+          "source_id": "hf0e4oi"
+        },
+        {
+          "solution": "matten + inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "hf0d9lk"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Me knees and feet are agony after my first shift.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn knieën en voeten zijn een kwelling na mijn eerste dienst."
+        },
+        {
+          "text": "Other than that get some shoe inserts.",
+          "source_id": "hf0d9lk",
+          "kind": "buying_trigger",
+          "nl_meaning": "Verder: neem wat inlegzolen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste dienst = koopmoment (opnieuw). Harde kurk 'eerst oncomfortabel' = wenperiode."
+    }
+  },
+  {
+    "post_id": "18s04uz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Serveerster sinds oktober kreeg erge voetpijn na vijf lange dagen rond Kerst; reacties vermoeden fasciitis; inlegzolen en Skechers Arch Fit hielpen anderen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": "3 maanden",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen voor platvoet",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hielp.",
+          "source_id": "kf4snbo"
+        },
+        {
+          "solution": "Skechers Arch Fit / Oofos",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hielp veel.",
+          "source_id": "kf51vsh"
+        }
+      ],
+      "brands_mentioned": [
+        "Oofos",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "it got especially bad this past week since I worked 5 long days (including Christmas Eve).",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het werd vooral erg deze week, omdat ik vijf lange dagen werkte (inclusief kerstavond)."
+        },
+        {
+          "text": "Every step felt like the insides wer",
+          "source_id": "kf4z8at",
+          "kind": "pain",
+          "nl_meaning": "Elke stap voelde alsof de binnenkant..."
+        },
+        {
+          "text": "I used to buy 3 sketchers a year. And blow them out, and hurt for the first 2 weeks and last 2 months.",
+          "source_id": "kfa0u1a",
+          "kind": "fails",
+          "nl_meaning": "Ik kocht drie paar Skechers per jaar, versleet ze, en had pijn in de eerste twee weken en de laatste twee maanden."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Feestdagendrukte = piekmoment voetpijn in horeca/retail (actueel in december!). 'Pijn in de eerste 2 weken en de laatste 2 maanden' = levenscyclus van een schoen."
+    }
+  },
+  {
+    "post_id": "1g36f9y",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster mankte de hele avond; vraagt welke schoenen of zolen echt fantastisch zijn. Hoka Bondi en Skechers genoemd; zolen wisselend.",
+      "regions": [
+        "whole_foot",
+        "forefoot"
+      ],
+      "conditions": [
+        "mortons_neuroma"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duur maar elke cent waard.",
+          "source_id": "lrtqu46"
+        },
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Nog geen gevonden die bevalt.",
+          "source_id": "lrtpyjv"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Genoemd.",
+          "source_id": "lrtqw29"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Skechers",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I limped all night tonight.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb vanavond de hele avond gemankt."
+        },
+        {
+          "text": "I haven’t found any insoles that I like but sketchers have been a life saver for my feet",
+          "source_id": "lrtpyjv",
+          "kind": "fails",
+          "nl_meaning": "Ik heb nog geen inlegzolen gevonden die ik fijn vind, maar Skechers zijn een redding voor mijn voeten."
+        },
+        {
+          "text": "I'm not overweight and have been struggling with feet issues for the past 3-4 years.",
+          "source_id": "lrukkjb",
+          "kind": "objection",
+          "nl_meaning": "Ik heb geen overgewicht en worstel al 3-4 jaar met mijn voeten."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Ik heb de hele avond gemankt' = sterke korte opening. Bezwaar: 'nog geen zool gevonden die bevalt'."
+    }
+  }
+]

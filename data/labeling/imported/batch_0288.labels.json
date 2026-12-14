@@ -1,0 +1,296 @@
+[
+  {
+    "post_id": "2yxmdm",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Goede hardloopschoenen op budget.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sportschoenkeuze."
+    }
+  },
+  {
+    "post_id": "1q5rywa",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Frugal: schoenen doen na een tijd pijn, buitenzool is nog goed; vraagt of alleen de inlegzool vervangen zin heeft omdat nieuwe schoenen niet te betalen zijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Powerstep in werkschoenen",
+          "category": "otc_insole",
+          "brand_or_product": "Powerstep",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Direct bij aankoop; niet goedkoop.",
+          "source_id": "ny27b39"
+        },
+        {
+          "solution": "standaardzolen vervangen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Zelfs goede schoenen hebben goedkope foam-zolen.",
+          "source_id": "ny2auii"
+        }
+      ],
+      "brands_mentioned": [
+        "Powerstep",
+        "Hoka",
+        "Orthofeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the outer soles are always fine and not worn down but I’m thinking it’s the inner soles that have worn down and need replacing.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "De buitenzolen zijn altijd prima en niet versleten, maar ik denk dat de binnenzolen versleten zijn en vervangen moeten worden."
+        },
+        {
+          "text": "I can’t afford to buy a new pair of shoes  right now so if I could find a way to not make my feet hurt in what I have then that would be great.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik kan nu geen nieuwe schoenen betalen; als ik een manier vind om mijn voeten geen pijn te laten doen in wat ik heb, zou dat geweldig zijn."
+        },
+        {
+          "text": "I have found that even good quality shoes don’t have good insoles these days.",
+          "source_id": "ny2auii",
+          "kind": "objection",
+          "nl_meaning": "Ik merk dat zelfs goede schoenen tegenwoordig geen goede inlegzolen hebben."
+        },
+        {
+          "text": "The part of the shoe that usually dies first is the midsole, not the insole. Replacing the insole won't fix a worn out midsole.",
+          "source_id": "ny276mr",
+          "kind": "objection",
+          "nl_meaning": "Wat meestal het eerst kapotgaat is de tussenzool, niet de inlegzool. Een nieuwe inlegzool lost een versleten tussenzool niet op."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kern van hoek 6: 'schoen ziet er goed uit, binnenkant is op'. Bezwaar over versleten tussenzool eerlijk adresseren (zool met eigen stevige basis)."
+    }
+  },
+  {
+    "post_id": "6mb5zf",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe verpleegkundige (bijna een maand) draagt oude Nikes; voeten doen steeds vaker pijn na het werk.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": "1 maand",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Nooit meer terug.",
+          "source_id": "dk0a7p9"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duur maar duurzaam, beste boogsteun; zool keihard.",
+          "source_id": "dk0a0vk"
+        },
+        {
+          "solution": "Fox River-sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": "Fox River",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Als een tweede schoen.",
+          "source_id": "dk0nvbc"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Brooks",
+        "Dansko",
+        "Fox River",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I notice my feet are hurting more often after work.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik merk dat mijn voeten na het werk steeds vaker pijn doen."
+        },
+        {
+          "text": "Brooks! And compression socks make a huge difference.",
+          "source_id": "dk0a7p9",
+          "kind": "works",
+          "nl_meaning": "Brooks! En compressiesokken maken een enorm verschil."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste maand in de zorg = koopmoment (bevestigt hoek 2)."
+    }
+  },
+  {
+    "post_id": "7wdbk3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Farmaciestudent in retailstage voelt de tol op voeten en rug; tips: compressiesokken, gel-inserts, custom orthesen, schoenwissel na 6 uur.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "standing_work",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Game changer.",
+          "source_id": "dtzjv2t"
+        },
+        {
+          "solution": "custom orthesen + 2 paar schoenen, wissel na 6 uur",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "$325, verzekering betaalde.",
+          "source_id": "du06obz"
+        },
+        {
+          "solution": "New Balance + elke paar maanden nieuwe schoenen",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij fasciitis en slechte enkels.",
+          "source_id": "dtzh0nl"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$325",
+        "$60"
+      ],
+      "quotes": [
+        {
+          "text": "I'm currently on my retail rotation and I'm starting to feel the toll on my feet and back.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik zit in mijn retailstage en begin de tol op mijn voeten en rug te voelen."
+        },
+        {
+          "text": "Compression socks were a game changer for me",
+          "source_id": "dtzjv2t",
+          "kind": "works",
+          "nl_meaning": "Compressiesokken waren voor mij een game changer."
+        },
+        {
+          "text": "When I work my 12 hour shifts, I bring 2 sets of shoes and swap at hour 6.",
+          "source_id": "du06obz",
+          "kind": "works",
+          "nl_meaning": "In mijn diensten van 12 uur neem ik twee paar schoenen mee en wissel ik na 6 uur."
+        },
+        {
+          "text": "And make sure you buy new shoes every few months.",
+          "source_id": "dtzh0nl",
+          "kind": "buying_trigger",
+          "nl_meaning": "En koop om de paar maanden nieuwe schoenen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Apothekers (hoek 4) bevestigen: wisselen halverwege de dienst, vervangritme 'om de paar maanden'."
+    }
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "post_id": "1jswpw2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender (18, VK), 9 uur per dag in Jordans: benen en voeten doen na elke dienst pijn; wil betaalbare, nette zolen of schoenen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Jordans voor enkelsteun",
+          "category": "shoes",
+          "brand_or_product": "Nike Jordan",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpt niet.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Redding; ook na verdwijnen van rubbermatten.",
+          "source_id": "mlpqv61"
+        },
+        {
+          "solution": "goede werkschoenen, elk jaar nieuwe",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gewone sneakers voldoen niet.",
+          "source_id": "mlprwvs"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike Jordan",
+        "Skechers",
+        "Dr. Martens",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I need some help and recommendations with insoles or shoes that are somewhat affordable and look the part!",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik zoek aanbevelingen voor inlegzolen of schoenen die een beetje betaalbaar zijn en er goed uitzien!"
+        },
+        {
+          "text": "Regular sneakers are no good for this work, in my experience.",
+          "source_id": "mlprwvs",
+          "kind": "objection",
+          "nl_meaning": "Gewone sneakers zijn in mijn ervaring niet geschikt voor dit werk."
+        },
+        {
+          "text": "when my company got rid of our rubber floor mats I had this same problem and switched to compression socks, total lifesaver.",
+          "source_id": "mlrfg9h",
+          "kind": "works",
+          "nl_meaning": "Toen mijn werkgever de rubbermatten weghaalde kreeg ik hetzelfde probleem; compressiesokken waren een redding."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Jonge starter wil 'betaalbaar en er goed uitzien' = zool in eigen sneaker (hoek 4/6). VK-markt."
+    }
+  },
+  {
+    "post_id": "uxw8nh",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe Target-fulfillment-medewerker vraagt naar schoenen; reacties: Air Max, Ultraboost, elke schoen + Dr. Scholl's work-inserts.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "walking_work",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's work-inserts in elke schoen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Werkt perfect, ook in Converse.",
+          "source_id": "ia0o9yh"
+        },
+        {
+          "solution": "Nike Air Max",
+          "category": "shoes",
+          "brand_or_product": "Nike",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Nooit voetpijn.",
+          "source_id": "ia0n7ld"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Adidas",
+        "Dr. Scholl's",
+        "Converse"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "any shoe that doesn't give you blisters +the dr Scholls for work inserts works perfect",
+          "source_id": "ia0o9yh",
+          "kind": "works",
+          "nl_meaning": "Elke schoen die geen blaren geeft plus Dr. Scholl's work-inserts werkt perfect."
+        },
+        {
+          "text": "Those inserts are putting in work with converse…",
+          "source_id": "ia0sopo",
+          "kind": "works",
+          "nl_meaning": "Die inserts doen het werk in Converse..."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer een bron voor 'elke schoen + goede zool' (hoek 6)."
+    }
+  },
+  {
+    "post_id": "1qk26cz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bouwvakker (jaren op beton) heeft boots, inlegzolen en matten geprobeerd; meeste helpen even en worden dan plat. Vraagt wat op lange termijn werkt.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "standing_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "boots",
+        "insoles",
+        "mats"
+      ],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpen even, worden plat.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Superfeet Orange, elk seizoen nieuwe",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Verslijt er een per seizoen.",
+          "source_id": "o13uyo3"
+        },
+        {
+          "solution": "foamroller op kuiten",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Changed my life.",
+          "source_id": "o14egit"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Some things help for a while, but most seem to flatten out or stop making a difference.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Sommige dingen helpen even, maar de meeste worden plat of maken geen verschil meer."
+        },
+        {
+          "text": "For those of you on concrete all day, what actually helped long term, and what was a total waste of money?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Voor wie de hele dag op beton staat: wat hielp echt op lange termijn, en wat was weggegooid geld?"
+        },
+        {
+          "text": "Didnt realize how much tight calves were contributing to my foot pain until I started rolling them out at night.",
+          "source_id": "o14egit",
+          "kind": "works",
+          "nl_meaning": "Ik besefte niet hoeveel stijve kuiten bijdroegen aan mijn voetpijn tot ik ze 's avonds ging uitrollen."
+        },
+        {
+          "text": "so far it seems more money = foot comfort.",
+          "source_id": "o18gv20",
+          "kind": "objection",
+          "nl_meaning": "Tot nu toe lijkt het: meer geld = meer voetcomfort."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Duurzaamheidsgat letterlijk: 'worden plat'. Belofte: vormvast + vervangritme. Kuitroutine als bonus."
+    }
+  },
+  {
+    "post_id": "1u5o2nf",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Flight attendant (een paar maanden) heeft pijnlijke voeten door uniformschoenen; vraagt naar reflexologie, compressie, inlegzolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "flight attendant",
+      "situations": [
+        "standing_work",
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "lage blokhak (Clarks)",
+          "category": "shoes",
+          "brand_or_product": "Clarks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Uniformconform, geen wisselen nodig.",
+          "source_id": "orm8yfb"
+        },
+        {
+          "solution": "compressiekousen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Niet alleen voor zwelling.",
+          "source_id": "orm6omu"
+        }
+      ],
+      "brands_mentioned": [
+        "Clarks",
+        "Jobst"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "how you all deal with sore feet given the footwear requirements.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Hoe gaan jullie om met pijnlijke voeten gezien de schoenvoorschriften?"
+        },
+        {
+          "text": "My feet need serious help.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Mijn voeten hebben serieus hulp nodig."
+        },
+        {
+          "text": "my feet still sometimes hurt on long flights but I don’t feel like I’m going to die.",
+          "source_id": "orm6omu",
+          "kind": "works",
+          "nl_meaning": "Mijn voeten doen op lange vluchten soms nog pijn, maar ik heb niet meer het gevoel dat ik doodga."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe beroepsgroep: cabinepersoneel met voorgeschreven schoenen (dresscode-hoek 4). 'Niet meer het gevoel dat ik doodga' = realistische belofte."
+    }
+  },
+  {
+    "post_id": "6kw7v2",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Slapende voeten tijdens rucks.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Militaire mars, zenuwdruk."
+    }
+  }
+]
