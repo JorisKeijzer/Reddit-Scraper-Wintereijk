@@ -1,0 +1,296 @@
+[
+  {
+    "post_id": "wmtsp4",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Reumapijn in voeten, enkels en handen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Reuma, diagnostisch."
+    }
+  },
+  {
+    "post_id": "8zg3c7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met fibromyalgie en hielspoor: bij lang staan kruipt pijn omhoog naar rug, benen 'on fire', mank lopen; zoekt beste steun.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back",
+        "heel"
+      ],
+      "conditions": [
+        "fibromyalgia",
+        "heel_spur"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "wandelschoenen (Keen, Merrell)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Comfortabel en steunend.",
+          "source_id": "e2ivyxy"
+        },
+        {
+          "solution": "Skechers",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Comfortabel maar slijten snel.",
+          "source_id": "e2ihc9z"
+        },
+        {
+          "solution": "Born/Vionic",
+          "category": "shoes",
+          "brand_or_product": "Born",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Orthopedisch, niet te hoge boog.",
+          "source_id": "e2ij9lp"
+        }
+      ],
+      "brands_mentioned": [
+        "Keen",
+        "Merrell",
+        "Skechers",
+        "Born",
+        "Vionic",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$35",
+        "$65"
+      ],
+      "quotes": [
+        {
+          "text": "When you're on your feet too much, and the pain crawls up your legs to your back and the hobbling starts",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Als je te lang op je voeten staat, kruipt de pijn via je benen omhoog naar je rug en begint het hinken."
+        },
+        {
+          "text": "For me it’s Skechers. They wear out fast but are very comfortable.",
+          "source_id": "e2ihc9z",
+          "kind": "fails",
+          "nl_meaning": "Voor mij Skechers. Ze slijten snel, maar zijn erg comfortabel."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "'Pijn kruipt omhoog naar je rug' = beeld voor keten voet-rug. Medische doelgroep; voorzichtig."
+    }
+  },
+  {
+    "post_id": "1wa8fgy",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Barista (31) met hypermobiliteit en voorgeschreven inlegzolen: comfortabel tot 3-4 uur in de dienst, daarna pijnlijk naar de auto lopen; Skechers bleken te zacht.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "hypermobility"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": "barista",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft",
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "voorgeschreven inlegzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Goed tot 3-4 uur.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Skechers",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Te zacht bij hypermobiliteit.",
+          "source_id": "post"
+        },
+        {
+          "solution": "halverwege de dienst van schoen wisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "p8gz235"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "p8hjpz5"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Vans",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I find that wearing any shoe with my insoles are comfy until three or four hours into a shift, which makes walking back to my car painful after work.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Elke schoen met mijn inlegzolen is comfortabel tot drie of vier uur in de dienst; daarna is teruglopen naar mijn auto pijnlijk."
+        },
+        {
+          "text": "I found that Sketchers are too soft for those with hypermobility. They don't give the support the foot needs to stabilise the rest of your body.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik las dat Skechers te zacht zijn bij hypermobiliteit. Ze geven niet de steun die de voet nodig heeft om de rest van je lichaam te stabiliseren."
+        },
+        {
+          "text": "My feet would hurt so badly, like someone removed all the cushion from underneat",
+          "source_id": "p8gz235",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten deden zo'n pijn, alsof iemand alle demping eronder had weggehaald."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Comfortabel tot uur 3-4' = belofte: comfort die de hele dienst blijft. 'Te zacht' bevestigt stevig > zacht. Nieuwe baan als barista."
+    }
+  },
+  {
+    "post_id": "14n1e31",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Tiener (17) met EDS heeft sinds mei constante fasciitis; ochtendpijn zo erg dat opstaan niet lukt; epsomzout en TENS helpen weinig.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "ehlers_danlos"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "fysio, betere schoenen, cortisone",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Hielp tot de pijn terugkwam.",
+          "source_id": "jq504e3"
+        },
+        {
+          "solution": "stretch in bed voor het opstaan",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Anders 'ballen van witgloeiende pijn'.",
+          "source_id": "jq55igf"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet hurt SO BAD in the morning that I can't bring myself to get up on time.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn voeten doen 's ochtends ZO'N pijn dat ik mezelf niet op tijd uit bed krijg."
+        },
+        {
+          "text": "I do stretches in bed before a wake up or else it feels like I'm walking on two unsteady balls of white hot pain instead of feet.",
+          "source_id": "jq55igf",
+          "kind": "pain",
+          "nl_meaning": "Ik rek in bed voor ik opsta, anders voelt het alsof ik op twee wankele ballen van witgloeiende pijn loop in plaats van voeten."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Sterke pijnbeelden, maar medische context; alleen achtergrond."
+    }
+  }
+]

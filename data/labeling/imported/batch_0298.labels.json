@@ -1,0 +1,222 @@
+[
+  {
+    "post_id": "jvahyz",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Rant over 1,8 m afstand.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voet als maat."
+    }
+  },
+  {
+    "post_id": "1s8idud",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker: voeten 'on FIRE'; kocht nieuwe schoenen en inlegzolen, maar geen van beide helpt; zolen maken de schoenen strakker.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_thick",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "nieuwe schoenen + inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpen geen beetje.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Werkte.",
+          "source_id": "odhdqgb"
+        },
+        {
+          "solution": "veiligheidsschoen een halve maat groter",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Voeten zwellen.",
+          "source_id": "odgyo7u"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Bought shoes and then bought insoles, neither of these mf are helping a bit lol",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Schoenen gekocht en daarna inlegzolen, geen van beide helpt ook maar een beetje."
+        },
+        {
+          "text": "the insoles make them even tighter.",
+          "source_id": "odgyob2",
+          "kind": "fails",
+          "nl_meaning": "De inlegzolen maken ze nog strakker."
+        },
+        {
+          "text": "Make sure your safety shoes are a 1/2 size bigger than your street shoes.  Your feet will swell throughout the day.",
+          "source_id": "odgyo7u",
+          "kind": "desire",
+          "nl_meaning": "Zorg dat je veiligheidsschoenen een halve maat groter zijn dan je gewone schoenen. Je voeten zwellen in de loop van de dag."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bezwaar: zool te dik voor de (veiligheids)schoen. Dunne zool/volume-advies en maatadvies in productpagina."
+    }
+  },
+  {
+    "post_id": "u1xun1",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-medewerker boos over veiligheidsschoencontrole.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beleid, geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1fnysp2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bouwvakker begint nieuwe baan met 10-uursdiensten in de hitte van Florida; Walmart-stalen-neuzen voldoen niet; vraagt om boots.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Thorogood",
+          "category": "shoes",
+          "brand_or_product": "Thorogood",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Nauwelijks inlooptijd.",
+          "source_id": "lom5b9x"
+        },
+        {
+          "solution": "Red Wing",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Jaren gedragen.",
+          "source_id": "lomb4wt"
+        }
+      ],
+      "brands_mentioned": [
+        "Walmart",
+        "Thorogood",
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I started a new job this week.  It looks like it’s gonna be 10 hour shifts five days a week in the fl heat .",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik ben deze week aan een nieuwe baan begonnen: vijf dagen per week diensten van 10 uur in de hitte van Florida."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe baan + hitte = koopmoment, zweet/koperhoek."
+    }
+  }
+]

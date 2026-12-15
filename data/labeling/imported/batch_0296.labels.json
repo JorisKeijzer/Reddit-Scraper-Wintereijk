@@ -1,0 +1,295 @@
+[
+  {
+    "post_id": "1ep46vo",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Moc-toe-werkboots kopen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Pasvormvraag."
+    }
+  },
+  {
+    "post_id": "10qljbg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Apotheker: voeten en benen doen 'so bad' pijn na het werk; compressiesokken hielpen niet. Reacties: Hoka Bondi, Ultraboost, Brooks, Dansko.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "standing_work",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpen niet echt.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Bondi",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na sneakers en Ultraboosts.",
+          "source_id": "j6qsga3"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Adidas",
+        "Brooks",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I need some suggestions since I feet and legs start to hurt so bad after work. Tried compression socks but they don't really help.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik zoek suggesties, want mijn voeten en benen doen na het werk zo'n pijn. Compressiesokken geprobeerd, maar die helpen niet echt."
+        },
+        {
+          "text": "Hoka…hands down most comfortable shoe I’ve ever worn. Very expensive, but you get what you pay for sometimes…",
+          "source_id": "j6qu9te",
+          "kind": "works",
+          "nl_meaning": "Hoka: zonder twijfel de comfortabelste schoen ooit. Erg duur, maar soms krijg je waar je voor betaalt..."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Compressie werkt niet bij iedereen (zeldzaam tegenbewijs). Apothekers-hoek (4)."
+    }
+  },
+  {
+    "post_id": "1jy6h2n",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Vertel alles over fasciitis' in vakforum fysiotherapie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vakdiscussie."
+    }
+  },
+  {
+    "post_id": "j4s1gy",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Jonge Panera-medewerker werkte 12 uur en moest tijdens zijn pauze thuis klusjes doen; voeten doen pijn. Moeder wilde $130 sportschoenen, maar die hebben geen antislip.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "keukenmedewerker",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "drukmeting-inserts (Dr. Scholl's kiosk)",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "$50, een jaar geholpen.",
+          "source_id": "g7lvld5"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$130",
+        "$50"
+      ],
+      "quotes": [
+        {
+          "text": "Get you some good shoes",
+          "source_id": "g7lunax",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop goede schoenen."
+        },
+        {
+          "text": "Those inserts that you step on the pad and it tells you what number you are,  werk pretty decently in a pinch, 50 bucks but I used em for a year and they helped a lot",
+          "source_id": "g7lvld5",
+          "kind": "works",
+          "nl_meaning": "Die inserts waarbij je op een pad stapt en een nummer krijgt werken best goed als noodoplossing; $50, maar ik heb ze een jaar gebruikt en ze hielpen veel."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Ouders kopen voor tieners met eerste baan (cadeau/koper-hoek). Kiosk-meting = 'op maat'-gevoel voor $50."
+    }
+  },
+  {
+    "post_id": "1uuz4i1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Ober (187 upvotes): Shoes for Crews is na het faillissement achteruitgegaan; schoenen die 18 maanden meegingen, zijn nu na 6 maanden kapot.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "ober",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Shoes for Crews Senator",
+          "category": "shoes",
+          "brand_or_product": "Shoes for Crews",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Valt nu na 6 maanden uit elkaar.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Keen San Jose Chelsea",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Antislip en goed voor staan.",
+          "source_id": "ox79r42"
+        },
+        {
+          "solution": "Temu-namaak-crocs van $6",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Beste antislip ooit.",
+          "source_id": "ox7itmj"
+        }
+      ],
+      "brands_mentioned": [
+        "Shoes for Crews",
+        "Keen",
+        "Temu"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$60",
+        "$80",
+        "$130",
+        "$6",
+        "$20 tegoed per jaar"
+      ],
+      "quotes": [
+        {
+          "text": "Their shoes are garbage that fall apart immediately now. Like, shoes that used to last me 18mos are falling apart in 6mos now",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Hun schoenen zijn nu rommel die meteen uit elkaar valt. Schoenen die 18 maanden meegingen, vallen nu na 6 maanden uit elkaar."
+        },
+        {
+          "text": "My place requires them, they even come around every now and then to check if we are wearing SFC.  They give us a $20 credit towards them once a year",
+          "source_id": "ox8qxql",
+          "kind": "objection",
+          "nl_meaning": "Mijn werk verplicht ze; ze controleren zelfs of we SFC dragen. We krijgen eens per jaar $20 tegoed."
+        },
+        {
+          "text": "I paid $6 for a pair of knockoff croc bistro clogs off Temu and theyre the best pair of kitchen non-slips ive ever worn. I dont understand anything at this point.",
+          "source_id": "ox7itmj",
+          "kind": "objection",
+          "nl_meaning": "Ik betaalde $6 voor namaak-bistroclogs van Temu en het zijn de beste antislipschoenen die ik ooit had. Ik snap er niks meer van."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplichte merkschoen + kwaliteitsverval = kans voor zool die in de verplichte schoen past. Prijsanker: $6 Temu tegenover $130."
+    }
+  }
+]

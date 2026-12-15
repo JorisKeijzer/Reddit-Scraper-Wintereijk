@@ -1,0 +1,503 @@
+[
+  {
+    "post_id": "1gy2qgh",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok heeft te strakke voeten en wordt er moe van; reacties: schoenen vallen binnen een jaar uit elkaar, boogsteun kost $120; rouleren aanbevolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "tweede paar dagelijks afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Schoenen hebben een dag of twee nodig om te ontspannen.",
+          "source_id": "lyloap2"
+        },
+        {
+          "solution": "Sika-klompen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voor 12 uur per dag.",
+          "source_id": "lylmmq0"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Shoes for Crews",
+        "Dr. Martens",
+        "Sika"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$120"
+      ],
+      "quotes": [
+        {
+          "text": "I gave up on finding a good pair. It doesn't matter how much I spend on them, they still fall apart within a year. Or they don't have good arch support, and if they do it costs $120 bucks.",
+          "source_id": "lylfycv",
+          "kind": "fails",
+          "nl_meaning": "Ik heb het opgegeven om een goed paar te vinden. Hoeveel ik ook uitgeef, ze vallen binnen een jaar uit elkaar. Of ze hebben geen goede boogsteun, en als ze die wel hebben kosten ze $120."
+        },
+        {
+          "text": "the best advice I ever got is to get a second pair and rotate them daily. Shoes take a day or two to relax after being stood on all d",
+          "source_id": "lyloap2",
+          "kind": "works",
+          "nl_meaning": "Het beste advies dat ik ooit kreeg: neem een tweede paar en wissel dagelijks. Schoenen hebben een dag of twee nodig om te ontspannen na een hele dag staan."
+        },
+        {
+          "text": "I currently have leather shoes that are made for long hours standing up.",
+          "source_id": "lymbyov",
+          "kind": "desire",
+          "nl_meaning": "Ik heb leren schoenen die gemaakt zijn voor lange uren staan."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Ik heb het opgegeven' = sterke opening. Boogsteun = $120-schoen; zool als goedkopere route. Rouleren opnieuw bevestigd."
+    }
+  },
+  {
+    "post_id": "1i4k8z4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Restaurantmanager (15 jaar) kocht Skechers-keukenschoenen en voeten 'BURN'; heeft platvoeten en boogsteun doet juist pijn; weet dat geen schoen 100% helpt.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "restaurantmanager",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_high",
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers-keukenschoenen",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Voeten branden.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Blundstones/Birkenstocks met Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "m7vw293"
+        },
+        {
+          "solution": "Danskos",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Niet bij platvoeten; weken rug- en voetpijn.",
+          "source_id": "m7vyg4b"
+        },
+        {
+          "solution": "Birkenstock-klompen",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "20 jaar; voeten zijn het enige dat geen pijn doet.",
+          "source_id": "m7wa434"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Blundstone",
+        "Birkenstock",
+        "Superfeet",
+        "Dansko",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I recently bought a pair of Sketchers kitchen shoes and my feet BURN they hurt so bad from those shoes.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik kocht onlangs Skechers-keukenschoenen en mijn voeten BRANDEN, zo'n pijn doen die schoenen."
+        },
+        {
+          "text": "I know that no shoe is going to 100% eliminate how sore our feet feel at the end of the shift but I’d like something that will make it way more tolerable.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik weet dat geen schoen de pijn aan het eind van de dienst 100% wegneemt, maar ik wil iets dat het veel draaglijker maakt."
+        },
+        {
+          "text": "I have flat feet, so any sort of arch support really hurts my foot. I know arch support is what they recommend for flat feet but it does more harm",
+          "source_id": "m7vwgav",
+          "kind": "objection",
+          "nl_meaning": "Ik heb platvoeten, dus elke vorm van boogsteun doet echt pijn. Ik weet dat ze boogsteun aanraden bij platvoeten, maar het doet meer kwaad."
+        },
+        {
+          "text": "I’ve been wearing Birkenstock clogs for 20 years and my feet are the only part of me that doesn’t hurt lol",
+          "source_id": "m7wa434",
+          "kind": "works",
+          "nl_meaning": "Ik draag al 20 jaar Birkenstock-klompen en mijn voeten zijn het enige deel van me dat geen pijn doet."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "De klant zegt zelf de realistische belofte: 'niet 100%, wel veel draaglijker'. Bezwaar: boogsteun doet pijn bij platvoet — bied gematigde boog."
+    }
+  },
+  {
+    "post_id": "1karrag",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Sushichef staat 10+ uur met hoge boog en brede tenen; reacties: Birkenstock, Crocs, Dansko; rouleren helpt bij duurzaamheid en geur; vervangbare voetbedden.",
+      "regions": [
+        "arch",
+        "toes"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "bistro-Crocs en Danskos afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Beter voor duurzaamheid en geur.",
+          "source_id": "mpojjk5"
+        },
+        {
+          "solution": "Super Birki",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "8-12 uur staan; voetbed vervangbaar.",
+          "source_id": "mpoty8b"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Crocs",
+        "Shoes for Crews",
+        "Dansko",
+        "Keen",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I rotate between bistro crocs and danskos (having multiple pairs of shoes really helps with durability & smell)",
+          "source_id": "mpojjk5",
+          "kind": "works",
+          "nl_meaning": "Ik wissel tussen bistro-Crocs en Danskos (meerdere paren helpt echt voor duurzaamheid en geur)."
+        },
+        {
+          "text": "And you can change the soles incident the clog when they're done",
+          "source_id": "mpoty8b",
+          "kind": "buying_trigger",
+          "nl_meaning": "En je kunt de zolen in de klomp vervangen als ze op zijn."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Rouleren = duurzaamheid + geur (koperhoek). Vervangbare voetbedden als precedent (vgl. Allbirds)."
+    }
+  },
+  {
+    "post_id": "omxti2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe kok met weekenddiensten van 10-12 uur zoekt antislipschoenen of inserts voor goedkope Walmart-schoenen. Advies: stevig voetbed, memory foam zakt in.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock (stevig voetbed)",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voet gesteund = rug gesteund.",
+          "source_id": "h5o9k20"
+        },
+        {
+          "solution": "memory foam",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Voelt even fijn, steunt niet en zakt in.",
+          "source_id": "h5o9k20"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Crocs",
+        "Shoes for Crews",
+        "Keen",
+        "Dansko",
+        "Walmart"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Firm foot beds are the key. Birkenstock for example. If your foot is supported, your back is supported too. Memory foam and the like may feel nice for a while, but isn’t supportive. And it compresses down.",
+          "source_id": "h5o9k20",
+          "kind": "works",
+          "nl_meaning": "Stevige voetbedden zijn de sleutel. Birkenstock bijvoorbeeld. Als je voet gesteund wordt, wordt je rug ook gesteund. Memory foam voelt even fijn, maar steunt niet. En het zakt in."
+        },
+        {
+          "text": "Got any suggestions for good, comfy non slip shoes, or inserts to put in basic ones from Walmart?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Suggesties voor goede antislipschoenen of inserts voor simpele Walmart-schoenen?"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Perfect mechanisme-citaat (bouwsteen 3): stevig > memory foam, 'voet gesteund = rug gesteund'. Nieuwe baan = koopmoment."
+    }
+  },
+  {
+    "post_id": "p0p3jp",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Target-medewerker (208 upvotes): 'shout out to anybody else whose feet hurt'; reacties over fasciitis, elke ochtend 15 minuten manken.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Shout out to anybody else who’s feet hurt.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Groetjes aan iedereen wiens voeten ook pijn doen."
+        },
+        {
+          "text": "Spend the first 15 minutes of my shift limping every day until I can get into it",
+          "source_id": "h88fu1i",
+          "kind": "pain",
+          "nl_meaning": "Elke dag mank ik de eerste 15 minuten van mijn dienst tot ik op gang kom."
+        },
+        {
+          "text": "your feet are usually one of the major factors between being happy or being miserable.",
+          "source_id": "h892o99",
+          "kind": "impact_on_life",
+          "nl_meaning": "Je voeten zijn meestal een van de grootste factoren tussen gelukkig of ellendig zijn."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gemeenschapsgevoel (208 upvotes) = herkenning. 'Voeten bepalen of je gelukkig of ellendig bent' = sterke kop."
+    }
+  },
+  {
+    "post_id": "v2lb3p",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Barista werkt 8 uur op Converse-plateauschoenen; voeten doen pijn. Advies: echte antislip-werkschoenen ('niet schattig maar redden je lichaam').",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "barista",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "antislip-werkschoenen (Skechers)",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Redden je lichaam.",
+          "source_id": "iat2op1"
+        }
+      ],
+      "brands_mentioned": [
+        "Converse",
+        "Skechers",
+        "Shoes for Crews",
+        "Nike",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Get dedicated non-slip work shoes - they’re not cute but they will save your body.",
+          "source_id": "iat2op1",
+          "kind": "buying_trigger",
+          "nl_meaning": "Neem echte antislip-werkschoenen; ze zijn niet schattig, maar ze redden je lichaam."
+        },
+        {
+          "text": "Shoes4crews has semi cute non slip shoes just so y’all know",
+          "source_id": "iat9t89",
+          "kind": "desire",
+          "nl_meaning": "Shoes for Crews heeft redelijk schattige antislipschoenen, ter info."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Jonge baristas willen er leuk uitzien: zool in eigen (mooie) schoen = hoek 4."
+    }
+  },
+  {
+    "post_id": "jay69q",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Six feet' afstand bij Amazon.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voet als maat."
+    }
+  }
+]

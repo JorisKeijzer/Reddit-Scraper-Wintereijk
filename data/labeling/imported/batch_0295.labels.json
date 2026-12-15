@@ -1,0 +1,231 @@
+[
+  {
+    "post_id": "1cwaw5f",
+    "label": {
+      "relevant": true,
+      "language": "de",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Duitser met maanden achillespijn (ochtend, avond) en vermoedelijke knik-zakvoet loopt 's ochtends 'als een 80-plusser'; vraagt of hij orthopedische zolen online kan bestellen.",
+      "regions": [
+        "achilles",
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "op maat gemaakte Einlagen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "15 jaar; moeten op eigen voet aangepast zijn.",
+          "source_id": "l4uwaga"
+        },
+        {
+          "solution": "Einlagen van werkkleding/veiligheidsschoenwinkel",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Niet-voorschriftplichtig alternatief.",
+          "source_id": "l4v01wk"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "gerade nach dem Aufstehen laufe ich, als wäre ich 80+ Jahre alt.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Vooral na het opstaan loop ik alsof ik 80-plus ben."
+        },
+        {
+          "text": "Erfahrungsgemäß müssen die schon an den eigenen Fuß angepasst sein, um Wirkung zu zeigen.",
+          "source_id": "l4uwdc9",
+          "kind": "objection",
+          "nl_meaning": "Uit ervaring moeten ze echt aan je eigen voet aangepast zijn om te werken."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "DE-markt: online zolen bestellen is een echte vraag; bezwaar 'moet op maat'. Werkkleding-/veiligheidsschoenwinkels als kanaal."
+    }
+  },
+  {
+    "post_id": "1yc7wac",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Zwangere lerares (bijna derde trimester) heeft veel meer voetpijn dan normaal en rugpijn aan het eind van de schooldag; geeft toe dat ze uitstelt om betere schoenen te kopen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "pregnancy",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "stoel/kruk meenemen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Minder rondlopen.",
+          "source_id": "19tl5o0vlmw90"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I feel like my feet are already hurting way more than normal. My back also starts hurting towards the end of the school day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen al veel meer pijn dan normaal. Ook mijn rug gaat aan het eind van de schooldag pijn doen."
+        },
+        {
+          "text": "It probably is my shoes, I’m a penny pincher and have been putting off getting better ones",
+          "source_id": "19tl69zeus81u",
+          "kind": "objection",
+          "nl_meaning": "Het ligt waarschijnlijk aan mijn schoenen; ik ben een krent en stel betere schoenen al uit."
+        },
+        {
+          "text": "I was DONE by week 33 or so.",
+          "source_id": "19tl5o0vlmw90",
+          "kind": "impact_on_life",
+          "nl_meaning": "Rond week 33 was ik er helemaal klaar mee."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zwangerschap + staand beroep = nieuw koopmoment. Prijsbewust uitstel: een zool is goedkoper dan nieuwe schoenen."
+    }
+  },
+  {
+    "post_id": "1je0ahu",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Teennagel verloren tijdens wandelen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Blessure."
+    }
+  },
+  {
+    "post_id": "1c44ghs",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Disney-bezoeker vraagt hoe je voetpijn behandelt; tips: hardloopwinkel, oefenen voor de reis, fasciitis-bal in de bagage, ijsbad.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "fasciitis-massagebal",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Swear by them.",
+          "source_id": "kzlahp8"
+        },
+        {
+          "solution": "ijsvoetbad",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "kzllpcv"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Plantar fasciitis balls from amazon are amazing to bring along in your luggage and roll your feet on them in the hotel room. I swear by them.",
+          "source_id": "kzlahp8",
+          "kind": "works",
+          "nl_meaning": "Fasciitis-ballen van Amazon zijn geweldig om mee te nemen en in de hotelkamer je voeten op te rollen. Ik zweer erbij."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Klein signaal: massagebal als goedkope bundel-add-on."
+    }
+  }
+]
