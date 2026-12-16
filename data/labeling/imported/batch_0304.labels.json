@@ -1,0 +1,340 @@
+[
+  {
+    "post_id": "1e6qenx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met fasciitis bij fysiotherapeut (zeer langzaam herstel) zoekt extra hacks; reacties: operatie mislukt, 14 jaar rigide orthesen; Hoka helpt OP, ook binnen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "sport",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "fysiotherapie",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Heel langzaam.",
+          "source_id": "post"
+        },
+        {
+          "solution": "plantaire fascia-release-operatie",
+          "category": "surgery",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Grotendeels mislukt, 14 jaar klachten.",
+          "source_id": "ldvyryg"
+        },
+        {
+          "solution": "Hoka binnen en buiten dragen",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpt zoveel.",
+          "source_id": "ldvb5wo"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I had this so bad in my 20s I got plantar fascia release surgery. It was mostly unsuccesful, and I suffered from it for another 14 years or so off and on.",
+          "source_id": "ldvyryg",
+          "kind": "fails",
+          "nl_meaning": "Ik had het zo erg in mijn twintiger jaren dat ik een release-operatie kreeg. Die was grotendeels mislukt en ik had er nog zo'n 14 jaar af en toe last van."
+        },
+        {
+          "text": "I have started wearing them around the house which helps so much but feels sort of silly",
+          "source_id": "ldvb5wo",
+          "kind": "works",
+          "nl_meaning": "Ik draag ze nu ook in huis, wat zoveel helpt, al voelt het een beetje gek."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Steun ook binnenshuis (vgl. fibro-thread): zool voor pantoffels/huisschoenen als productidee."
+    }
+  },
+  {
+    "post_id": "vfzcdf",
+    "label": {
+      "relevant": true,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Duitser (24) met knikvoet draagt trouw Einlagen maar krijgt kniepijn bij lang lopen; reacties sceptisch over Einlagen ('stellen je hele bewegingsapparaat om').",
+      "regions": [
+        "arch",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Einlagen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Toch kniepijn bij lang lopen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "jarenlang Einlagen als jongere",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Waarschuwing van reageerder.",
+          "source_id": "icyq0fi"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Einlagen stabilisieren deinen Fuß in der Position, die er nach Lehrbuch haben soll. Dadurch verstellt sich dien ganzer Bewegungsapparat",
+          "source_id": "icync46",
+          "kind": "objection",
+          "nl_meaning": "Einlagen zetten je voet vast in de positie die hij volgens het boekje moet hebben. Daardoor verstelt je hele bewegingsapparaat zich."
+        },
+        {
+          "text": "Ich kann nur raten mit Einlagen vorsichtig zu sein.",
+          "source_id": "icyq0fi",
+          "kind": "objection",
+          "nl_meaning": "Ik kan alleen aanraden voorzichtig te zijn met Einlagen."
+        },
+        {
+          "text": "Mein Orthopäde ist recht contra Einlagen eingestellt.",
+          "source_id": "icyp8an",
+          "kind": "objection",
+          "nl_meaning": "Mijn orthopeed is behoorlijk tegen Einlagen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "DE-markt heeft sterk anti-Einlagen-sentiment (barefoot-invloed). Positioneer als comfort voor lange werkdagen, niet als correctie."
+    }
+  },
+  {
+    "post_id": "1s094b0",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Waarom vinden mensen voeten aantrekkelijk?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen klacht."
+    }
+  },
+  {
+    "post_id": "wrqhm6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Serveerster kreeg slopende heup- en voetpijn in Docs; met Nike-sneakers verdween de pijn, maar nieuwe GM wijst haar op uniformregels (zwart, antislip).",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Martens",
+          "category": "shoes",
+          "brand_or_product": "Dr. Martens",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Slopende heup- en voetpijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Nike-sneakers",
+          "category": "shoes",
+          "brand_or_product": "Nike",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn weg; niet antislip of waterdicht.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My hip and foot pain disappeared and tbh, I should have done this a decade ago.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Mijn heup- en voetpijn verdween en eerlijk gezegd had ik dit tien jaar geleden moeten doen."
+        },
+        {
+          "text": "Non slip shoes are pretty non negotiable regardless of color.",
+          "source_id": "ikupvjr",
+          "kind": "objection",
+          "nl_meaning": "Antislipschoenen zijn eigenlijk niet onderhandelbaar, ongeacht de kleur."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Spanning tussen comfort en dresscode/veiligheid: zool die comfort in de verplichte (antislip) schoen brengt. 'Had ik 10 jaar eerder moeten doen' = spijt-haakje."
+    }
+  },
+  {
+    "post_id": "1xl2vc8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe Amazon-supermarktmagazijnmedewerker (eerste week, 10-uursdiensten) krijgt na de lunch voetpijn; vraagt naar zolen. Tip: gratis Protalus-zolen via Zappos.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": "1 week",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Protalus-zolen (gratis via Zappos)",
+          "category": "otc_insole",
+          "brand_or_product": "Protalus",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Zeer comfortabel.",
+          "source_id": "19rzbyxlxzrz5"
+        },
+        {
+          "solution": "tijd/wennen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Duurde een maand.",
+          "source_id": "19rzc27qvv42o"
+        }
+      ],
+      "brands_mentioned": [
+        "Protalus",
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just completed my first week and going to start my second week later today, I work 10 hour shifts and it’s my first warehouse job and man my feet start to really hurt about after lunch.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb net mijn eerste week erop zitten; ik werk diensten van 10 uur, het is mijn eerste magazijnbaan, en mijn voeten gaan na de lunch echt pijn doen."
+        },
+        {
+          "text": "on your third week it will be better but it will be your knees probably from then on",
+          "source_id": "19rzbvhuz3337",
+          "kind": "objection",
+          "nl_meaning": "In je derde week wordt het beter, maar daarna zijn het waarschijnlijk je knieën."
+        },
+        {
+          "text": "The Protalus insoles are free from Zappos and are very comfortable.",
+          "source_id": "19rzbyxlxzrz5",
+          "kind": "works",
+          "nl_meaning": "De Protalus-zolen zijn gratis via Zappos en heel comfortabel."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Concurrent Protalus zit in het Amazon/Zappos-pakket (gratis). Positioneer als upgrade daarboven. 'Na de lunch' = moment in de dienst."
+    }
+  }
+]

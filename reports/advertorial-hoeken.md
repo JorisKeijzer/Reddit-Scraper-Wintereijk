@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 15 december 2026, op basis van 1.075 gelabelde threads, waarvan 682 relevant, en 1.466 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 16 december 2026, op basis van 1.105 gelabelde threads, waarvan 698 relevant, en 1.502 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -39,6 +39,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Keuken:** een nieuwe lijnkok: *"I was only there for 6 hours and my feet were killing me! It took all night of resting to finally feel normal again."* Een collega als prijsargument: *"Spending some money on good shoes is cheaper than back/knee/foot surgery in the future"*.
 - **Patisserie-stagiaire (dag 5, 9 uur x 6 dagen):** de reacties geven het aanbod zelf: *"You need good insoles. And switch them out every couple.of months."* en *"Get 2 sets and switch them every other day"*.
 - **Cadeau-haakje (14 december):** een zorgassistent: *"I too was resistant due to the price but they made a huge difference. I also got them as a gift since my boyfriend knew I was too stingy to buy them."* Kopidee voor de feestdagen: "Het cadeau voor wie 12 uur op de been staat."
+- **"Ik ben geen watje" (16 december):** een nieuwe postbode: *"I’m not a bitch. Trust me. But my feet hurt so bad every day after work walking 15-20 miles."* Een magazijnstarter: *"my feet start to really hurt about after lunch."* Concurrent: gratis Protalus-zolen via Zappos voor Amazon-medewerkers.
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -61,6 +62,8 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Kopidee:** "Nette schoenen, 9 uur achter de balie: wat apothekers in hun schoenen stoppen".
 - **Ook retail op hakken:** *"It's not even a lot of walking. I'm standing in one spot"* en *"By the end of the shift, my feet feel swollen and my calves are so tight."* (sieradenbalie).
 - **Frustratie:** *"society dictates that I punish my feet by wearing the dam[n dress shoes]"*. Kopidee: "Nette schoen, geen straf."
+- **Leraren (16 december):** *"This is my fourth year and I've never had a problem before, but for some reason this year my feet/legs are absolutely killing me."* en na de oplossing *"My life will never be the same."* Een idee voor een actie: *"They had a teacher and nurse discount last year"*.
+- **Spijt-haakje:** *"My hip and foot pain disappeared and tbh, I should have done this a decade ago."* (serveerster).
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)
@@ -92,6 +95,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Geen "healing"-, magneet-, ontstekings- of reumataal.** Koper bij reuma geldt als *"copper bracelet BS"* en *"snake oil"*. Magneten worden weggezet als *"magnetic healing" bullshit*.
 - **Niet koppelen aan grounding, doorbloeding of energie.** Daar reageert men met *"Apparently they all want magic pills"*.
 - **Geen "levenslang" en geen "corrigeert je voet".** Lezers vrezen zwakkere voeten. Positioneer de zool als hulp voor lange werkdagen.
+- **In Duitsland geen "correctie".** Er is veel scepsis over Einlagen: *"Einlagen stabilisieren deinen Fuß in der Position, die er nach Lehrbuch haben soll. Dadurch verstellt sich dien ganzer Bewegungsapparat"* en *"Mein Orthopäde ist recht contra Einlagen eingestellt."* Positioneer de zool als comfort voor lange werkdagen.
 - **Geen "pijnvrij".** Beloof "minder pijn aan het eind van je dienst".
 - **Geen blessurepreventie.** Een veelgedeeld nieuwsbericht stelt *"Runners’ insoles ‘are useless’ at stopping injury"*. Claim comfort en vormvastheid, niet "voorkomt blessures".
 

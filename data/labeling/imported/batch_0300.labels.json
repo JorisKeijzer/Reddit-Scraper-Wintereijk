@@ -1,0 +1,181 @@
+[
+  {
+    "post_id": "s4brlz",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Diabetische zenuwpijn in voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Neuropathie, medisch."
+    }
+  },
+  {
+    "post_id": "zv50ce",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Prikken in handen en voeten bij diabetes.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Neuropathie."
+    }
+  },
+  {
+    "post_id": "18wzsp3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Thuiswerker met fibromyalgie en hoge bogen merkt dat voeten nu steun van schoenen nodig hebben, ook binnen; zoekt steun met 'lounge-comfort'.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs (cloud-lijn)",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Super comfortabel.",
+          "source_id": "kg1omsd"
+        },
+        {
+          "solution": "schoenen binnen dragen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Minder pijn en vermoeidheid in de benen.",
+          "source_id": "kg15vmy"
+        },
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duur maar gaan lang mee.",
+          "source_id": "kg42jve"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Skechers",
+        "Oofos",
+        "Vionic",
+        "Merrell",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet need the support of shoes or they hurt from any small amount of walking around I do, but of course, I also find shoes uncomfortable.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten hebben de steun van schoenen nodig, anders doen ze pijn bij het kleinste beetje lopen, maar ik vind schoenen ook oncomfortabel."
+        },
+        {
+          "text": "I do in fact feel less pain/less fatigue in my legs when I wear shoes inside the house.",
+          "source_id": "kg15vmy",
+          "kind": "works",
+          "nl_meaning": "Ik heb inderdaad minder pijn en vermoeidheid in mijn benen als ik binnen schoenen draag."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Binnen/thuiswerk-doelgroep: steun zonder 'schoengevoel' (zool in slipper?)."
+    }
+  },
+  {
+    "post_id": "12ytbsb",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Brandende voeten in bed bij diabetes.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Neuropathie."
+    }
+  }
+]

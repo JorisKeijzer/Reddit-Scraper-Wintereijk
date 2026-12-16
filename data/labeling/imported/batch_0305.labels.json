@@ -1,0 +1,128 @@
+[
+  {
+    "post_id": "khv51u",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voeten na bijna 70 mijl lopen (foto).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Blaren-anekdote."
+    }
+  },
+  {
+    "post_id": "n0hdyf",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Grap: gummy-snoep als gel-inlegzolen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Meme."
+    }
+  },
+  {
+    "post_id": "1vf2lks",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Disney-bezoeker merkt dat California Adventure meer voetpijn geeft dan Disneyland; reacties: meer beton, minder pavers/asfalt; tweede paar schoenen halverwege.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "tweede paar schoenen halverwege de dag",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "p1lthfr"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Like feet hurting so bad I needed to lean on anything because my feet could not support my weight any longer.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten deden zo'n pijn dat ik overal tegenaan moest leunen, omdat ze mijn gewicht niet meer konden dragen."
+        },
+        {
+          "text": "I feel like the ground over there is just so much harder and kills my feet faster",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb het gevoel dat de grond daar veel harder is en mijn voeten sneller kapotmaakt."
+        },
+        {
+          "text": "Disneyland side has a lot more pavers whereas DCA is a lot of concrete.",
+          "source_id": "p1lphzf",
+          "kind": "pain",
+          "nl_meaning": "Disneyland heeft veel meer klinkers, terwijl DCA veel beton is."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beton als boosdoener, ook buiten werk: bevestigt hoek 1 'staan op beton'."
+    }
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "post_id": "5g0ghd",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Waarschijnlijk fibromyalgie, verloren.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Algemene diagnose."
+    }
+  },
+  {
+    "post_id": "1hj3y15",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met fibromyalgie en platvoeten draagt al levenslang 'verstandige' schoenen; orthesen hielpen jarenlang tot ze dat niet meer deden; zoekt merken.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "fibromyalgia",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "orthotics"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthesen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Hielpen jaren, toen niet meer.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Bondi 8 + recovery slides",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Het enige dat helpt.",
+          "source_id": "m33q37w"
+        },
+        {
+          "solution": "Orthofeet",
+          "category": "shoes",
+          "brand_or_product": "Orthofeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige zonder pijn; 60 dagen draagproef.",
+          "source_id": "m340lxn"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Nike",
+        "Birkenstock",
+        "New Balance",
+        "Brooks",
+        "Orthofeet",
+        "Converse"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Before you suggest orthotics, I wore them for many years. They helped for many years until they didn’t.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Voordat je orthesen voorstelt: ik droeg ze jarenlang. Ze hielpen jarenlang, tot ze dat niet meer deden."
+        },
+        {
+          "text": "they have an excellent return policy of a 60 day wea",
+          "source_id": "m340lxn",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ze hebben een uitstekend retourbeleid van 60 dagen draagtijd..."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Proefperiode (60 dagen draagproef) genoemd als koopreden: bevestigt bouwsteen 6."
+    }
+  },
+  {
+    "post_id": "1j3ksgy",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Diabetes type 2: angst om voeten te beschadigen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Diabetische voet, medisch."
+    }
+  }
+]

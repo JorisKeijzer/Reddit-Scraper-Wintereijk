@@ -1,0 +1,393 @@
+[
+  {
+    "post_id": "b7lpni",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met fibromyalgie, RA en hypermobiliteit zoekt 'zacht maar stevig'; kan niet lang stilstaan zonder pijn of misselijkheid.",
+      "regions": [
+        "ankle",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "fibromyalgia",
+        "rheumatoid arthritis",
+        "hypermobility"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers memory foam",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Licht.",
+          "source_id": "ejspf3h"
+        },
+        {
+          "solution": "Asics",
+          "category": "shoes",
+          "brand_or_product": "Asics",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige die 2-3 maanden meegaan bij hele dag staan.",
+          "source_id": "ejsr8zq"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Asics",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I can't stand still long without pain or getting nauseous.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik kan niet lang stilstaan zonder pijn of misselijk te worden."
+        },
+        {
+          "text": "These are the only ones I've found that I can wear for two-three months.",
+          "source_id": "ejsr8zq",
+          "kind": "fails",
+          "nl_meaning": "Dit zijn de enige die ik twee tot drie maanden kan dragen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "'Zacht maar stevig' = de gezochte combinatie. Levensduur 2-3 maanden = vervangritme."
+    }
+  },
+  {
+    "post_id": "ist6zy",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "50.000 voet verkeerde kabel getrokken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voet als maat."
+    }
+  },
+  {
+    "post_id": "r3ci8d",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Huwelijksreis naar Biltmore Estate.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "1fkim8c",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Elektricien heeft 3 paar Red Wings in 3 jaar gehad; oncomfortabel en pijnlijke voeten; zoekt echt comfortabele zolen/boots, budget $150-250.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "elektricien",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Red Wing",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Oncomfortabel, voeten doen pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Keen",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Lichter en comfortabeler, voelt als sneaker.",
+          "source_id": "lnvsz4v"
+        },
+        {
+          "solution": "voet-/kuitmobiliteitsoefeningen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Tegenadvies.",
+          "source_id": "lnvxqdi"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing",
+        "Thorogood",
+        "Wolverine",
+        "Carhartt",
+        "Keen",
+        "Danner"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150-250"
+      ],
+      "quotes": [
+        {
+          "text": "I need really good comfy insoles and comfort is what I’m looking for",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik heb echt goede, comfortabele inlegzolen nodig; comfort is wat ik zoek."
+        },
+        {
+          "text": "Idc if they only last 1 year",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Het maakt me niet uit als ze maar een jaar meegaan."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vakmensen kiezen comfort boven levensduur bij boots; zool als comfort-upgrade in dure boots."
+    }
+  },
+  {
+    "post_id": "5221h3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Startende leraar vraagt naar schoenen; reacties: Danskos/Sanitas, Clarks, sneakers; hakjes gaven pijnlijke voeten in de eerste week.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Danskos/Sanita",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Go-to voor lesgeven.",
+          "source_id": "d7gtla2"
+        },
+        {
+          "solution": "korte hakken",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Pijnlijke voeten na 3 dagen.",
+          "source_id": "d7gslwy"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Sanita",
+        "Clarks",
+        "Converse",
+        "Kickers",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wore my very short heels the three first days but got sore feet so I switched to Converses",
+          "source_id": "d7gslwy",
+          "kind": "fails",
+          "nl_meaning": "Ik droeg de eerste drie dagen mijn heel lage hakjes, maar kreeg pijnlijke voeten en stapte over op Converse."
+        },
+        {
+          "text": "I switch between a pair of Danskos and some Sketchers walking shoes with memory foam.",
+          "source_id": "d7gv26g",
+          "kind": "works",
+          "nl_meaning": "Ik wissel tussen Danskos en Skechers-wandelschoenen met memory foam."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Leraren: eerste schoolweek = koopmoment. Afwisselen weer genoemd."
+    }
+  },
+  {
+    "post_id": "p38u52",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe leraar (9+ uur staan per dag) zwoer bij Vans maar nu doen voeten pijn; tips: Dr. Scholl's-kiosk-inserts ($50), Allbirds, anti-vermoeidheidsmat.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's-kiosk-inserts",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Zo de moeite waard, ook tijdens zwangerschap.",
+          "source_id": "h8pc5d2"
+        },
+        {
+          "solution": "Allbirds",
+          "category": "shoes",
+          "brand_or_product": "Allbirds",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Het extra geld waard na 10 jaar lesgeven.",
+          "source_id": "h8pc956"
+        },
+        {
+          "solution": "anti-vermoeidheidsmat",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Grote hulp.",
+          "source_id": "h8pc0uo"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans",
+        "Dr. Scholl's",
+        "Allbirds",
+        "Clarks",
+        "Skechers",
+        "Tieks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$50"
+      ],
+      "quotes": [
+        {
+          "text": "The $50- Dr. Sholes inserts (with the machine that tests your arch and where you carry your weight on your feet) were so worth it when I was pregnant and on my feet all day long.",
+          "source_id": "h8pc5d2",
+          "kind": "works",
+          "nl_meaning": "De Dr. Scholl's-inserts van $50 (met de machine die je boog en gewichtsverdeling meet) waren het zo waard toen ik zwanger was en de hele dag op mijn voeten stond."
+        },
+        {
+          "text": "I've been teaching for over 10 years and have gone through at least as many pairs of shoes.",
+          "source_id": "h8pc956",
+          "kind": "fails",
+          "nl_meaning": "Ik geef al meer dan 10 jaar les en heb minstens zoveel paar schoenen versleten."
+        },
+        {
+          "text": "They had a teacher and nurse discount last year",
+          "source_id": "h8ppjxr",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ze hadden vorig jaar korting voor leraren en verpleegkundigen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Meting' als vertrouwensbouwer ($50 kiosk). Beroepskorting (leraar/verpleegkundige) als promo-idee."
+    }
+  }
+]

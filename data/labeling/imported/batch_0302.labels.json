@@ -1,0 +1,243 @@
+[
+  {
+    "post_id": "3lku3u",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Leraar (4e jaar) heeft plots 'killing' voet- en beenpijn; edit: na een week Danskos 'my life will never be the same'.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Danskos",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen voet-/beenpijn meer na een week.",
+          "source_id": "post"
+        },
+        {
+          "solution": "niet-geleidende fabrieksschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gemaakt voor 12 uur op beton.",
+          "source_id": "cv7bjlp"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Clarks",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "This is my fourth year and I've never had a problem before, but for some reason this year my feet/legs are absolutely killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Dit is mijn vierde jaar en ik had nooit problemen, maar om een of andere reden doen mijn voeten en benen dit jaar vreselijk pijn."
+        },
+        {
+          "text": "Bought Danskos one week ago. My life will never be the same. No more foot/leg pain and SO comfortable!",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Een week geleden Danskos gekocht. Mijn leven wordt nooit meer hetzelfde. Geen voet- of beenpijn meer en ZO comfortabel!"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verhaalvorm: jaren geen probleem, dan plots pijn, één verandering. Leraren als doelgroep (hoek 4)."
+    }
+  },
+  {
+    "post_id": "o9vp0p",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe postbode (75 dagen) loopt 15-20 mijl per dag; voeten doen elke dag 'so bad' pijn in Rocky-boots. Reacties: Dr. Scholl's elke 6 weken vervangen, Superfeet, Darn Tough.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "postbode",
+      "situations": [
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": "75 dagen",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's-insert, elke 6 weken vervangen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geheim wapen.",
+          "source_id": "h3do7g9"
+        },
+        {
+          "solution": "Superfeet + Darn Tough-sokken",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bevalt goed; mijd Dr. Scholl's.",
+          "source_id": "h3e2dcv"
+        }
+      ],
+      "brands_mentioned": [
+        "Rocky",
+        "Carhartt",
+        "Dr. Scholl's",
+        "Darn Tough",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m not a bitch. Trust me. But my feet hurt so bad every day after work walking 15-20 miles.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben geen watje, geloof me. Maar mijn voeten doen elke dag na het werk zo'n pijn na 25-30 km lopen."
+        },
+        {
+          "text": "I use a Dr. Scholl's insert which I replace every 6 weeks.",
+          "source_id": "h3do7g9",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik gebruik een Dr. Scholl's-insert die ik elke 6 weken vervang."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Ik ben geen watje' = schaamtehaakje (vgl. 'such a baby'). Vervangritme 6 weken bij zware lopers = abonnement."
+    }
+  },
+  {
+    "post_id": "184nc4y",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardloper met Dr. Scholl's-zolen ($13) in stabiliteitsschoenen krijgt in winkels te horen dat dat niet moet; discussie over over-correctie en of stabiliteitsschoenen zin hebben.",
+      "regions": [
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's running in stabiliteitsschoen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen klachten sinds scheenbeenvliesontsteking.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$13"
+      ],
+      "quotes": [
+        {
+          "text": "Insoles are meant to add stability to a neutral platform. They provide stability where the show does not. By putting them in a stability shoe, you over cushion or over post an area of the foot.",
+          "source_id": "kawcqmx",
+          "kind": "objection",
+          "nl_meaning": "Inlegzolen zijn bedoeld om stabiliteit toe te voegen aan een neutrale schoen. In een stabiliteitsschoen geef je een deel van de voet te veel demping of correctie."
+        },
+        {
+          "text": "Maybe it's just me, but I wouldn't do anything a random salesperson in a running store told me to do.",
+          "source_id": "kawg5ac",
+          "kind": "objection",
+          "nl_meaning": "Misschien ligt het aan mij, maar ik zou niets doen wat een willekeurige verkoper in een hardloopwinkel zegt."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Educatie: zool hoort in neutrale schoen; vermeld 'niet combineren met stabiliteitsschoen'. Wantrouwen tegen verkopers."
+    }
+  },
+  {
+    "post_id": "87ps6e",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Welke schoenen neem je mee op reis?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Reisadvies."
+    }
+  }
+]

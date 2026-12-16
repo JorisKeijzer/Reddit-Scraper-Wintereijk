@@ -1,0 +1,231 @@
+[
+  {
+    "post_id": "8c8r9r",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Na een parkdag van 14 uur voelen de voorvoeten 'raw'; tips: Crocs (ook zwanger), Skechers memory foam, nagels knippen, moleskin.",
+      "regions": [
+        "forefoot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "5 dagen, 5 maanden zwanger.",
+          "source_id": "dxe6bsn"
+        },
+        {
+          "solution": "Converse",
+          "category": "shoes",
+          "brand_or_product": "Converse",
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Verscheuren voeten in het park.",
+          "source_id": "dxe1c0b"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Crocs",
+        "Converse",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the soles, particularly the front pads, of my feet feel so raw once i get my shoes and socks off it is paaainful to walk again.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voetzolen, vooral de voorvoet, voelen zo rauw als ik schoenen en sokken uitdoe dat weer lopen pijn doet."
+        },
+        {
+          "text": "As much as I love my Converse for every day wear and work, they are pretty awful Disneyland walking shoes and tear up my feet.",
+          "source_id": "dxe1c0b",
+          "kind": "fails",
+          "nl_meaning": "Hoe dol ik ook ben op mijn Converse voor elke dag en werk, het zijn vreselijke Disneyland-schoenen die mijn voeten kapotmaken."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Klein signaal: voorvoetpijn; Converse als 'werk'-schoen faalt bij lange dagen."
+    }
+  },
+  {
+    "post_id": "1bbiach",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Cold feet' voor de bruiloft.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "4clcsn",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Op maat gemaakte trouwschoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bruiloft."
+    }
+  },
+  {
+    "post_id": "1g794he",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met RA: blootsvoets op harde vloer voelt alsof er geen vlees onder de voet zit, 'alleen bot'; anderen herkennen het; demping nodig (metatarsalgie).",
+      "regions": [
+        "forefoot",
+        "whole_foot"
+      ],
+      "conditions": [
+        "rheumatoid arthritis",
+        "metatarsalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking",
+        "aging"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "schoenen met veel demping",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies bij metatarsalgie.",
+          "source_id": "lsse07i"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "If I am not wearing shoes and am on a non-carpeted floor my feet feel like there is no flesh.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Als ik geen schoenen draag op een vloer zonder tapijt, voelen mijn voeten alsof er geen vlees aan zit."
+        },
+        {
+          "text": "I have very thin feet and no padding. I think it’s just a matter of physiological  changes as I’ve aged.",
+          "source_id": "lsp0ufx",
+          "kind": "pain",
+          "nl_meaning": "Ik heb heel dunne voeten zonder vulling. Ik denk dat het gewoon lichamelijke veranderingen door het ouder worden zijn."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Ouder wordende voeten verliezen vetkussen: 'lopen op bot' = sterk beeld voor 50+-hoek. Medisch voorzichtig."
+    }
+  },
+  {
+    "post_id": "1apt5cc",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voetkrampen bij fibromyalgie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medisch, spasmen."
+    }
+  }
+]
