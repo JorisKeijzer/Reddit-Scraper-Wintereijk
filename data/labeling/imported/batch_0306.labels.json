@@ -1,0 +1,237 @@
+[
+  {
+    "post_id": "66ld58",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Reactie op blaasbehandeling.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "oitzg5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met EDS en zeer hoge bogen en wreef vindt moeilijk schoenen; geliefde Ultraboost X uit productie; custom misschien niet vergoed.",
+      "regions": [
+        "arch",
+        "top_of_foot"
+      ],
+      "conditions": [
+        "ehlers_danlos",
+        "high_arches"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "custom orthesen in elke schoen met uitneembaar voetbed",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Dan past elke schoen.",
+          "source_id": "h4y92mm"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I might try to get custom but insurance sucks and might not pay.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik probeer misschien custom, maar de verzekering is waardeloos en betaalt mogelijk niet."
+        },
+        {
+          "text": "I have hated shoe shopping my entire life.",
+          "source_id": "h4xzaio",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik heb mijn hele leven een hekel gehad aan schoenen kopen."
+        },
+        {
+          "text": "Then you can just get any shoe with a removable footbed (sneaker, boot, anything) and switch it out with your orthotics.",
+          "source_id": "h4y92mm",
+          "kind": "works",
+          "nl_meaning": "Dan kun je elke schoen met een uitneembaar voetbed nemen (sneaker, boot, wat dan ook) en die vervangen door je orthesen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Elke schoen met uitneembaar voetbed' = kern hoek 6. Hoge bogen voelen zich vergeten; verzekering vergoedt custom niet."
+    }
+  },
+  {
+    "post_id": "152bx2h",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met EDS heeft sinds 2 maanden hielpijn bij staan en lopen door inzakkende bogen; dure PT-zolen helpen niet; kan niet langer dan 20 minuten staan; somber.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "ehlers_danlos",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": "2 maanden",
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "dure aanbevolen inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpen helemaal niet.",
+          "source_id": "post"
+        },
+        {
+          "solution": "kinesiotape",
+          "category": "taping",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt nauwelijks.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt een beetje.",
+          "source_id": "post"
+        },
+        {
+          "solution": "voetversterkende oefeningen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "jsd6jv6"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Hoka",
+        "Nike",
+        "On"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "recommended a specific, expensive type of insoles- they dont help at all.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Raadde een specifiek, duur type inlegzolen aan, maar die helpen helemaal niet."
+        },
+        {
+          "text": "im really depressed because i feel like i cant do anything that requires standing or walking for more than 20 minutes without hot, numbing, pulsating pain.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik ben echt somber, want ik heb het gevoel dat ik niets kan dat langer dan 20 minuten staan of lopen vraagt zonder hete, verdovende, kloppende pijn."
+        },
+        {
+          "text": "I'm not wild about OnClouds and think they are super hard",
+          "source_id": "jsdp9ht",
+          "kind": "fails",
+          "nl_meaning": "Ik ben niet weg van On Clouds; ik vind ze superhard."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Dure zolen die falen = bezwaar; medische doelgroep. Alleen achtergrond."
+    }
+  },
+  {
+    "post_id": "1qjfi2a",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Tenen stoten tegen schoen bij EDS.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Pasvorm, medisch."
+    }
+  }
+]

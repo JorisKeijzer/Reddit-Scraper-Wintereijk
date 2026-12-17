@@ -1,0 +1,234 @@
+[
+  {
+    "post_id": "4fl8e4",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vivobarefoot bij platvoeten?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Barefoot-pasvorm."
+    }
+  },
+  {
+    "post_id": "50hh5i",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "BIFL-schoenen voor stad en reizen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag zonder pijn."
+    }
+  },
+  {
+    "post_id": "1gsa1zw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Man met extreem platte voeten en overpronatie zoekt binnenpantoffel met veel boogsteun; custom orthesen nu niet betaalbaar.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Haflinger met kurkzool",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Lelijk maar geweldig voor voeten.",
+          "source_id": "lxd1qq7"
+        },
+        {
+          "solution": "Birkenstock Arizona soft bed als huisschoen",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Al 10 jaar.",
+          "source_id": "lxcpbmn"
+        },
+        {
+          "solution": "Crocs binnen",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gaan lang mee.",
+          "source_id": "lxcz5gr"
+        }
+      ],
+      "brands_mentioned": [
+        "Haflinger",
+        "Birkenstock",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I can't really afford custom orthotics right now so I'm looking for a solid long term hold over",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik kan nu geen custom orthesen betalen, dus ik zoek een degelijke langetermijnoplossing voor tussendoor."
+        },
+        {
+          "text": "my feet are a literally flat as a board, we're talking suction cups on the pool deck.",
+          "source_id": "lxcqkcd",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zijn letterlijk zo plat als een plank, echt zuignappen op de rand van het zwembad."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Thuis/binnen-steun is een terugkerende behoefte (vgl. fibro, fasciitis). Productidee: steunende zool voor pantoffels."
+    }
+  },
+  {
+    "post_id": "1lwhda3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vuilnisman (veel lopen, rennen, tillen, in en uit de truck) met zeer platte voeten en orthesen vraagt naar zooltypes voor werkboots.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "vuilnisman",
+      "situations": [
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "wedge-zool",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Platte zool comfortabeler; hak deed pijn.",
+          "source_id": "n2e5ocy"
+        }
+      ],
+      "brands_mentioned": [
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve owned both and like the flat soles better. I bought the wedge heel thinking it would help me climb up equipment better, but it didn’t seem to help. They also hurt my feet, unlike the flat sole",
+          "source_id": "n2e5ocy",
+          "kind": "fails",
+          "nl_meaning": "Ik heb beide gehad en vind platte zolen beter. Ik kocht de hak om beter op machines te klimmen, maar dat hielp niet. Ze deden ook pijn aan mijn voeten, in tegenstelling tot de platte zool."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Klein signaal: nieuwe beroepsgroep (vuilnisophaal) met orthesen in werkboots."
+    }
+  },
+  {
+    "post_id": "7e9ao1",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bloeddruk meten met voeten op de vloer.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  }
+]

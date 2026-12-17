@@ -1,0 +1,461 @@
+[
+  {
+    "post_id": "1ds8hj2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Verpleegkundige (12-uursdiensten) in Clove-schoenen kan nauwelijks lopen na thuiskomst of de volgende dag; twijfelt over inlegzolen; 'desperate'.",
+      "regions": [
+        "heel",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Clove-schoenen",
+          "category": "shoes",
+          "brand_or_product": "Clove",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Kan nauwelijks lopen na de dienst.",
+          "source_id": "post"
+        },
+        {
+          "solution": "On Cloudmonster",
+          "category": "shoes",
+          "brand_or_product": "On",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hele afdeling zweert erbij.",
+          "source_id": "lb0rynl"
+        },
+        {
+          "solution": "schoenen halverwege wisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Andere delen van de voet, verse demping.",
+          "source_id": "lb12qrf"
+        },
+        {
+          "solution": "roulerende therapieën incl. 'verse' schoenen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Bij chronische fasciitis.",
+          "source_id": "lb1bgx8"
+        }
+      ],
+      "brands_mentioned": [
+        "Clove",
+        "On",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have Clove shoes and I can barely walk when I get home or next day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb Clove-schoenen en kan nauwelijks lopen als ik thuiskom of de volgende dag."
+        },
+        {
+          "text": "I thought about trying insoles but idk.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik dacht erover inlegzolen te proberen, maar ik weet het niet."
+        },
+        {
+          "text": "switching shoes mid-shift to use different parts of your feet and get fresh cushioning",
+          "source_id": "lb12qrf",
+          "kind": "works",
+          "nl_meaning": "Halverwege de dienst van schoen wisselen, zodat je andere delen van je voet gebruikt en verse demping krijgt."
+        },
+        {
+          "text": "Did this at a new balance store and they were some of the worst shoes I’ve ever bought.",
+          "source_id": "lb1yfcz",
+          "kind": "fails",
+          "nl_meaning": "Dat deed ik bij een New Balance-winkel, en het waren een van de slechtste schoenen die ik ooit kocht."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Twijfel 'zolen, ik weet het niet' = moment om te overtuigen. Clove faalt opnieuw (hype-merk). 'Verse demping' = rouleren."
+    }
+  },
+  {
+    "post_id": "usnbkg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Verpleegkundige haat het om elke paar maanden schoenen te kopen maar vindt het het waard; reacties: Crocs, Hoka met custom orthesen, Brooks Ghost.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive",
+        "squeaky"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voeten doen nooit pijn; piepen wel.",
+          "source_id": "i94l066"
+        },
+        {
+          "solution": "Hoka Bondi + custom orthesen",
+          "category": "custom_orthotic",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Als op kussens.",
+          "source_id": "i94zb74"
+        },
+        {
+          "solution": "van Clove naar Brooks Ghost",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voeten, benen en rug blij.",
+          "source_id": "i94oj6z"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Crocs",
+        "Hoka",
+        "Brooks",
+        "Clove",
+        "Nike",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I loathe buying shoes every few months because I hate spending the money but I definitely believe it's worth it",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik haat het om om de paar maanden schoenen te kopen omdat ik het geld niet wil uitgeven, maar ik vind het zeker de moeite waard."
+        },
+        {
+          "text": "Bonus points if the store has a good return policy",
+          "source_id": "i94jflr",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bonuspunten als de winkel een goed retourbeleid heeft."
+        },
+        {
+          "text": "Went from Cloves to Brooks Ghost 13 and my feet/ legs/ back couldn’t be happier",
+          "source_id": "i94oj6z",
+          "kind": "works",
+          "nl_meaning": "Van Clove naar Brooks Ghost 13 en mijn voeten, benen en rug zijn nog nooit zo blij geweest."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kostenhoek: elke paar maanden schoenen vs. zool vervangen. Retourbeleid als koopreden."
+    }
+  },
+  {
+    "post_id": "18qj9sk",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Back on my feet' na moeilijke periode.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "13cc137",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe dierenartsassistent staat veel en mag geen boots bij scrubs; reacties: Hoka, Crocs-werkklompen, barefoot, Clove (makkelijk schoon).",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "dierenartsassistent",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duur maar 'IN LOVE'.",
+          "source_id": "jjfgzfa"
+        },
+        {
+          "solution": "Crocs-werkklompen",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Comfortabel, helpen bogen, makkelijk afspoelen.",
+          "source_id": "jjfhcv7"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Crocs",
+        "Clove"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "i’m getting into the industry and i’m spending a lot of time on my feet",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik begin in de sector en sta veel op mijn voeten."
+        },
+        {
+          "text": "Expensive, but I recently switched to Hokas and I am IN LOVE",
+          "source_id": "jjfgzfa",
+          "kind": "works",
+          "nl_meaning": "Duur, maar ik ben net overgestapt op Hoka en ik ben VERLIEFD."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe beroepsgroep (dierenzorg); hygiëne/afwasbaar is een eis: relevant voor koper (frisheid)."
+    }
+  },
+  {
+    "post_id": "1egigcw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bediening: hoe houden je voeten en tenen het vol? Antwoorden: eelt, ruwe voetzolen, knieën; advies: zolen vervangen als werkschoenen slijten.",
+      "regions": [
+        "skin",
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "nieuwe schoenen en inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Plan bij tweede baan.",
+          "source_id": "lfsci88"
+        },
+        {
+          "solution": "inlegzolen kopen als werkschoenen slijten",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "lfsd0j9"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Bottom of my feet’s are so rough. 😞 About to start a second job too so I’m thinking it’s time for a couple new pairs of shoes and some new inserts.",
+          "source_id": "lfsci88",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn voetzolen zijn zo ruw. Ik begin ook aan een tweede baan, dus ik denk dat het tijd is voor een paar nieuwe schoenen en nieuwe inserts."
+        },
+        {
+          "text": "make sure you buy insoles when your work shoes start to wear",
+          "source_id": "lfsd0j9",
+          "kind": "buying_trigger",
+          "nl_meaning": "Koop inlegzolen zodra je werkschoenen beginnen te slijten."
+        },
+        {
+          "text": "My feet are fine, toes are fine, it’s my knees that suffer.",
+          "source_id": "lft3p8g",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten en tenen zijn prima, het zijn mijn knieën die lijden."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Tweede baan = koopmoment. 'Zool vervangen als werkschoen slijt' = vervangritme in hun eigen woorden."
+    }
+  },
+  {
+    "post_id": "2y7hws",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender na een dienst van 12 uur: voeten en benen 'horrendously painful'; tips: Keen, Shoes for Crews + Dr. Scholl's, Dansko.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Shoes for Crews canvas + Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gebruikt.",
+          "source_id": "cp6z39a"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na een jaar bijna nieuw; eerdere schoenen na 3 maanden kapot.",
+          "source_id": "cp721w6"
+        }
+      ],
+      "brands_mentioned": [
+        "Keen",
+        "Shoes for Crews",
+        "Dr. Scholl's",
+        "Mozo",
+        "Dansko",
+        "Dr. Martens",
+        "Ecco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've just finished a 12 hour shift and my feet and legs feel horrendously painful.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb net een dienst van 12 uur gedraaid en mijn voeten en benen doen verschrikkelijk pijn."
+        },
+        {
+          "text": "No matter what I bought before, they always fell apart on me within 3 months or so.",
+          "source_id": "cp721w6",
+          "kind": "fails",
+          "nl_meaning": "Wat ik ook kocht, het viel altijd binnen een maand of drie uit elkaar."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Duurzaamheid: 'binnen 3 maanden kapot' bevestigt vervangritme."
+    }
+  }
+]

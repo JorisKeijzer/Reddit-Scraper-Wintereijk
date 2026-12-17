@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 16 december 2026, op basis van 1.105 gelabelde threads, waarvan 698 relevant, en 1.502 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 17 december 2026, op basis van 1.135 gelabelde threads, waarvan 714 relevant, en 1.543 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+- **Kop uit de bouw (17 december):** *"Never skimp on things that seperate you from ground. Tires, shoes and bed."* Over veiligheid tegenover comfort: *"My boots do a good job at keeping my feet safe but that bulkiness comes with a price: comfort."*
 - **Duurzaamheid letterlijk (14 december, bouwvakker):** *"Some things help for a while, but most seem to flatten out or stop making a difference."* en *"what actually helped long term, and what was a total waste of money?"*
 *Staand werk komt voor in 138 relevante threads, werk met veel lopen in 73 en magazijn of fabriek in 49.*
 - **Kopideeën:** "Waarom je voeten na 8 uur op beton meer pijn doen dan na 20 km wandelen" en "De magazijnmedewerker die 40.000 stappen per dag zet, en waarom zachte zolen hem niet hielpen".
@@ -88,6 +89,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Nog meer bewijs voor rouleren (13 december):** *"One thing that really helps me is to switch shoes partway through the day."* (768 upvotes, Disneyland), *"this will make two pairs of shoes last as long as three"* (bartender) en *"Your shoes literally need time to decompress and relax."*
 - **Opgegeven op schoenen (15 december, kok):** *"I gave up on finding a good pair. It doesn't matter how much I spend on them, they still fall apart within a year. Or they don't have good arch support, and if they do it costs $120 bucks."* Verplichte merkschoenen vervallen ook: *"shoes that used to last me 18mos are falling apart in 6mos now"* (Shoes for Crews, 187 upvotes).
 - **Let op de dikte:** *"the insoles make them even tighter."* (Amazon). Geef een dun profiel en maatadvies voor veiligheidsschoenen.
+- **Elke schoen met uitneembaar voetbed (17 december):** *"Then you can just get any shoe with a removable footbed (sneaker, boot, anything) and switch it out with your orthotics."* Een barista: *"I wear Nike court vision lows and I added some “work” inserts. I don’t have any issues"*. In de bediening: *"make sure you buy insoles when your work shoes start to wear"*.
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

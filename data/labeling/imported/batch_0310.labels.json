@@ -1,0 +1,394 @@
+[
+  {
+    "post_id": "18g1vfm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender in nieuwe baan met wit uniform mag geen werkboots; draagt Banana Republic-schoenen en voeten 'killing me'; tip: verpleegschoenen, inlegzolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "nette Banana Republic-schoenen",
+          "category": "shoes",
+          "brand_or_product": "Banana Republic",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Voeten doen vreselijk pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Kort advies.",
+          "source_id": "kcxtiew"
+        }
+      ],
+      "brands_mentioned": [
+        "Banana Republic"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m stuck wearing some garbage banana republic shoes and my feet are killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik zit vast aan waardeloze Banana Republic-schoenen en mijn voeten doen vreselijk pijn."
+        },
+        {
+          "text": "Get insoles.",
+          "source_id": "kcxtiew",
+          "kind": "buying_trigger",
+          "nl_meaning": "Neem inlegzolen."
+        },
+        {
+          "text": "That's the worst color for shoes.",
+          "source_id": "kcxpntk",
+          "kind": "objection",
+          "nl_meaning": "Dat is de slechtste kleur voor schoenen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode (wit, leer) = hoek 4: de zool doet het werk in de verplichte schoen."
+    }
+  },
+  {
+    "post_id": "1fsem2h",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Rubberen voetjes onder snijplank.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "1mdivw4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Barista heeft al veel schoenen geprobeerd (Skechers antislip e.a.) en nooit een paar gevonden waarvan haar voeten geen pijn doen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "barista",
+      "situations": [
+        "standing_work",
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers antislip",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Voeten doen nog steeds pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Nike + 'work'-inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Geen problemen.",
+          "source_id": "n61zrnt"
+        },
+        {
+          "solution": "antislip-Docs met Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "n62c5ep"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Crocs",
+        "Cole Haan",
+        "Dr. Martens",
+        "Nike",
+        "Dr. Scholl's",
+        "Shoes for Crews"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve worn so many different shoes to work and it feels like i’ve never found any pairs that actually make my feet *not hurt*",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb zoveel verschillende schoenen naar mijn werk gedragen en het voelt alsof ik nooit een paar heb gevonden waarvan mijn voeten echt geen pijn doen."
+        },
+        {
+          "text": "I'm currently wearing the Crocs and I can't afford to buy a new pair of shoes.",
+          "source_id": "n61zyt3",
+          "kind": "objection",
+          "nl_meaning": "Ik draag nu Crocs en kan geen nieuwe schoenen betalen."
+        },
+        {
+          "text": "I wear Nike court vision lows and I added some “work” inserts. I don’t have any issues",
+          "source_id": "n61zrnt",
+          "kind": "works",
+          "nl_meaning": "Ik draag Nike Court Vision Lows met 'work'-inserts erin. Ik heb geen problemen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer 'goedkope/gewone schoen + zool' (hoek 6) en 'geen geld voor nieuwe schoenen'."
+    }
+  },
+  {
+    "post_id": "s3h2ea",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bouwvakker krijgt bij twee merken boots (Carhartt, Georgia) samengeperste tenen; vermoedt de dikke wedge-hak; reacties: breedte is het probleem.",
+      "regions": [
+        "toes",
+        "forefoot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Georgia boots",
+          "category": "shoes",
+          "brand_or_product": "Georgia",
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Comfortabel maar bleef niet zo.",
+          "source_id": "hskvvvk"
+        },
+        {
+          "solution": "Ariat wide (EE)",
+          "category": "shoes",
+          "brand_or_product": "Ariat",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "7-8 jaar comfortabel.",
+          "source_id": "hskt3dy"
+        }
+      ],
+      "brands_mentioned": [
+        "Carhartt",
+        "Georgia",
+        "Danner",
+        "Thorogood",
+        "Ariat",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Georgia seemed comfy but did not stay that way",
+          "source_id": "hskvvvk",
+          "kind": "fails",
+          "nl_meaning": "Georgia leek comfortabel, maar bleef dat niet."
+        },
+        {
+          "text": "doesn't really amount to shit if they're the same width.",
+          "source_id": "hslg6n5",
+          "kind": "objection",
+          "nl_meaning": "Dat maakt geen fluit uit als ze dezelfde breedte hebben."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Comfortabel maar bleef niet zo' = duurzaamheidsgat. Pasvorm/breedte eerst."
+    }
+  },
+  {
+    "post_id": "ovnuu1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bouwvakker: boots beschermen maar zijn bulky en oncomfortabel; vraagt of voetpijn overgaat. Reacties: betere boots, inserts, custom zolen 'best investment ever'.",
+      "regions": [
+        "whole_foot",
+        "ankle",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inserts + wisselen van schoen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Soms meerdere keren per dag.",
+          "source_id": "h7ai88q"
+        },
+        {
+          "solution": "custom zolen na voetscan",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Beste investering ooit.",
+          "source_id": "h7avwo6"
+        },
+        {
+          "solution": "compressiesleeves enkels + nieuwe inserts",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Hielp enorm.",
+          "source_id": "h7b6ork"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My boots do a good job at keeping my feet safe but that bulkiness comes with a price: comfort.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn boots beschermen mijn voeten goed, maar die lompheid heeft een prijs: comfort."
+        },
+        {
+          "text": "Never skimp on things that seperate you from ground. Tires, shoes and bed.",
+          "source_id": "h7as6yl",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bezuinig nooit op wat je van de grond scheidt: banden, schoenen en je bed."
+        },
+        {
+          "text": "You need better boots.  One of those things you don’t realize how bad your old boots are until you are wearing some better ones.",
+          "source_id": "h7ax2ta",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je hebt betere boots nodig. Je beseft pas hoe slecht je oude waren als je betere draagt."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Bezuinig nooit op wat je van de grond scheidt: banden, schoenen en bed' = sterke kop/argument. Veiligheid vs. comfort."
+    }
+  },
+  {
+    "post_id": "3xgzwx",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardloop- en marstraining na basisopleiding.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Training."
+    }
+  }
+]

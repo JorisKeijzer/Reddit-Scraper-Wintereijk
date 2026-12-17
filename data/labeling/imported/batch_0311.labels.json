@@ -1,0 +1,221 @@
+[
+  {
+    "post_id": "8okgl1",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Eenheid 'drags their feet' met ontslag.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "3brz54",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Hardloper met textbook fasciitis kreeg injectie en nachtspalk; draagt 'custom' Dr. Scholl's-inserts maar heeft nog pijn.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "steroïde-injectie + nachtspalk",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Tijdelijk.",
+          "source_id": "post"
+        },
+        {
+          "solution": "injecties herhaald",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Alleen tijdelijke verlichting.",
+          "source_id": "csp8jpy"
+        },
+        {
+          "solution": "upgrade naar Asics",
+          "category": "shoes",
+          "brand_or_product": "Asics",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Ging weg.",
+          "source_id": "csp4nel"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Asics",
+        "Adidas",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "After two rounds of shots with only temporary relief each time, I saw a new doc and he said the shots are only a temporary fix",
+          "source_id": "csp8jpy",
+          "kind": "fails",
+          "nl_meaning": "Na twee rondes injecties met telkens alleen tijdelijke verlichting zei een nieuwe arts dat injecties maar een tijdelijke oplossing zijn."
+        },
+        {
+          "text": "Mine went away after upgrading my shoes to Asics. Before that I was using old adidas and nike shoes.",
+          "source_id": "csp4nel",
+          "kind": "works",
+          "nl_meaning": "Het mijne ging weg na een upgrade naar Asics. Daarvoor liep ik op oude Adidas en Nikes."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Oude, versleten schoenen als oorzaak; injecties tijdelijk."
+    }
+  },
+  {
+    "post_id": "ckqg13",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Betaalbare hardloopschoenen met boogsteun.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sportschoenkeuze."
+    }
+  },
+  {
+    "post_id": "xqygb7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Ervaren wandelaar krijgt na enkele uren pijn over de hele voetzool (tenen tot hiel); schoenen, boots en zolen geprobeerd zonder succes; max 10 mijl.",
+      "regions": [
+        "whole_foot",
+        "forefoot",
+        "arch",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking"
+      ],
+      "duration": null,
+      "previous_fixes": [
+        "shoes",
+        "boots",
+        "insoles"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "andere schoenen/boots/inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Tevergeefs.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Merrell",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Anytime I am on my feet for several hours at a time (hiking or other activities) the bottom of my feet begin to hurt badly.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Telkens als ik een paar uur op mijn voeten sta (wandelen of iets anders) gaan mijn voetzolen flink pijn doen."
+        },
+        {
+          "text": "I've tried different shoes, boots, insoles, etc. to no avail.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb verschillende schoenen, boots, inlegzolen enzovoort geprobeerd, zonder resultaat."
+        },
+        {
+          "text": "once i add an overnight pack my feet will start aching unbearably and feel bruised after around 8-10 miles.",
+          "source_id": "irxwdk2",
+          "kind": "pain",
+          "nl_meaning": "Zodra ik een rugzak voor overnachting draag, gaan mijn voeten na 13-16 km ondraaglijk pijn doen en voelen ze gekneusd."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Alles geprobeerd' = bezwaar; gewicht (rugzak) verhoogt belasting."
+    }
+  }
+]
