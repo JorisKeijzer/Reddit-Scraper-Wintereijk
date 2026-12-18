@@ -1,0 +1,177 @@
+[
+  {
+    "post_id": "42bavx",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Trouwjurk, oorbellen, schoenadvies.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Mode zonder pijn."
+    }
+  },
+  {
+    "post_id": "yzpx39",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bruid met fasciitis plantaris vindt geen mooie trouwschoenen; draagt dagelijks 'oma-schoenen' en schaamt zich daarvoor.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Naturalizer satijnen ballerina's",
+          "category": "shoes",
+          "brand_or_product": "Naturalizer",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Comfortabel, geen pijn aan einde van de dag.",
+          "source_id": "ix1jf70"
+        },
+        {
+          "solution": "Vionic",
+          "category": "shoes",
+          "brand_or_product": "Vionic",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Moeder met PF vindt ze fijn.",
+          "source_id": "ix1i083"
+        },
+        {
+          "solution": "extra steun met inlegzool",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Suggestie.",
+          "source_id": "ix1lc2p"
+        }
+      ],
+      "brands_mentioned": [
+        "Vionic",
+        "Naturalizer"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wear the grandma shoes most days without complaint, but I don’t want people staring at my feet",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik draag meestal zonder klagen de oma-schoenen, maar ik wil niet dat mensen naar mijn voeten staren."
+        },
+        {
+          "text": "My mom has begged me to wear heels for months but I would literally be limping within an hour.",
+          "source_id": "ix1lc2p",
+          "kind": "pain",
+          "nl_meaning": "Mijn moeder smeekt me al maanden hakken te dragen, maar ik zou binnen een uur letterlijk hinken."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Schaamte over 'oma-schoenen': onzichtbare zool in mooie schoen = belofte."
+    }
+  },
+  {
+    "post_id": "q81vw4",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Peuter loopt op tenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kinderontwikkeling."
+    }
+  },
+  {
+    "post_id": "nns0k9",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Diabetische neuropathie vs fasciitis.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Diabetische voet."
+    }
+  }
+]

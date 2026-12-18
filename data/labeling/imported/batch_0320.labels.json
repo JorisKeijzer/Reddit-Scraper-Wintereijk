@@ -1,0 +1,219 @@
+[
+  {
+    "post_id": "4gys4l",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Platvoeten en krachttraining.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sporttechniek."
+    }
+  },
+  {
+    "post_id": "1aut6v8",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Voting with their feet'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "85u46f",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Discussie over inlegzolen bij nette Goodyear-welted schoenen; een gebruiker draagt sinds 2011 dezelfde gelzool na fabriekswerk in zware stalen neuzen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's gelzool",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Sinds 2011 dezelfde.",
+          "source_id": "dw06iq0"
+        },
+        {
+          "solution": "inlegzool bij te grote schoen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pasvorm plus comfort.",
+          "source_id": "dw0jx9q"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Alden"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Steel-toe shoes are heavy and uncomfortable!",
+          "source_id": "dw06iq0",
+          "kind": "pain",
+          "nl_meaning": "Stalen-neus-schoenen zijn zwaar en oncomfortabel!"
+        },
+        {
+          "text": "I only use insoles when the shoes are a bit(or a lot) big on me. The added comfort is just a bonus.",
+          "source_id": "dw0jx9q",
+          "kind": "works",
+          "nl_meaning": "Ik gebruik alleen inlegzolen als de schoenen wat (of veel) te groot zijn. Het extra comfort is een bonus."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Terminologie: 'insert' vs 'insole' verwarring; nette-schoenliefhebbers wantrouwen inlegzolen."
+    }
+  },
+  {
+    "post_id": "xk2eff",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Hardloper met platvoeten had blessures met normale schoenen en inlegzolen; Altra Escalante 2.5 loste dat op, maar de smallere 3 geeft scheen- en enkelvermoeidheid.",
+      "regions": [
+        "arch",
+        "ankle",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Altra Escalante 2.5",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen blessures meer.",
+          "source_id": "post"
+        },
+        {
+          "solution": "normale hardloopschoenen met inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Veel blessures.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Altra Escalante 3",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Smaller, scheen- en enkelvermoeidheid.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I used to have tons of injuries from running with normal runners and insoles as I have flat feet.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik had vroeger talloze blessures door hardlopen op normale schoenen met inlegzolen, want ik heb platvoeten."
+        },
+        {
+          "text": "The 3s are much narrower than the previous versions. They’re horrible.",
+          "source_id": "ipbkhce",
+          "kind": "fails",
+          "nl_meaning": "De 3's zijn veel smaller dan de vorige versies. Ze zijn verschrikkelijk."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Model-updates breken vertrouwen; pasvorm (breedte) belangrijk."
+    }
+  }
+]

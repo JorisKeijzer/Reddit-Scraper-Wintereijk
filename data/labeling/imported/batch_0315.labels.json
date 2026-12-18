@@ -1,0 +1,219 @@
+[
+  {
+    "post_id": "1ik6cl6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met EDS overpronateert en verzwikt enkels; zoekt veilige schoenen; Aetrex-sandalen helpen, wil Aetrex-zolen proberen.",
+      "regions": [
+        "arch",
+        "ankle",
+        "toes"
+      ],
+      "conditions": [
+        "ehlers_danlos",
+        "overpronation"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Aetrex-sandalen",
+          "category": "shoes",
+          "brand_or_product": "Aetrex",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot succes tegen pijn door overpronatie.",
+          "source_id": "post"
+        },
+        {
+          "solution": "speciale schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "20 jaar lang alles geprobeerd, allemaal pijn.",
+          "source_id": "mbjvtfv"
+        },
+        {
+          "solution": "hoge veterboots (militair/politie)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Minder verzwikken.",
+          "source_id": "mbjyt9u"
+        }
+      ],
+      "brands_mentioned": [
+        "Aetrex",
+        "Birkenstock",
+        "Vans"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I went on a 20yr journey of trying every special shoe under the sun and every one of them brought pain.",
+          "source_id": "mbjvtfv",
+          "kind": "fails",
+          "nl_meaning": "Ik heb 20 jaar lang elke speciale schoen onder de zon geprobeerd en elke schoen gaf pijn."
+        },
+        {
+          "text": "I'm planning on getting aetrex insoles but would like to have more strategies",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik ben van plan Aetrex-zolen te kopen, maar wil graag meer strategieën."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'20 jaar alles geprobeerd' = sterk bezwaar/herkenning."
+    }
+  },
+  {
+    "post_id": "aeluck",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Nepfoto van voeten politicus.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "mxpzik",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Covid-afstand '6 feet'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "1o6v7up",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Wandelaar met fasciitis plantaris is gefrustreerd door tegenstrijdig advies (barefoot vs demping, stretchen); heeft al twee podotherapeuten en twee fysio's 'ontslagen'.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hiking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "fysiotherapie-oefeningen",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Voet zwol na een week pijnlijk op.",
+          "source_id": "njjayid"
+        },
+        {
+          "solution": "podotherapeuten en fysiotherapeuten",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Hielpen niet.",
+          "source_id": "njjawpk"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Like if you ask people how they deal with plantar fasciitis, they give wildly different responses.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Als je mensen vraagt hoe ze met fasciitis plantaris omgaan, krijg je enorm verschillende antwoorden."
+        },
+        {
+          "text": "I already fired two different podiatrists and two physical therapists for not helping",
+          "source_id": "njjawpk",
+          "kind": "fails",
+          "nl_meaning": "Ik heb al twee podotherapeuten en twee fysiotherapeuten ontslagen omdat ze niet hielpen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verwarring door tegenstrijdig advies: advertorial kan 'één simpele uitleg' bieden."
+    }
+  }
+]

@@ -1,0 +1,268 @@
+[
+  {
+    "post_id": "q1vgwl",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Persoon met EDS had heupklachten; met orthopedische inlegzolen ging de pijn 100% weg; zoekt oplossing voor sandalen in de zomer.",
+      "regions": [
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "ehlers_danlos",
+        "hip_pain"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthopedische inlegzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Heuppijn 100% weg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstocks",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Vormen zich naar de voet.",
+          "source_id": "hfh8hil"
+        },
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Schenen en voeten doen pijn.",
+          "source_id": "hfhat8w"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "as soon as I switched to my shoes with orthotic insoles, my pain went away, like 100%!",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Zodra ik overstapte op mijn schoenen met orthopedische zolen, was de pijn weg, echt 100%!"
+        },
+        {
+          "text": "I have no idea how I'll deal with this next summer lol so if anyone got any ideas how to work your orthotics into your sandals, let me know!",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Geen idee hoe ik dit volgende zomer ga doen, dus als iemand weet hoe je je orthesen in sandalen krijgt, laat het weten!"
+        },
+        {
+          "text": "See, my shins and feet are in horrible pain whenever I wear insoles. I wish they worked for me.",
+          "source_id": "hfhat8w",
+          "kind": "fails",
+          "nl_meaning": "Mijn schenen en voeten doen vreselijk pijn als ik inlegzolen draag. Ik wou dat ze bij mij werkten."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Zomer/sandalen = gat; inloopperiode benoemen. Geen heupclaims maken."
+    }
+  },
+  {
+    "post_id": "1q98tv8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met EDS zonder voetpijn merkt dat schoenen geen goede boogsteun hebben; vraagt of custom zolen helpen voor heupen, rug, nek.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "ehlers_danlos"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "custom inlegzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Absoluut de moeite waard.",
+          "source_id": "nytrlxc"
+        },
+        {
+          "solution": "Powerstep Pinnacle Plus Met",
+          "category": "otc_insole",
+          "brand_or_product": "Powerstep",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Werkt beter dan custom van podotherapeut.",
+          "source_id": "nytvft8"
+        },
+        {
+          "solution": "barefoot schoenen",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Bij de een geen verzwikking, bij de ander teenpijn.",
+          "source_id": "nythr4v"
+        }
+      ],
+      "brands_mentioned": [
+        "Powerstep"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have custom-made insoles from my podiatrist and these off-the-shelf insoles work better for me",
+          "source_id": "nytvft8",
+          "kind": "works",
+          "nl_meaning": "Ik heb custom zolen van mijn podotherapeut en deze kant-en-klare zolen werken beter voor mij."
+        },
+        {
+          "text": "I’ve noticed that all the shoes I buy don’t have good arch support.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik merk dat alle schoenen die ik koop geen goede boogsteun hebben."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kant-en-klaar kan beter werken dan custom: sterk tegen 'ik heb al custom'."
+    }
+  },
+  {
+    "post_id": "1nre7fg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Leraar met 2 jaar fasciitis plantaris heeft alles geprobeerd (fysio, cortison, massage, dry needling, custom orthesen); verbeterde in zomervakantie, pijn terug met 8-10k stappen op school; twijfelt tussen operatie en baanwissel.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "standing_work"
+      ],
+      "duration": "2 jaar",
+      "previous_fixes": [
+        "physio",
+        "cortisone",
+        "massage",
+        "chiro",
+        "dry needling",
+        "custom orthotics",
+        "heat/ice",
+        "stretching"
+      ],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "custom orthesen, fysio, injecties e.d.",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Gaat niet over.",
+          "source_id": "post"
+        },
+        {
+          "solution": "rust (zomervakantie)",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Merkbaar beter zonder staan.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstocks",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Na 2 jaar terug naar basis.",
+          "source_id": "ngdxynz"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I feel like I’ve tried everything: physical therapy, cortisone injections, massage, chiro, dry needling, custom orthotics",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb het gevoel dat ik alles heb geprobeerd: fysio, cortisone-injecties, massage, chiro, dry needling, custom orthesen."
+        },
+        {
+          "text": "I’m feeling stuck between surgery and making a major change in my work.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik zit vast tussen een operatie en een grote verandering in mijn werk."
+        },
+        {
+          "text": "I thought it was just sore feet and legs from standing all day.",
+          "source_id": "ngdxynz",
+          "kind": "pain",
+          "nl_meaning": "Ik dacht dat het gewoon pijnlijke voeten en benen waren van de hele dag staan."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Leraar overweegt baanwissel door voetpijn: hoge emotionele inzet; vakantie-verbetering bevestigt werkbelasting."
+    }
+  }
+]

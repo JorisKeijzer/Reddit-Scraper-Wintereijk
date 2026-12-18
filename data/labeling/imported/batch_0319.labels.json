@@ -1,0 +1,195 @@
+[
+  {
+    "post_id": "1wj7ilv",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "'Foot in the door' bij Amazon.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "12r53vx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker mag nieuwe veiligheidsschoenen kiezen; Reebok deed vreselijk pijn, Skechers waren goed tot ~5 maanden.",
+      "regions": [
+        "heel",
+        "toes"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Deden pijn als de hel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Skechers",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Goed tot ongeveer vijf maanden.",
+          "source_id": "post"
+        },
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Schoen veel comfortabeler, geen klachten.",
+          "source_id": "jgszx3j"
+        },
+        {
+          "solution": "Timberland Pro",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Aangeraden, maar ook 'pros are ass'.",
+          "source_id": "jgsyi83"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Skechers",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "i originally had reebok and they hurt like HELL",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik had eerst Reebok en die deden pijn als de hel."
+        },
+        {
+          "text": "I've found inserts make the shoe far more comfortable. I don't even notice any foot discomfort",
+          "source_id": "jgszx3j",
+          "kind": "works",
+          "nl_meaning": "Ik merk dat inlegzolen de schoen veel comfortabeler maken. Ik merk zelfs geen voetongemak meer."
+        },
+        {
+          "text": "almost everyone's feet hurt. One girl ended up getting surgery because the shoes messed up her left foot.",
+          "source_id": "jgtejw4",
+          "kind": "impact_on_life",
+          "nl_meaning": "Bijna iedereens voeten doen pijn. Een meisje moest geopereerd worden omdat de schoenen haar linkervoet verpestten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgeversschoen + inlegzool = oplossing; 'bijna iedereens voeten doen pijn' = sociale bevestiging."
+    }
+  },
+  {
+    "post_id": "164laka",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Disney-wandelfoto zonder tekst.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen inhoud."
+    }
+  },
+  {
+    "post_id": "3zrl0r",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voeten vastzetten bij situps.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  }
+]

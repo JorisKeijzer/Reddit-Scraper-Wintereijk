@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 17 december 2026, op basis van 1.135 gelabelde threads, waarvan 714 relevant, en 1.543 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 18 december 2026, op basis van 1.165 gelabelde threads, waarvan 725 relevant, en 1.568 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+- **Magazijn, werkgeversschoen plus zool (18 december):** *"I've found inserts make the shoe far more comfortable. I don't even notice any foot discomfort"*. Sociale bevestiging: *"almost everyone's feet hurt."* Een leraar die nadenkt over ander werk: *"I’m feeling stuck between surgery and making a major change in my work."*
 - **Kop uit de bouw (17 december):** *"Never skimp on things that seperate you from ground. Tires, shoes and bed."* Over veiligheid tegenover comfort: *"My boots do a good job at keeping my feet safe but that bulkiness comes with a price: comfort."*
 - **Duurzaamheid letterlijk (14 december, bouwvakker):** *"Some things help for a while, but most seem to flatten out or stop making a difference."* en *"what actually helped long term, and what was a total waste of money?"*
 *Staand werk komt voor in 138 relevante threads, werk met veel lopen in 73 en magazijn of fabriek in 49.*
@@ -65,6 +66,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Frustratie:** *"society dictates that I punish my feet by wearing the dam[n dress shoes]"*. Kopidee: "Nette schoen, geen straf."
 - **Leraren (16 december):** *"This is my fourth year and I've never had a problem before, but for some reason this year my feet/legs are absolutely killing me."* en na de oplossing *"My life will never be the same."* Een idee voor een actie: *"They had a teacher and nurse discount last year"*.
 - **Spijt-haakje:** *"My hip and foot pain disappeared and tbh, I should have done this a decade ago."* (serveerster).
+- **Schaamte over 'oma-schoenen' (18 december):** een bruid met hielspoor schrijft *"I wear the grandma shoes most days without complaint, but I don’t want people staring at my feet"*. Belofte: de steun zit onzichtbaar in de schoen die je mooi vindt.
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)
@@ -90,6 +92,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Opgegeven op schoenen (15 december, kok):** *"I gave up on finding a good pair. It doesn't matter how much I spend on them, they still fall apart within a year. Or they don't have good arch support, and if they do it costs $120 bucks."* Verplichte merkschoenen vervallen ook: *"shoes that used to last me 18mos are falling apart in 6mos now"* (Shoes for Crews, 187 upvotes).
 - **Let op de dikte:** *"the insoles make them even tighter."* (Amazon). Geef een dun profiel en maatadvies voor veiligheidsschoenen.
 - **Elke schoen met uitneembaar voetbed (17 december):** *"Then you can just get any shoe with a removable footbed (sneaker, boot, anything) and switch it out with your orthotics."* Een barista: *"I wear Nike court vision lows and I added some “work” inserts. I don’t have any issues"*. In de bediening: *"make sure you buy insoles when your work shoes start to wear"*.
+- **Kant-en-klaar wint van custom (18 december):** *"I have custom-made insoles from my podiatrist and these off-the-shelf insoles work better for me"*. Custom is voor incidenteel gebruik te duur: *"Just Googled them, they're like $400 from running stores"*.
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)
