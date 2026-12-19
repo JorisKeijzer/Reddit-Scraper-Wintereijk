@@ -1,0 +1,311 @@
+[
+  {
+    "post_id": "15v1f03",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefoot-loper vraagt waarom boogsteun tegen fasciitis plantaris wordt aangeraden; reacties: steun is als gips, tijdelijk plus oefeningen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "boogsteun",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Als gips: rust om te herstellen, daarna oefenen.",
+          "source_id": "jwu3aoh"
+        },
+        {
+          "solution": "barefoot schoenen",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Jarenlange pijn weg.",
+          "source_id": "jwu4ujp"
+        },
+        {
+          "solution": "boogsteun in bokschoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Tijdelijk beter.",
+          "source_id": "jwv6zq3"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "arch support for PF is like a cast for a broken bone. it gives it rest allowing it to heal in theory.",
+          "source_id": "jwu3aoh",
+          "kind": "objection",
+          "nl_meaning": "Boogsteun bij fasciitis is als gips om een gebroken bot: het geeft rust zodat het in theorie kan genezen."
+        },
+        {
+          "text": "I read this and it made me very hesitant to try barefoot shoes. When I finally did, the pain went away. Years of pain. Sorted.",
+          "source_id": "jwu4ujp",
+          "kind": "works",
+          "nl_meaning": "Ik twijfelde over barefoot schoenen. Toen ik ze eindelijk probeerde, ging de pijn weg. Jaren pijn. Opgelost."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bezwaar 'steun maakt voeten lui': positioneer als ondersteuning naast beweging, niet als vervanging."
+    }
+  },
+  {
+    "post_id": "11qqb09",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "McDonald's-medewerker staat 8 uur op Crocs zonder steun; voeten doen binnen een uur pijn; Icy Hot helpt 20 minuten; vraagt of inlegzolen helpen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "fastfoodmedewerker",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Nul steun, pijn binnen een uur.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Icy Hot",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt 20 minuten.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Game changer bij lange diensten.",
+          "source_id": "kpnvw7q"
+        },
+        {
+          "solution": "goede inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Kunnen veel helpen.",
+          "source_id": "jc4mm06"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Hoka",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wear crocs but they have 0 support and my feet hurt within an hour or so.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik draag Crocs, maar die hebben nul steun en mijn voeten doen binnen een uur pijn."
+        },
+        {
+          "text": "I have icy hot and I put it on but it helps for like 20 minutes then it hurts again.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik smeer Icy Hot, maar het helpt zo'n 20 minuten en dan doet het weer pijn."
+        },
+        {
+          "text": "To start with, yes, good insoles can help a lot.",
+          "source_id": "jc4mm06",
+          "kind": "works",
+          "nl_meaning": "Om te beginnen: ja, goede inlegzolen kunnen veel helpen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Jonge fastfoodwerker; Crocs als startpunt; vraagt letterlijk 'helpen inlegzolen?'."
+    }
+  },
+  {
+    "post_id": "1r6f9f8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Frugal-thread: goedkope sandalen deden voeten pijn; beter paar bleek zuiniger dan elke zomer goedkope vervangen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "betere sandalen (Birkenstock, Teva, Rainbow)",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gaan 5-10 jaar mee.",
+          "source_id": "o5qtq4l"
+        }
+      ],
+      "brands_mentioned": [
+        "Teva",
+        "Rainbow",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "purchasing a better pair turned out to be more economical as compared to the cheap ones that had to be changed every summer",
+          "source_id": "o5pzbnn",
+          "kind": "buying_trigger",
+          "nl_meaning": "Een beter paar kopen bleek zuiniger dan de goedkope die elke zomer vervangen moesten worden."
+        },
+        {
+          "text": "Never ever go frugal on anything between you and the ground or you and the elements.",
+          "source_id": "o5pz4jy",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bezuinig nooit op wat tussen jou en de grond of jou en de elementen zit."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Tweede keer 'bezuinig nooit op wat je van de grond scheidt' (nu 160+ upvotes): sterke kop, ook voor prijsbewuste kopers."
+    }
+  },
+  {
+    "post_id": "pn1lgp",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met reuma draagt een jaar dagelijks dezelfde hardloopschoenen; schuim samengedrukt, minder steun; twijfelt of vervangen verspilling is.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "rheumatoid_arthritis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": "1 jaar",
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee paar roteren",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies: koop twee paar.",
+          "source_id": "hcm5m5r"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the foam of the shoe’s structure has compacted, the fabric has stretched and lost some of its structure",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Het schuim van de schoen is samengedrukt, de stof is uitgerekt en heeft structuur verloren."
+        },
+        {
+          "text": "my grandma would say spend money on your shoes and bed, you live your life in them",
+          "source_id": "hcm7qqi",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn oma zei altijd: geef geld uit aan je schoenen en je bed, daar leef je je leven in."
+        },
+        {
+          "text": "Good shoes are a must- buy two pairs so you can rotate between them.",
+          "source_id": "hcm5m5r",
+          "kind": "works",
+          "nl_meaning": "Goede schoenen zijn een must: koop twee paar zodat je kunt rouleren."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Schuldgevoel over vervangen: 'samengedrukt schuim' benoemen en rouleren/2-pack aanbieden."
+    }
+  }
+]

@@ -1,0 +1,540 @@
+[
+  {
+    "post_id": "qaejzx",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Arts in opleiding met vooral knieklachten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vooral knie."
+    }
+  },
+  {
+    "post_id": "6utxm4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Apotheker moet volledig zwarte schoenen dragen; geen enkele geeft genoeg steun; eindigt elke dienst met pijnlijke voeten; hardloopschoenen hielpen niet.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "hardloopschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Hielpen niet.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Vriend zweert erbij.",
+          "source_id": "dlvhfu6"
+        },
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Extra paar voor werk.",
+          "source_id": "dlvh897"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Clarks",
+        "SAS",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My work requires me to wear all black shoes but so far, all my shoes do not provide sufficient support for my feet.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn werk vereist volledig zwarte schoenen, maar tot nu toe geeft geen van mijn schoenen genoeg steun."
+        },
+        {
+          "text": "I always finish my shifts with painful feet.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik eindig mijn diensten altijd met pijnlijke voeten."
+        },
+        {
+          "text": "My bf swears by superfeet insoles",
+          "source_id": "dlvhfu6",
+          "kind": "works",
+          "nl_meaning": "Mijn vriend zweert bij Superfeet-zolen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode (zwarte schoenen) = hoek 4; zool maakt elke voorgeschreven schoen draaglijk."
+    }
+  },
+  {
+    "post_id": "1jjigy1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Startende apotheker zoekt comfortabele, professionele schoenen voor hele diensten; reacties: compressiesokken belangrijker dan schoenen, 2-3 paar rouleren.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Groot verschil aan einde dienst.",
+          "source_id": "mjndqw3"
+        },
+        {
+          "solution": "2-3 paar rouleren +/- inlegzolen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Vervang elke 8-12 maanden.",
+          "source_id": "mjowlpg"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Brooks",
+        "Hoka",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Compression socks are honestly more important than the shoes.",
+          "source_id": "mjndqrx",
+          "kind": "works",
+          "nl_meaning": "Compressiesokken zijn eerlijk gezegd belangrijker dan de schoenen."
+        },
+        {
+          "text": "Have 2-3 pairs in rotation with compression socks +/- insoles. Expect to replace pairs every 8-12 months due to heavy wear.",
+          "source_id": "mjowlpg",
+          "kind": "works",
+          "nl_meaning": "Heb 2-3 paar in rotatie met compressiesokken en eventueel inlegzolen. Reken op vervanging elke 8-12 maanden."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Startmoment nieuwe baan; bundel zool + compressiesok (hoek 5)."
+    }
+  },
+  {
+    "post_id": "1au36bw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Verzorgende (VA) met brede voeten loopt 10 mijl per dienst; schoenen van $160+ slijten binnen 300-500 mijl; zoekt iets dat geen 'autolening' kost.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verzorgende",
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Pasten, maar na een paar uur zoeken naar een stoel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gaan 6-7 maanden mee.",
+          "source_id": "kr26xk9"
+        },
+        {
+          "solution": "Skechers Go Work",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Redde mijn leven in het speciaal onderwijs.",
+          "source_id": "kr4uchw"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Hoka",
+        "Skechers",
+        "Crocs",
+        "Puma"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$160+"
+      ],
+      "quotes": [
+        {
+          "text": "within a few hours on a 12 hour clinical rotation I was looking for a chair.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Binnen een paar uur van een dienst van 12 uur zocht ik al een stoel."
+        },
+        {
+          "text": "Do you guys have any similar suggestions for wide feet that don't require a car payment every couple of months?",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Hebben jullie suggesties voor brede voeten die niet om de paar maanden een autolening kosten?"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Car payment every couple of months' = sterk kostenbezwaar; zool verlengt levensduur van goedkopere schoen."
+    }
+  },
+  {
+    "post_id": "sys6a1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Kok stapte na pijnlijke voeten op hardloopschoenen over op Birkenstock-klompen; reacties: Crocs te zacht, Birkenstock beste voor de keuken.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Te zacht, knieën deden pijn.",
+          "source_id": "hxzinir"
+        },
+        {
+          "solution": "Birkenstock-klompen",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Nooit meer teruggekeken.",
+          "source_id": "hxzinir"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I found my crocs too squishy. My knees would hurt. Switched to Birkenstocks and never looked back.",
+          "source_id": "hxzinir",
+          "kind": "works",
+          "nl_meaning": "Mijn Crocs waren te zacht. Mijn knieën deden pijn. Overgestapt op Birkenstocks en nooit meer teruggekeken."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer: stevig wint van zacht (Crocs 'too squishy')."
+    }
+  },
+  {
+    "post_id": "1pgbygi",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Zij-instromer van kantoor naar keuken kreeg na 6 maanden staan fasciitis plantaris, ondanks compressiesokken en Hoka's met zolen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": "6 maanden",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka met inlegzolen + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Toch fasciitis.",
+          "source_id": "post"
+        },
+        {
+          "solution": "kuitstretches ochtend en avond",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Haalt veel pijn weg.",
+          "source_id": "nsq7fak"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Maakte het erger; klomp met boog beter.",
+          "source_id": "nsr6gxh"
+        },
+        {
+          "solution": "zolen via podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Goedkoper via verzekering, beter dan winkel.",
+          "source_id": "nsr9p8o"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "After 6 months of prolonged standing/walking in the kitchen i now have plantar fasciitis",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na 6 maanden lang staan en lopen in de keuken heb ik nu fasciitis plantaris."
+        },
+        {
+          "text": "Hokas made it worse for me. Clog with an arch is better.",
+          "source_id": "nsr6gxh",
+          "kind": "fails",
+          "nl_meaning": "Hoka's maakten het bij mij erger. Een klomp met boog is beter."
+        },
+        {
+          "text": "they were no good for me and I was pissed because they were pricey.",
+          "source_id": "nsq6mnh",
+          "kind": "fails",
+          "nl_meaning": "Ze waren niks voor mij en ik was pissig, want ze waren duur."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zij-instromer = nieuwe-baan-hoek (hoek 2); dure demping (Hoka) faalt."
+    }
+  },
+  {
+    "post_id": "tz2y9j",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Costco-heftruckchauffeur had kapotte knieën; generieke Dr. Scholl's-zolen verplaatsten de pijn naar de hielen.",
+      "regions": [
+        "heel",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "heftruckchauffeur",
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's generiek",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijn verplaatst naar hielen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Superfeet of Sole",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Veel beter dan drogisterijmerken.",
+          "source_id": "i3wanjv"
+        },
+        {
+          "solution": "custom zolen via podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Kon mijn baan houden.",
+          "source_id": "i3wg7oj"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Superfeet",
+        "Sole",
+        "Spenco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my knees were fucking demolished by the end of the day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn knieën waren aan het eind van de dag volkomen gesloopt."
+        },
+        {
+          "text": "Except now all the pain that my knees transferred straight down to my heels",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Alleen is nu alle pijn van mijn knieën rechtstreeks naar mijn hielen verhuisd."
+        },
+        {
+          "text": "I had custom insoles made and it allowed me to keep my job.",
+          "source_id": "i3wg7oj",
+          "kind": "works",
+          "nl_meaning": "Ik liet custom zolen maken en daardoor kon ik mijn baan houden."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Goedkope drogisterijzool faalt; 'liet me mijn baan houden' = sterk resultaat-citaat."
+    }
+  }
+]

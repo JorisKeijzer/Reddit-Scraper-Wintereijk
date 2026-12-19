@@ -1,0 +1,259 @@
+[
+  {
+    "post_id": "1nx5oux",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Persoon met 11 jaar fasciitis plantaris denkt dat het niet te genezen is, alleen te managen; 'genezen'-claims bleken marketing.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": "11 jaar",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "baan met veel staan opgeven",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Sommigen genazen zo.",
+          "source_id": "nhljda1"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I saw some talk about getting fully cured, but with more digging it was just marketi",
+          "source_id": "nhkzv57",
+          "kind": "objection",
+          "nl_meaning": "Ik zag praatjes over volledig genezen, maar bij nader onderzoek was het gewoon marketing."
+        },
+        {
+          "text": "mine i got it from overworking, and being all day on feet",
+          "source_id": "nhlk250",
+          "kind": "pain",
+          "nl_meaning": "Ik kreeg het van te hard werken en de hele dag op mijn voeten staan."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Wantrouwen tegen 'genezen'-marketing: nooit genezing beloven, wel 'dragelijker'."
+    }
+  },
+  {
+    "post_id": "1o39yw8",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Angst voor bunionoperatie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Chirurgie."
+    }
+  },
+  {
+    "post_id": "1xbrh3c",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Walmart-medewerker loopt 8-10 mijl per dag; Dr. Scholl's-zolen houden maximaal 2 maanden; zoekt een zool die langer meegaat.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "supermarktmedewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "short_lived_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Goed voor max 2 maanden.",
+          "source_id": "post"
+        },
+        {
+          "solution": "3-4 werkschoenen rouleren",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Helpt.",
+          "source_id": "19rg6ut6g4clf"
+        },
+        {
+          "solution": "Red Wing anti-fatigue inserts",
+          "category": "otc_insole",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige die door de werkdag hielpen.",
+          "source_id": "19rg3east1fb7"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Hoka",
+        "Red Wing",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I got the dr Scholls inserts, and they’re good for about 2 months tops.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb de Dr. Scholl's-inlegzolen, en die zijn hooguit zo'n 2 maanden goed."
+        },
+        {
+          "text": "I like my shoes and would love to find an insole that lasts a bit longer!",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik vind mijn schoenen fijn en zou graag een inlegzool vinden die wat langer meegaat!"
+        },
+        {
+          "text": "Always invest in the things that go between you and the ground. Bed, shoes and tires.",
+          "source_id": "19rg3wialswjn",
+          "kind": "buying_trigger",
+          "nl_meaning": "Investeer altijd in de dingen tussen jou en de grond. Bed, schoenen en banden."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Exacte vraag naar duurzaamheid; derde keer 'bed, schoenen, banden'."
+    }
+  },
+  {
+    "post_id": "1xihrrs",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Amazon-medewerker moet composite-toe schoenen; vreest zware Timberlands na jaren Crocs; Zappos-Skechers boots 'killing me' bij een ander.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zappos Skechers-boots",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Killing me.",
+          "source_id": "19ru0i1ggwvuq"
+        },
+        {
+          "solution": "lichte composite Timberlands",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Redden benen/voeten.",
+          "source_id": "19ru0i1ggwvuq"
+        }
+      ],
+      "brands_mentioned": [
+        "Timberland",
+        "Hey Dude",
+        "Skechers",
+        "Zappos",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I ordered the timberlands but I'm worried they are going to be way too heavy.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik heb de Timberlands besteld, maar ik ben bang dat ze veel te zwaar zijn."
+        },
+        {
+          "text": "the zappos sketchers boots i got first were killing me.",
+          "source_id": "19ru0i1ggwvuq",
+          "kind": "fails",
+          "nl_meaning": "De Zappos-Skechers-boots die ik eerst had, sloopten me."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplichte veiligheidsschoen + nieuwe baan: zool in de toegewezen schoen."
+    }
+  }
+]

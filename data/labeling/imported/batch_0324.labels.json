@@ -1,0 +1,392 @@
+[
+  {
+    "post_id": "1wr7sms",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon FC-medewerker heeft na een jaar 'unreal' voetpijn; tips: compressiesokken, kuitheffingen, gelzolen, elke paar maanden nieuwe zolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": "1 jaar",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken + kuitheffingen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Gedocumenteerde techniek bij lang staan.",
+          "source_id": "pcaustv"
+        },
+        {
+          "solution": "gelzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies, inloopperiode ca. een maand.",
+          "source_id": "pcaxxaw"
+        },
+        {
+          "solution": "elke paar maanden nieuwe zolen, brede schoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "pceh1vb"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Only been in an FC for a year and the foot pain is unreal",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Werk pas een jaar in een distributiecentrum en de voetpijn is niet normaal."
+        },
+        {
+          "text": "Try size 'wide' shoes. Buy new insoles every few months. Wear thick, cushioned socks.",
+          "source_id": "pceh1vb",
+          "kind": "works",
+          "nl_meaning": "Probeer brede schoenen. Koop elke paar maanden nieuwe zolen. Draag dikke, gevoerde sokken."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gelaten humor ('work longer', 'amputation') = pijn is genormaliseerd; vervangingsritme bevestigd."
+    }
+  },
+  {
+    "post_id": "1v9i1u5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe magazijnmedewerker staat 10-14 uur op beton; pijn in hiel en midden van de voetzool 'letterlijk ondraaglijk'; vraagt welk merk, hoe lang ze meegaan, en of ze hun prijs waard zijn.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok Sublite + Dr. Scholl's work",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Beter dan originele zolen.",
+          "source_id": "p0dzfni"
+        },
+        {
+          "solution": "Foot Levelers",
+          "category": "otc_insole",
+          "brand_or_product": "Foot Levelers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Werken goed, duur.",
+          "source_id": "p0dw03a"
+        },
+        {
+          "solution": "Michelin boots",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Stock zolen na 1,5 jaar nog goed.",
+          "source_id": "p0dxfkw"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Dr. Scholl's",
+        "Skechers",
+        "Red Wing",
+        "Foot Levelers",
+        "Michelin"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm on concrete floors for 10-14 hours a day, the pain I have in my feet after a shift is literally unbearable.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik sta 10-14 uur per dag op betonvloeren, de pijn in mijn voeten na een dienst is letterlijk ondraaglijk."
+        },
+        {
+          "text": "Are they worth the price?",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Zijn ze hun prijs waard?"
+        },
+        {
+          "text": "at this point I’m open to trying anything and everything",
+          "source_id": "p0dxtew",
+          "kind": "buying_trigger",
+          "nl_meaning": "Op dit punt sta ik open om alles te proberen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Koopvragen letterlijk: merk, levensduur, prijs-kwaliteit. Beantwoord deze drie in de advertorial."
+    }
+  },
+  {
+    "post_id": "ry4fuk",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bouwvakker: gang en kamer ruiken naar kaas door werkboots; huisgenoten klagen; tips: bootdroger, twee paar, poeder.",
+      "regions": [
+        "skin"
+      ],
+      "conditions": [
+        "foot_odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee paar boots",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Helpt.",
+          "source_id": "hrmn7lk"
+        },
+        {
+          "solution": "bootdroger + Gold Bond-poeder",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voeten ruiken oké, schoenen gaan langer mee.",
+          "source_id": "hrn8mtf"
+        },
+        {
+          "solution": "Gold Bond-spray + Drymax-sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Waterdichte combi.",
+          "source_id": "hro1dys"
+        }
+      ],
+      "brands_mentioned": [
+        "Gold Bond",
+        "Drymax"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my hallways and room smell like cheese. Roommates aren't too happy either",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn gangen en kamer ruiken naar kaas. Mijn huisgenoten zijn er ook niet blij mee."
+        },
+        {
+          "text": "2 pairs of boots helps too",
+          "source_id": "hrmn7lk",
+          "kind": "works",
+          "nl_meaning": "Twee paar boots helpt ook."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geur = sociaal probleem (huisgenoten); koperhoek 3 (geurremmend) + rouleren."
+    }
+  },
+  {
+    "post_id": "idgmq1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "Elektricien kreeg na 2 jaar pijnlijke voeten na het werk en kocht nieuwe Keen-werkschoenen ($215); anderen: Keens gaan maar 6-9 maanden mee.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "elektricien",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Keen Philadelphia",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Tot nu toe fijn.",
+          "source_id": "g28ucmv"
+        },
+        {
+          "solution": "Keen",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Zool valt er na 6-9 maanden af.",
+          "source_id": "g29xwz3"
+        }
+      ],
+      "brands_mentioned": [
+        "Keen",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$215"
+      ],
+      "quotes": [
+        {
+          "text": "Last month or so my feet started killing me after work.",
+          "source_id": "g28ucmv",
+          "kind": "pain",
+          "nl_meaning": "Sinds een maand of zo doen mijn voeten na het werk vreselijk pijn."
+        },
+        {
+          "text": "I’ve never had a pair of keens make it more than about 9 months before sole starts falling off.",
+          "source_id": "g29xwz3",
+          "kind": "fails",
+          "nl_meaning": "Ik heb nog nooit een paar Keens langer dan zo'n 9 maanden gehad voordat de zool loslaat."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Pijn als signaal dat schoen/voetbed op is; dure boots gaan ook niet lang mee."
+    }
+  },
+  {
+    "post_id": "ushwyk",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Stroomschok in praktijkles.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1qssluf",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Beveiliger droeg twee verschillende boots.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grap."
+    }
+  }
+]

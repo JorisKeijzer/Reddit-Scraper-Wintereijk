@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 18 december 2026, op basis van 1.165 gelabelde threads, waarvan 725 relevant, en 1.568 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 19 december 2026, op basis van 1.195 gelabelde threads, waarvan 742 relevant, en 1.608 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+- **Drie keer dezelfde kop (19 december):** *"Never ever go frugal on anything between you and the ground or you and the elements."* (160+ upvotes) en *"Always invest in the things that go between you and the ground. Bed, shoes and tires."* Nieuwe magazijnmedewerker: *"I'm on concrete floors for 10-14 hours a day, the pain I have in my feet after a shift is literally unbearable."* Zijn koopvraag: *"Are they worth the price?"* Het resultaat dat het meest telt: *"I had custom insoles made and it allowed me to keep my job."*
 - **Magazijn, werkgeversschoen plus zool (18 december):** *"I've found inserts make the shoe far more comfortable. I don't even notice any foot discomfort"*. Sociale bevestiging: *"almost everyone's feet hurt."* Een leraar die nadenkt over ander werk: *"I’m feeling stuck between surgery and making a major change in my work."*
 - **Kop uit de bouw (17 december):** *"Never skimp on things that seperate you from ground. Tires, shoes and bed."* Over veiligheid tegenover comfort: *"My boots do a good job at keeping my feet safe but that bulkiness comes with a price: comfort."*
 - **Duurzaamheid letterlijk (14 december, bouwvakker):** *"Some things help for a while, but most seem to flatten out or stop making a difference."* en *"what actually helped long term, and what was a total waste of money?"*
@@ -52,6 +53,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Mislukte oplossingen:** Odor Eaters (*"these didn't"* [help]), wassen en voetenbad, en *"it looks like my feet have been soaking in a tub all day"*.
 - **Geur zit in de schoen:** *"It doesn't matter how clean your feet are if the inside of your shore isn't clean."* en, als schaamtehaakje, *"the whole break room at my DC smells like stinky feet right now"* (Amazon). Kopidee: "Je voeten zijn schoon. Je zool niet."
 - **Zweet in werkboots (13 december):** een nieuwe mijnwerker: *"these 12-hour shifts are an absolute shocker for my feet."* en *"Anyone found a solid pair of socks that actually wicks moisture and doesn't just act like a sponge?"* Een kok: *"they won’t stink as bad if you give them time to dry by alternating."* Merino-sokken (Darn Tough) zijn hier de concurrent.
+- **Geur als sociaal probleem (19 december):** *"my hallways and room smell like cheese. Roommates aren't too happy either"* (bouw). Er staat ook een verwijderde vraag in de data: "Could shoe insoles made with copper prevent stinky socks?". Mensen zoeken dus zelf al naar koper tegen geur.
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
 - **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
@@ -67,6 +69,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Leraren (16 december):** *"This is my fourth year and I've never had a problem before, but for some reason this year my feet/legs are absolutely killing me."* en na de oplossing *"My life will never be the same."* Een idee voor een actie: *"They had a teacher and nurse discount last year"*.
 - **Spijt-haakje:** *"My hip and foot pain disappeared and tbh, I should have done this a decade ago."* (serveerster).
 - **Schaamte over 'oma-schoenen' (18 december):** een bruid met hielspoor schrijft *"I wear the grandma shoes most days without complaint, but I don’t want people staring at my feet"*. Belofte: de steun zit onzichtbaar in de schoen die je mooi vindt.
+- **Apotheek, verplicht zwart (19 december):** *"My work requires me to wear all black shoes but so far, all my shoes do not provide sufficient support for my feet."* en *"I always finish my shifts with painful feet."*
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)
@@ -93,6 +96,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Let op de dikte:** *"the insoles make them even tighter."* (Amazon). Geef een dun profiel en maatadvies voor veiligheidsschoenen.
 - **Elke schoen met uitneembaar voetbed (17 december):** *"Then you can just get any shoe with a removable footbed (sneaker, boot, anything) and switch it out with your orthotics."* Een barista: *"I wear Nike court vision lows and I added some “work” inserts. I don’t have any issues"*. In de bediening: *"make sure you buy insoles when your work shoes start to wear"*.
 - **Kant-en-klaar wint van custom (18 december):** *"I have custom-made insoles from my podiatrist and these off-the-shelf insoles work better for me"*. Custom is voor incidenteel gebruik te duur: *"Just Googled them, they're like $400 from running stores"*.
+- **De duurzaamheidsvraag, letterlijk (19 december):** *"I got the dr Scholls inserts, and they’re good for about 2 months tops."* en *"I like my shoes and would love to find an insole that lasts a bit longer!"* (Walmart). Een verzorgende over schoenen van $160+: *"Do you guys have any similar suggestions for wide feet that don't require a car payment every couple of months?"*
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)
