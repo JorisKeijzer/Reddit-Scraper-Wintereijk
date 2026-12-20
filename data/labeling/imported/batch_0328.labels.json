@@ -1,0 +1,138 @@
+[
+  {
+    "post_id": "jk1iq9",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vergelijking barefoot-merken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvergelijking."
+    }
+  },
+  {
+    "post_id": "3etqbw",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Is barefoot efficiënter?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlooptechniek."
+    }
+  },
+  {
+    "post_id": "aygohk",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Werknemer op harde tegelvloeren 40 uur/week ziet collega's met knie-, rug- en artroseklachten; draagt platte Vans; vraagt of barefoot of boogsteun beter is.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work",
+        "warehouse_factory",
+        "retail"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "minimalistische schoenen op werk",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Bij sommigen goed na wennen, bij anderen moest ijs.",
+          "source_id": "ei0qanm"
+        },
+        {
+          "solution": "barefoot op beton",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Zo pijnlijk dat terugwisselen nodig was.",
+          "source_id": "ei0v48c"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans",
+        "Lems",
+        "Xero"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "A lot of my experienced co-workers have knee/back/arthritis issues that they believe is largely related to the harsh flooring.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Veel ervaren collega's hebben knie-, rug- en artroseklachten die volgens hen vooral door de harde vloer komen."
+        },
+        {
+          "text": "walking around on concrete was a hard push for me, and I would have to ice my feet all the time.",
+          "source_id": "ei0v48c",
+          "kind": "fails",
+          "nl_meaning": "Rondlopen op beton was zwaar voor mij, ik moest mijn voeten steeds koelen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Angst voor toekomst ('collega's met versleten knieën') = preventieve koopreden, maar geen medische claim."
+    }
+  }
+]

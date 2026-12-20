@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 19 december 2026, op basis van 1.195 gelabelde threads, waarvan 742 relevant, en 1.608 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 20 december 2026, op basis van 1.225 gelabelde threads, waarvan 763 relevant, en 1.658 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+- **Voetpijn als reden om te stoppen (20 december):** *"me limping to my car (because of my feet being unbearable to walk on) and crying as soon as I sit down took its toll on me"* (Amazon, opgezegd). Een magazijnwerker: *"I just simply want to work, and my feet hurt so much that I physically can't."* en *"I ask my co workers if they have the same pain, and no one knows what I'm talking about. No one."*
 - **Drie keer dezelfde kop (19 december):** *"Never ever go frugal on anything between you and the ground or you and the elements."* (160+ upvotes) en *"Always invest in the things that go between you and the ground. Bed, shoes and tires."* Nieuwe magazijnmedewerker: *"I'm on concrete floors for 10-14 hours a day, the pain I have in my feet after a shift is literally unbearable."* Zijn koopvraag: *"Are they worth the price?"* Het resultaat dat het meest telt: *"I had custom insoles made and it allowed me to keep my job."*
 - **Magazijn, werkgeversschoen plus zool (18 december):** *"I've found inserts make the shoe far more comfortable. I don't even notice any foot discomfort"*. Sociale bevestiging: *"almost everyone's feet hurt."* Een leraar die nadenkt over ander werk: *"I’m feeling stuck between surgery and making a major change in my work."*
 - **Kop uit de bouw (17 december):** *"Never skimp on things that seperate you from ground. Tires, shoes and bed."* Over veiligheid tegenover comfort: *"My boots do a good job at keeping my feet safe but that bulkiness comes with a price: comfort."*
@@ -54,6 +55,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Geur zit in de schoen:** *"It doesn't matter how clean your feet are if the inside of your shore isn't clean."* en, als schaamtehaakje, *"the whole break room at my DC smells like stinky feet right now"* (Amazon). Kopidee: "Je voeten zijn schoon. Je zool niet."
 - **Zweet in werkboots (13 december):** een nieuwe mijnwerker: *"these 12-hour shifts are an absolute shocker for my feet."* en *"Anyone found a solid pair of socks that actually wicks moisture and doesn't just act like a sponge?"* Een kok: *"they won’t stink as bad if you give them time to dry by alternating."* Merino-sokken (Darn Tough) zijn hier de concurrent.
 - **Geur als sociaal probleem (19 december):** *"my hallways and room smell like cheese. Roommates aren't too happy either"* (bouw). Er staat ook een verwijderde vraag in de data: "Could shoe insoles made with copper prevent stinky socks?". Mensen zoeken dus zelf al naar koper tegen geur.
+- **Concurrent Copper Fit, beide kanten (20 december):** negatief in r/WorkBoots: *"Copper Fit type insoles are mostly soft cushioning, which feels nice at first but doesn’t do much for plantar fasciitis."* en *"What usually helps more is something with a firm arch and a deep heel cup"*. Positief via familie: *"my step dad recommended using Copper fit sport insoles and they worked wonders for him, they are like 12 bucks on Amazon"*. **Les:** een koperzool die vooral zacht is, wordt afgeschreven. Koper moet bovenop een stevige boog en een diepe hielkom komen, niet in plaats daarvan. Het prijsanker van de concurrent is ongeveer $12.
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
 - **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
@@ -97,6 +99,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Elke schoen met uitneembaar voetbed (17 december):** *"Then you can just get any shoe with a removable footbed (sneaker, boot, anything) and switch it out with your orthotics."* Een barista: *"I wear Nike court vision lows and I added some “work” inserts. I don’t have any issues"*. In de bediening: *"make sure you buy insoles when your work shoes start to wear"*.
 - **Kant-en-klaar wint van custom (18 december):** *"I have custom-made insoles from my podiatrist and these off-the-shelf insoles work better for me"*. Custom is voor incidenteel gebruik te duur: *"Just Googled them, they're like $400 from running stores"*.
 - **De duurzaamheidsvraag, letterlijk (19 december):** *"I got the dr Scholls inserts, and they’re good for about 2 months tops."* en *"I like my shoes and would love to find an insole that lasts a bit longer!"* (Walmart). Een verzorgende over schoenen van $160+: *"Do you guys have any similar suggestions for wide feet that don't require a car payment every couple of months?"*
+- **Meer demping, meer pijn (20 december):** *"It's going to sound stupid, but shoes that are too soft absolutely kill me."* en *"the more cushion they have the more pain I'll be in."* (apotheker). Een kapper van 23: *"The soft spongy high arch shoes hurt more in the long run."*
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

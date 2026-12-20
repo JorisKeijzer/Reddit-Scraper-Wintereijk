@@ -1,0 +1,520 @@
+[
+  {
+    "post_id": "1x2fqu4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok met brede voeten draagt Crocs bij diensten van 10 uur; rug doet pijn aan eind van de dienst.",
+      "regions": [
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Rug sloopt.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstock met kurk",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Onderrug stopte met schreeuwen.",
+          "source_id": "pf6gei1"
+        },
+        {
+          "solution": "Orthofeet Verno",
+          "category": "shoes",
+          "brand_or_product": "Orthofeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Wat prijzig maar waard.",
+          "source_id": "pf25jnq"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Hoka",
+        "Blundstone",
+        "Orthofeet",
+        "Dansko",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m currently wearing crocs and my back is killing me by the end of my shift.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik draag nu Crocs en mijn rug sloopt me aan het eind van mijn dienst."
+        },
+        {
+          "text": "I always found crocs make my feet rot.  They dont breathe well at all.",
+          "source_id": "pf249d2",
+          "kind": "fails",
+          "nl_meaning": "Ik vond altijd dat mijn voeten wegrotten in Crocs. Ze ademen totaal niet."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Crocs: geen steun + zweet → steun + frisheid (koperhoek)."
+    }
+  },
+  {
+    "post_id": "obvvkw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster (26) heeft pijnlijke voeten en knieën van 9-uursdiensten 5 dagen per week; moet volledig zwarte, poetsbare schoenen dragen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Nul spijt of pijn, gaan ruim een jaar mee.",
+          "source_id": "h3qspce"
+        },
+        {
+          "solution": "Skechers memory foam",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Als lopen op wolken.",
+          "source_id": "h3qkyyt"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Skechers",
+        "Dansko",
+        "Clove"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet and knees are hurting SO badly from my 9 hour shifts 5 days a week and I’m only 26",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten en knieën doen ZO'N pijn van mijn diensten van 9 uur, 5 dagen per week, en ik ben pas 26."
+        },
+        {
+          "text": "Or insole recommendations? I have to wear all black!",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Of tips voor inlegzolen? Ik moet helemaal zwart dragen!"
+        },
+        {
+          "text": "my black shoes have to have a \"polishable upper\" so like leather or something...no sneaker-type material.",
+          "source_id": "h3rwksb",
+          "kind": "objection",
+          "nl_meaning": "Mijn zwarte schoenen moeten een poetsbaar bovenwerk hebben, dus leer of zo... geen sneakerstof."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode + jong = hoek 4; vraagt zelf om inlegzolen."
+    }
+  },
+  {
+    "post_id": "61x3b5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender werkt in het weekend diensten van 12 uur; zoekt schoenen onder $50; na twee dagen op flats waren voeten 'zo groot als basketballen'.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "flats",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Voeten opgezwollen.",
+          "source_id": "dfi0gyt"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duur maar gaan eeuwig mee.",
+          "source_id": "dfj4ge3"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "SAS",
+        "Skechers",
+        "Red Wing",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "under $50",
+        "$100"
+      ],
+      "quotes": [
+        {
+          "text": "Best shoes (under $50) you can recommend?",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Beste schoenen onder de $50 die je kunt aanraden?"
+        },
+        {
+          "text": "I wore flats 2 days in a row and my feet where the size of basketballs when I was done!",
+          "source_id": "dfi0gyt",
+          "kind": "pain",
+          "nl_meaning": "Ik droeg twee dagen achter elkaar flats en mijn voeten waren daarna zo groot als basketballen!"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Budget < $50 = zool in goedkope schoen."
+    }
+  },
+  {
+    "post_id": "1ebj5eo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender met 3 jaar ervaring heeft al veel schoenen geprobeerd maar voeten doen nog steeds pijn tijdens diensten; zoekt zool of schoen die er niet orthopedisch uitziet.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "diverse werkschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Voeten doen nog steeds pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Altijd, met welke schoen ook.",
+          "source_id": "let5lr5"
+        },
+        {
+          "solution": "goede sokken, schoenen én inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Alles samen.",
+          "source_id": "leto6od"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Shoes for Crews",
+        "Birkenstock",
+        "Adidas",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "tried plenty of different shoes for working. But my feet are still killing me during my shifts",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Veel verschillende werkschoenen geprobeerd. Maar mijn voeten doen nog steeds vreselijk pijn tijdens mijn diensten."
+        },
+        {
+          "text": "Comfortable shoes and compression socks. Or uncomfortable shoes and compression socks.",
+          "source_id": "let5lr5",
+          "kind": "works",
+          "nl_meaning": "Comfortabele schoenen en compressiesokken. Of oncomfortabele schoenen en compressiesokken."
+        },
+        {
+          "text": "I hear insoles are the best way, but I’ve never bought any.",
+          "source_id": "let5l4z",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik hoor dat inlegzolen de beste manier zijn, maar ik heb er nooit gekocht."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Hoor dat zolen werken, nooit gekocht' = drempel; hoek 5 (zool + compressiesok)."
+    }
+  },
+  {
+    "post_id": "3z5aql",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Drive-thru 'four feet away'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "odzjz1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Amazon-medewerker stopt na bijna een jaar omdat de voeten 'schreeuwen'; hinkte naar de auto en huilde bij het zitten.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": "bijna 1 jaar",
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's van $12",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "8-10 uur voordat pijn begint.",
+          "source_id": "h43u74g"
+        },
+        {
+          "solution": "baan opzeggen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Thuiswerk.",
+          "source_id": "h43jzg7"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$12"
+      ],
+      "quotes": [
+        {
+          "text": "me limping to my car (because of my feet being unbearable to walk on) and crying as soon as I sit down took its toll on me",
+          "source_id": "h43ivog",
+          "kind": "impact_on_life",
+          "nl_meaning": "Hinkend naar mijn auto (omdat lopen ondraaglijk was) en huilen zodra ik zat: dat eiste zijn tol."
+        },
+        {
+          "text": "Your health is sooo much more important than any job or OT pay.",
+          "source_id": "h45paqj",
+          "kind": "impact_on_life",
+          "nl_meaning": "Je gezondheid is zóveel belangrijker dan welke baan of overuren ook."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voetpijn als reden om te stoppen: hoogste emotionele inzet. Hoek 1/2."
+    }
+  },
+  {
+    "post_id": "qv0df8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker ligt op bed met kloppende voeten van Nike Roshes; overweegt Adidas NMD.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Nike Roshe",
+          "category": "shoes",
+          "brand_or_product": "Nike",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Kloppende voeten.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Adidas Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "20-22 mijl per dienst, voeten bedankten me.",
+          "source_id": "hktu92x"
+        },
+        {
+          "solution": "Dr. Scholl's van Walmart",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Pijn van staan gaat weg.",
+          "source_id": "hktsrwi"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Adidas",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "currently laying down & my feet are throbbing from my Nike roshes",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik lig nu op bed en mijn voeten kloppen van mijn Nike Roshes."
+        },
+        {
+          "text": "The pain from standing all day goes away once you put them in your shoes.",
+          "source_id": "hktsrwi",
+          "kind": "works",
+          "nl_meaning": "De pijn van de hele dag staan verdwijnt zodra je ze in je schoenen legt."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Avondmoment (op bed, kloppende voeten) = advertentiemoment."
+    }
+  }
+]

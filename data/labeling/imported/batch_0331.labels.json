@@ -1,0 +1,476 @@
+[
+  {
+    "post_id": "1cbunk6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-'water spider' loopt 15 mijl (32.000 stappen) per nachtdienst van 10 uur; voeten 'canceled'; zoekt herstel.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee paar zolen halverwege wisselen + voetcrème",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Tip.",
+          "source_id": "l10w0we"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "10 hour Front half nights. And yes my feet hurt. Any remedies for recovery?",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Nachtdiensten van 10 uur. En ja, mijn voeten doen pijn. Tips voor herstel?"
+        },
+        {
+          "text": "Two pairs of insoles you switch out half way through the shift",
+          "source_id": "l10w0we",
+          "kind": "works",
+          "nl_meaning": "Twee paar inlegzolen die je halverwege de dienst wisselt."
+        },
+        {
+          "text": "no one else on this planet goes to the gym and works out for 10",
+          "source_id": "l11s607",
+          "kind": "impact_on_life",
+          "nl_meaning": "Niemand op deze planeet gaat 10 uur sporten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Halverwege dienst zolen wisselen = 2-pack argument (al vaker gezien)."
+    }
+  },
+  {
+    "post_id": "xclnyp",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerkers: voeten doen na het werk zo'n pijn dat ze moeten zitten; Zappos-'safety'-schoenen + 10 uur beton + 30k stappen.",
+      "regions": [
+        "whole_foot",
+        "ankle"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Kort antwoord.",
+          "source_id": "io6mlul"
+        },
+        {
+          "solution": "bredere, andere maat schoen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen klachten meer.",
+          "source_id": "io79pi9"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Timberland",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "is there any one person who’s feet don’t hurt so badly after work at this place",
+          "source_id": "io74lj0",
+          "kind": "impact_on_life",
+          "nl_meaning": "Is er één persoon hier wiens voeten na het werk níet zo'n pijn doen?"
+        },
+        {
+          "text": "Zappos ‘safety’ shoes + 10 hours on concrete floors + 30k steps",
+          "source_id": "io74lj0",
+          "kind": "pain",
+          "nl_meaning": "Zappos-'veiligheids'-schoenen + 10 uur op betonvloeren + 30k stappen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Is er iemand wiens voeten geen pijn doen?' = sociale bevestiging; formule schoen+beton+stappen."
+    }
+  },
+  {
+    "post_id": "qxvp6o",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Nieuwe Amazon-medewerker (dienst 6:00-16:30) ziet om 12 uur sterretjes; voeten begaven bijna in de gratis Zappos-werkschoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gratis Zappos-werkschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Een grap.",
+          "source_id": "post"
+        },
+        {
+          "solution": "custom orthese via podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Na scan.",
+          "source_id": "hldhcb8"
+        },
+        {
+          "solution": "Dr. Scholl's Gel Work + compressiesokken",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige die echt helpt.",
+          "source_id": "hlesrk8"
+        },
+        {
+          "solution": "Copper Fit sport insoles",
+          "category": "copper_or_magnetic",
+          "brand_or_product": "Copper Fit",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Werkten wonderen, $12 op Amazon.",
+          "source_id": "hle1y88"
+        },
+        {
+          "solution": "goedkope Reebok + goede zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "hlcccb2"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Dr. Scholl's",
+        "Copper Fit",
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": true,
+        "sentiment": "positive",
+        "summary_nl": "Copper Fit sport-zolen 'worked wonders' voor verloofde (via stiefvader), $12 op Amazon (tweedehands ervaring)."
+      },
+      "price_mentions": [
+        "12 bucks"
+      ],
+      "quotes": [
+        {
+          "text": "by the time 12pm hit I start seeing stars. My feet nearly gave out today",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Tegen 12 uur zie ik sterretjes. Mijn voeten begaven het vandaag bijna."
+        },
+        {
+          "text": "my step dad recommended using Copper fit sport insoles and they worked wonders for him, they are like 12 bucks on Amazon",
+          "source_id": "hle1y88",
+          "kind": "copper",
+          "nl_meaning": "Mijn stiefvader raadde Copper Fit sport-zolen aan en die deden wonderen voor hem; ze kosten zo'n 12 dollar op Amazon."
+        },
+        {
+          "text": "I’d probably recommend some cheaper Reebok shoes and then buy good insoles.",
+          "source_id": "hlcccb2",
+          "kind": "works",
+          "nl_meaning": "Ik zou goedkopere Reeboks aanraden en dan goede inlegzolen kopen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Koper in mond-tot-mond (familie-aanbeveling), prijsanker $12 voor concurrent; vergelijk met negatieve Copper Fit-review vandaag (1xjczfi)."
+    }
+  },
+  {
+    "post_id": "1w7ru5v",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Magazijnwerker die timmerman wil worden heeft zo'n hielpijn dat werken fysiek niet lukt; collega's herkennen het niet; voelt zich onrechtvaardig behandeld.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "construction"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "niet op beton lopen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Helpt veel.",
+          "source_id": "p7x7awx"
+        },
+        {
+          "solution": "dure boots ($200+)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Je kunt niet werken als je niet voor je voeten zorgt.",
+          "source_id": "p7xa2va"
+        },
+        {
+          "solution": "inlegzolen in boots + stretchen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpen veel.",
+          "source_id": "p7x9z6g"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$200"
+      ],
+      "quotes": [
+        {
+          "text": "I just simply want to work, and my feet hurt so much that I physically can't.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik wil gewoon werken, en mijn voeten doen zo'n pijn dat het fysiek niet gaat."
+        },
+        {
+          "text": "I ask my co workers if they have the same pain, and no one knows what I'm talking about. No one.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik vraag collega's of ze dezelfde pijn hebben, en niemand weet waar ik het over heb. Niemand."
+        },
+        {
+          "text": "I got insoles for my boots and they help a lot.",
+          "source_id": "p7x9z6g",
+          "kind": "works",
+          "nl_meaning": "Ik kocht inlegzolen voor mijn boots en die helpen veel."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eenzaamheid ('niemand begrijpt het') = herkenning-opening; 'ik wil gewoon werken'."
+    }
+  },
+  {
+    "post_id": "1eyi3ol",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Brede werkboots, Amerikaans gemaakt.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag zonder pijn."
+    }
+  },
+  {
+    "post_id": "1h8433s",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Leerlingen 'back on their feet'.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "1ia3ppp",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kapper (23, 2 jaar in het vak) voelt zijn voeten 'achteruitgaan'; wil steun, maar geen Hoka's ('squid').",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kapper",
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Doc Martens + Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "m97aamj"
+        },
+        {
+          "solution": "geen zachte sponzige schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Soft spongy hurt more.",
+          "source_id": "m97m400"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "On",
+        "Skechers",
+        "New Balance",
+        "Dr. Martens",
+        "Dr. Scholl's",
+        "Clove"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I can feel my feet deteriorating and I’m only 23 and have been barbering for 2 years",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik voel mijn voeten achteruitgaan en ik ben pas 23 en knip pas 2 jaar."
+        },
+        {
+          "text": "The soft spongy high arch shoes hurt more in the long run.",
+          "source_id": "m97m400",
+          "kind": "fails",
+          "nl_meaning": "De zachte, sponzige schoenen met hoge boog doen op termijn meer pijn."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuw beroep: kapper. Esthetiek (geen 'squid'-schoenen) + jong."
+    }
+  }
+]

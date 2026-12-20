@@ -1,0 +1,62 @@
+[
+  {
+    "post_id": "1q1ykbs",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "Postbode (CCA) vindt Hoka Bondi SR de beste schoenen ooit; paar ging ruim een jaar mee; zolen vervangen; dresscode zwart leer.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "postbode",
+      "situations": [
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste schoenen ooit, ruim een jaar.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Hoka Bondi SR are the best shoes I’ve owned.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Hoka Bondi SR zijn de beste schoenen die ik ooit heb gehad."
+        },
+        {
+          "text": "Which insoles did you use",
+          "source_id": "nx980rn",
+          "kind": "buying_trigger",
+          "nl_meaning": "Welke inlegzolen gebruikte je?"
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zolen vervangen in favoriete schoen = 'buitenkant goed, binnenkant op'."
+    }
+  }
+]

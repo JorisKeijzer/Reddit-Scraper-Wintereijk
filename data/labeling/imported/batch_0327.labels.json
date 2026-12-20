@@ -1,0 +1,267 @@
+[
+  {
+    "post_id": "1xjczfi",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Werknemer met fasciitis plantaris links (compensatie door slechte knie) loopt op beton en ladders; Copper Fit-zolen in Red Wings doen weinig.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "work_boots",
+        "construction"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Copper Fit inlegzolen",
+          "category": "copper_or_magnetic",
+          "brand_or_product": "Copper Fit",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Voelen alsof ze weinig doen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "custom zolen via podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige juiste antwoord.",
+          "source_id": "19rwbc5oxtb2c"
+        },
+        {
+          "solution": "Superfeet Green + stretchen",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Werkte voor mij.",
+          "source_id": "19rw5gpj1jl1g"
+        }
+      ],
+      "brands_mentioned": [
+        "Copper Fit",
+        "Red Wing",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": true,
+        "sentiment": "negative",
+        "summary_nl": "Copper Fit-zolen in werkboots doen weinig tegen fasciitis; reactie: 'mostly soft cushioning', voelt eerst fijn."
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I currently have copper fit insoles in my redwings but feel like they do very",
+          "source_id": "post",
+          "kind": "copper",
+          "nl_meaning": "Ik heb nu Copper Fit-zolen in mijn Red Wings, maar heb het gevoel dat ze heel weinig doen."
+        },
+        {
+          "text": "Copper Fit type insoles are mostly soft cushioning, which feels nice at first but doesn’t do much for plantar fasciitis.",
+          "source_id": "19rvslhix3sxx",
+          "kind": "copper",
+          "nl_meaning": "Copper Fit-achtige zolen zijn vooral zachte demping; voelt eerst fijn, maar doet weinig tegen fasciitis."
+        },
+        {
+          "text": "What usually helps more is something with a firm arch and a deep heel cup",
+          "source_id": "19rvslhix3sxx",
+          "kind": "works",
+          "nl_meaning": "Wat meestal meer helpt is iets met een stevige boog en een diepe hielkom."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "BELANGRIJK voor koper: concurrent Copper Fit wordt gezien als 'zachte demping zonder werking'. Positioneer koper als extra (frisheid), steun moet stevig zijn (stevige boog, diepe hielkom)."
+    }
+  },
+  {
+    "post_id": "1kr5c37",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Biohacking-protocol.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "euojqy",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Gevoelloze voeten bij hardlopen, veters te strak.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Veters, geen pijn/zool."
+    }
+  },
+  {
+    "post_id": "11srq1d",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Marathonloper krijgt 5 weken voor de race boogpijn die gedurende de dag erger wordt.",
+      "regions": [
+        "arch",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "golfbal rollen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Onder het bureau.",
+          "source_id": "jcf61ry"
+        },
+        {
+          "solution": "excentrische hieloefeningen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voeten versterken.",
+          "source_id": "jcf7wqo"
+        },
+        {
+          "solution": "rust",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Pauze hielp nooit.",
+          "source_id": "jcgalio"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just developed arch pain that becomes so painful as the day goes on.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik kreeg net boogpijn die in de loop van de dag steeds pijnlijker wordt."
+        },
+        {
+          "text": "Ive dealt with PF for years and taking time off from running has never helped it.",
+          "source_id": "jcgalio",
+          "kind": "fails",
+          "nl_meaning": "Ik heb al jaren fasciitis en rust nemen van hardlopen heeft nooit geholpen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sporter; minder kernpubliek."
+    }
+  },
+  {
+    "post_id": "b29jm9",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Echt blootsvoets hardlopen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Barefoot-techniek."
+    }
+  }
+]

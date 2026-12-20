@@ -1,0 +1,508 @@
+[
+  {
+    "post_id": "1ii84y1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Supermarktmedewerker draagt uit elkaar vallende zwarte schoenen die na lange tijd pijn doen; zoekt BIFL-werkschoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "supermarktmedewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee paar van $75 afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Rustdagen goed voor de zool.",
+          "source_id": "mb3ameg"
+        },
+        {
+          "solution": "Birkenstock Profi Birki",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "4 jaar zwaar gebruik.",
+          "source_id": "mb3lonk"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$150",
+        "$75"
+      ],
+      "quotes": [
+        {
+          "text": "instead of $150 for one pair of shoes, spend $75 each one two pairs and alternate wearing them.",
+          "source_id": "mb3ameg",
+          "kind": "works",
+          "nl_meaning": "In plaats van $150 voor één paar: koop twee paar van $75 en wissel af."
+        },
+        {
+          "text": "No shoe will be BIFL. Same as a mattress, you wear it down daily.",
+          "source_id": "mb3abw2",
+          "kind": "objection",
+          "nl_meaning": "Geen enkele schoen gaat een leven mee. Net als een matras slijt je hem dagelijks."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Rouleren-hoek weer bevestigd; matras-vergelijking bruikbaar."
+    }
+  },
+  {
+    "post_id": "1dw6v21",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Pantoffels zonder boogsteun.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen pijn."
+    }
+  },
+  {
+    "post_id": "1pwnvjn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Interventieradioloog in opleiding heeft elke dag na het werk pijnlijke voeten van staan met loodschort; Hoka goed voor lopen, niet voor staan.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "arts in opleiding",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "nw61aq1"
+        },
+        {
+          "solution": "Birkenstock London",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Winnaar na alle andere.",
+          "source_id": "nw4xtri"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Goed voor lopen, niet voor staan.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Birkenstock",
+        "Dansko",
+        "Calzuro",
+        "Oofos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "everyday after work my feet are killing me after standing with lead all day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Elke dag na het werk doen mijn voeten vreselijk pijn na de hele dag staan met een loodschort."
+        },
+        {
+          "text": "Birkenstock’s are the winner.",
+          "source_id": "nw4xtri",
+          "kind": "works",
+          "nl_meaning": "Birkenstocks zijn de winnaar."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Staan ≠ lopen: dempingsschoen faalt bij stilstaan; stevig voetbed (kurk) wint."
+    }
+  },
+  {
+    "post_id": "d2ii54",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Apotheker heeft Skechers, Nike, Adidas en Asics geprobeerd met inlegzolen en compressiesokken; rug en voeten doen pijn; wil nette schoenen.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "diverse sneakers + inlegzolen + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niets lijkt te helpen.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Nike",
+        "Adidas",
+        "Asics",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "nothing seems to help ...and i do have the insoles and compression sock",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Niets lijkt te helpen... en ik heb de inlegzolen en compressiesokken al."
+        },
+        {
+          "text": "Walmart won’t let you sit without a doctor’s note.",
+          "source_id": "f01ftgv",
+          "kind": "impact_on_life",
+          "nl_meaning": "Bij Walmart mag je niet zitten zonder doktersbriefje."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wil 'nice looking shoes' = hoek 4; zitverbod = werkgeverscontext."
+    }
+  },
+  {
+    "post_id": "1j5pbwy",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Apotheker heeft elke dag pijnlijke voeten van staan; On Cloudmonsters helpen niet; reacties: te zachte schoenen maken het erger.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "On Cloudmonster",
+          "category": "shoes",
+          "brand_or_product": "On",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpen niet.",
+          "source_id": "post"
+        },
+        {
+          "solution": "geen zachte schoenen; Sanita-klompen + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zachte schoenen killen me.",
+          "source_id": "mgj1cra"
+        }
+      ],
+      "brands_mentioned": [
+        "On",
+        "Adidas",
+        "Asics",
+        "Clarks",
+        "Sanita",
+        "Brooks",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet ache every single day by just standing, i currently have the onn cloud monsters but no help.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen elke dag pijn van alleen al staan; ik heb nu On Cloudmonsters, maar die helpen niet."
+        },
+        {
+          "text": "It's going to sound stupid, but shoes that are too soft absolutely kill me.",
+          "source_id": "mgiq1yr",
+          "kind": "fails",
+          "nl_meaning": "Het klinkt stom, maar te zachte schoenen slopen me echt."
+        },
+        {
+          "text": "the more cushion they have the more pain I'll be in.",
+          "source_id": "mgiq1yr",
+          "kind": "fails",
+          "nl_meaning": "Hoe meer demping, hoe meer pijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer stevig > zacht; 'hoe meer demping, hoe meer pijn' = sterke tegen-intuïtieve kop."
+    }
+  },
+  {
+    "post_id": "16a2ry9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Kok (34) heeft geen pijn op Birkenstocks op het werk, maar sneakers buiten het werk slopen zijn voeten.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock op werk",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "ouderenschoenen + Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Kan niet zonder.",
+          "source_id": "jz54ll4"
+        },
+        {
+          "solution": "Strassburg-sok (nachtspalk)",
+          "category": "night_splint",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Na 2 weken.",
+          "source_id": "jz5dz7s"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Dr. Scholl's",
+        "Xero"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "walking around in sneakers is absolutely killing my feet.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Rondlopen op sneakers sloopt mijn voeten echt."
+        },
+        {
+          "text": "I buy old people shoes and dr scholls inserts. I have kitchen clogs and I have inserts in those too.",
+          "source_id": "jz54ll4",
+          "kind": "works",
+          "nl_meaning": "Ik koop ouderenschoenen en Dr. Scholl's-zolen. In mijn keukenklompen heb ik ook zolen."
+        },
+        {
+          "text": "My 7yr old likes to tease me because she says I walk like a penguin when I get home.",
+          "source_id": "jz58cc1",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn dochter van 7 plaagt me dat ik als een pinguïn loop als ik thuiskom."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Loopt als een pinguïn' = beeldend; steun in álle schoenen, ook buiten het werk."
+    }
+  },
+  {
+    "post_id": "1r06xsq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Keukenmedewerker met platvoeten kreeg pijnlijke eeltplekken; podotherapeut adviseert betere schoenen.",
+      "regions": [
+        "forefoot",
+        "skin"
+      ],
+      "conditions": [
+        "flat_feet",
+        "calluses"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "hospitality"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi wide + Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Aanbeveling.",
+          "source_id": "o4gfhvx"
+        },
+        {
+          "solution": "Birkenstock Profi",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Minder vermoeidheid door licht gewicht.",
+          "source_id": "o4gbeo9"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Superfeet",
+        "Birkenstock",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "caused an incredible amount of pain everytime I would step and or put pressure on them.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Veroorzaakte ongelooflijk veel pijn telkens als ik erop stapte of er druk op zette."
+        },
+        {
+          "text": "For real, most dishwashers aren't paid enough for that",
+          "source_id": "o4hhyhj",
+          "kind": "objection",
+          "nl_meaning": "Echt, de meeste afwassers verdienen daar niet genoeg voor."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsbezwaar laagbetaalde keukenkrachten."
+    }
+  }
+]
