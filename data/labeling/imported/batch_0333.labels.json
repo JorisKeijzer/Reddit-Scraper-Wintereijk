@@ -1,0 +1,159 @@
+[
+  {
+    "post_id": "1pj4p66",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Wandelaarster (10k stappen per dag) krijgt van elk 'comfortabel' paar blaren, hielpijn of gepiep; wil demping (licht platvoeten), geen 'yoga mat na een maand', niet orthopedisch ogend en niet duur.",
+      "regions": [
+        "heel",
+        "toes",
+        "skin"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "squeaky",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "passen in loopwinkel + inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Gekregen bij fitting.",
+          "source_id": "ntb5ffb"
+        },
+        {
+          "solution": "Asics Gel",
+          "category": "shoes",
+          "brand_or_product": "Asics",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voetpijn helemaal weg.",
+          "source_id": "ntasec5"
+        },
+        {
+          "solution": "Hoka op advies podotherapeut",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Alleen nog Hoka's.",
+          "source_id": "ntaxbz4"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Altra",
+        "Hoka",
+        "Asics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "doesn’t feel like i’m walking on a yoga mat after a month",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Voelt na een maand niet alsof ik op een yogamat loop."
+        },
+        {
+          "text": "not shaped like orthopedic clogs (pls)",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Niet in de vorm van orthopedische klompen (alsjeblieft)."
+        },
+        {
+          "text": "just shoes that don’t make me think about my foot at all.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Gewoon schoenen waardoor ik helemaal niet aan mijn voet hoef te denken."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Yoga mat na een maand' = platgedrukt-probleem in eigen woorden; 'niet aan mijn voet denken' = belofte."
+    }
+  },
+  {
+    "post_id": "nwcmvm",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Reis voor zelfreflectie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "1rat00t",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Baas van 78 krijgt tenen geamputeerd.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werksituatie, medisch."
+    }
+  }
+]

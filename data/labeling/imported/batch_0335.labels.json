@@ -1,0 +1,250 @@
+[
+  {
+    "post_id": "1xjmz9l",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met hypermobiele voeten heeft pijn in de hele voet bij staan en lopen; zoekt 'relief'-schoenen voor dagen dat barefoot krampt en Birkenstocks te hard zijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "hypermobility"
+      ],
+      "diagnosed_by_professional": true,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstocks",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Te hard.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Altra",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Wat schokdemping, 30 dagen proef.",
+          "source_id": "19rw69j37ggsi"
+        },
+        {
+          "solution": "Lems",
+          "category": "shoes",
+          "brand_or_product": "Lems",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Breed, dikkere zool.",
+          "source_id": "19rwuohu0mrcx"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Altra",
+        "Hoka",
+        "Lems",
+        "Topo"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "have been suffering a lot from pain in all parts of my foot whenever I stand or walk",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb veel pijn in alle delen van mijn voet zodra ik sta of loop."
+        },
+        {
+          "text": "ALSO they've got a 30 day \"trial run\" if you buy through their we",
+          "source_id": "19rw69j37ggsi",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ook hebben ze een proefperiode van 30 dagen als je via hun website koopt."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Proefperiode verlaagt drempel; hypermobiel: niet té hard, niet té zacht."
+    }
+  },
+  {
+    "post_id": "1s9tg8w",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Incontinentie-inlegkruisjes in de langdurige zorg.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Einlagen' = incontinentiemateriaal, geen schoenzool."
+    }
+  },
+  {
+    "post_id": "1id21uq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Werknemer zoekt comfortabele Mary Janes voor werk; Dansko Fawna valt tegen; overweegt inserts en compressiesokken tegen voetpijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "office",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko Fawna",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Niet echt comfortabel.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Rothy's",
+        "Dr. Martens",
+        "Naot",
+        "Xero"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve also been looking into inserts and compression socks for foot pain.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik kijk ook naar inlegzolen en compressiesokken tegen voetpijn."
+        },
+        {
+          "text": "Pantyhose makes my skin sore so I’m concerned that i compression socks will do the same.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Van panty's gaat mijn huid zeer doen, dus ik ben bang dat compressiesokken hetzelfde doen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nette schoen + zool (hoek 4); bezwaar compressie."
+    }
+  },
+  {
+    "post_id": "1xx399h",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Amazon-medewerker (40, 260 lbs) had de eerste weken 'bijna verlammende' voetpijn bij 10-12 uur staan; twijfelde of hij uit de auto kon komen; deelt wat hielp.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "overweight",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "boots i.p.v. sneakers",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Bijna geen voetpijn.",
+          "source_id": "19soq6zv2ad9f"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Being on them literally for 10-12 hours was horrible and damn near crippling.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Er letterlijk 10-12 uur op staan was vreselijk en bijna verlammend."
+        },
+        {
+          "text": "Sometimes after driving home I was not sure I could make it out of the car because my feet hurt so ba",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Soms wist ik na het thuisrijden niet of ik uit de auto kon komen, zo'n pijn deden mijn voeten."
+        },
+        {
+          "text": "Your feet make your money. Invest in them.",
+          "source_id": "19sopvj5vq203",
+          "kind": "buying_trigger",
+          "nl_meaning": "Je voeten verdienen je geld. Investeer erin."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Your feet make your money' = sterke kop; auto-moment terugkerend beeld."
+    }
+  }
+]

@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 20 december 2026, op basis van 1.225 gelabelde threads, waarvan 763 relevant, en 1.658 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 21 december 2026, op basis van 1.255 gelabelde threads, waarvan 779 relevant, en 1.691 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+- **Kop "Your feet make your money" (21 december):** *"Your feet make your money. Invest in them."* (Amazon). Daarbij: *"Being on them literally for 10-12 hours was horrible and damn near crippling."* en *"Sometimes after driving home I was not sure I could make it out of the car because my feet hurt so ba"*. Zolen uit het schap: *"They might feel better to try on in the store but your back and legs will be just as worked by the end of your shift."*
 - **Voetpijn als reden om te stoppen (20 december):** *"me limping to my car (because of my feet being unbearable to walk on) and crying as soon as I sit down took its toll on me"* (Amazon, opgezegd). Een magazijnwerker: *"I just simply want to work, and my feet hurt so much that I physically can't."* en *"I ask my co workers if they have the same pain, and no one knows what I'm talking about. No one."*
 - **Drie keer dezelfde kop (19 december):** *"Never ever go frugal on anything between you and the ground or you and the elements."* (160+ upvotes) en *"Always invest in the things that go between you and the ground. Bed, shoes and tires."* Nieuwe magazijnmedewerker: *"I'm on concrete floors for 10-14 hours a day, the pain I have in my feet after a shift is literally unbearable."* Zijn koopvraag: *"Are they worth the price?"* Het resultaat dat het meest telt: *"I had custom insoles made and it allowed me to keep my job."*
 - **Magazijn, werkgeversschoen plus zool (18 december):** *"I've found inserts make the shoe far more comfortable. I don't even notice any foot discomfort"*. Sociale bevestiging: *"almost everyone's feet hurt."* Een leraar die nadenkt over ander werk: *"I’m feeling stuck between surgery and making a major change in my work."*
@@ -100,6 +101,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Kant-en-klaar wint van custom (18 december):** *"I have custom-made insoles from my podiatrist and these off-the-shelf insoles work better for me"*. Custom is voor incidenteel gebruik te duur: *"Just Googled them, they're like $400 from running stores"*.
 - **De duurzaamheidsvraag, letterlijk (19 december):** *"I got the dr Scholls inserts, and they’re good for about 2 months tops."* en *"I like my shoes and would love to find an insole that lasts a bit longer!"* (Walmart). Een verzorgende over schoenen van $160+: *"Do you guys have any similar suggestions for wide feet that don't require a car payment every couple of months?"*
 - **Meer demping, meer pijn (20 december):** *"It's going to sound stupid, but shoes that are too soft absolutely kill me."* en *"the more cushion they have the more pain I'll be in."* (apotheker). Een kapper van 23: *"The soft spongy high arch shoes hurt more in the long run."*
+- **De zool redt de verplichte veiligheidsschoen (21 december):** *"Anyone have suggestions I can try aside from quitting this profession?"* en daarna *"The birkenstock qs 700 paired with the vivobarefoot insole is a winner."* Een wandelaar over platgelopen demping: *"doesn’t feel like i’m walking on a yoga mat after a month"*.
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

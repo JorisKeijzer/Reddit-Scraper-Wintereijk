@@ -1,0 +1,173 @@
+[
+  {
+    "post_id": "tmep5t",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Pas afgestudeerde verpleegkundige heeft na elke dienst van 12 uur pijnlijke voeten tot de volgende dag; draagt oude schoenen (studentenbudget), geen compressiesokken; bunion links.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [
+        "bunion"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "schoenen elke 6-8 maanden vervangen, compressie, inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "i1xto83"
+        },
+        {
+          "solution": "compressiesokken (Sockwell)",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "i1xqr66"
+        },
+        {
+          "solution": "Altra",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Brede teenbox.",
+          "source_id": "i1y4g5p"
+        }
+      ],
+      "brands_mentioned": [
+        "Altra",
+        "Sockwell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Every time I get off my 12 hr shifts, my feet kills me and goes into the next day!",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Elke keer na mijn diensten van 12 uur slopen mijn voeten me, tot in de volgende dag!"
+        },
+        {
+          "text": "Change out your shoes every 6-8 months, use compression socks, try inserts",
+          "source_id": "i1xto83",
+          "kind": "works",
+          "nl_meaning": "Vervang je schoenen elke 6-8 maanden, gebruik compressiesokken, probeer inlegzolen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Startende verpleegkundige op studentenbudget = hoek 2."
+    }
+  },
+  {
+    "post_id": "pu68rw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Arts in opleiding met chronische fasciitis plantaris aan beide voeten; Clarks soms te hard; na uren staan zijn voeten 'gevoelloos en dood' en moet hij ze 's avonds terug masseren.",
+      "regions": [
+        "heel",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "arts in opleiding",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_hard"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Clarks",
+          "category": "shoes",
+          "brand_or_product": "Clarks",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Soms te hard.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige die gaan bij PF.",
+          "source_id": "he0vez7"
+        },
+        {
+          "solution": "Skechers memory foam",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Liefde voor memory foam-zool.",
+          "source_id": "he156c6"
+        }
+      ],
+      "brands_mentioned": [
+        "Clarks",
+        "Adidas",
+        "Dansko",
+        "Hoka",
+        "Birkenstock",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "after hours of standing my feet are numb and dead. I have to massage them back to life in the evening once I’m back home",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Na uren staan zijn mijn voeten gevoelloos en dood. 's Avonds thuis moet ik ze weer tot leven masseren."
+        },
+        {
+          "text": "Plantar fasciitis here. Only can wear Danskos",
+          "source_id": "he0vez7",
+          "kind": "works",
+          "nl_meaning": "Fasciitis plantaris hier. Kan alleen Danskos dragen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Avondmoment (voeten 'tot leven masseren')."
+    }
+  }
+]

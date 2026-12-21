@@ -1,0 +1,305 @@
+[
+  {
+    "post_id": "1jol40c",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Op zoek naar Reef-slippers.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag zonder pijn."
+    }
+  },
+  {
+    "post_id": "e05r7e",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Supermarktmedewerker loopt de hele dienst; versleet in een jaar twee paar Vans; zoekt betaalbare werkschoenen.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "supermarktmedewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Maken staan draaglijker, paar paar per jaar.",
+          "source_id": "f8c4p2o"
+        },
+        {
+          "solution": "twee paar rouleren",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Werkt echt.",
+          "source_id": "f8chgsv"
+        },
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen blaren meer.",
+          "source_id": "f8c8392"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans",
+        "Rockport",
+        "Clarks",
+        "Skechers",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have found that switching between pairs of shoes works best.",
+          "source_id": "f8chgsv",
+          "kind": "works",
+          "nl_meaning": "Ik merk dat wisselen tussen paren het best werkt."
+        },
+        {
+          "text": "I can't even stand 30 minutes without getting horrible blisters. However after putting Dr Scholls in soles I havent had one since.",
+          "source_id": "f8c8392",
+          "kind": "works",
+          "nl_meaning": "Ik kon nog geen 30 minuten staan zonder vreselijke blaren. Sinds ik Dr. Scholl's-zolen heb, geen enkele meer."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Rouleren opnieuw; 7 soorten zolen uitproberen en terugsturen = koopgedrag."
+    }
+  },
+  {
+    "post_id": "1rbsloo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Lasser/millwright heeft alleen pijn in werkboots (Timberland PRO en Red Wing), vooral aan de hiel.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "lasser",
+      "situations": [
+        "work_boots",
+        "construction"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Red Wing ovenvormbare zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Vormen zich naar je voet, ca. een jaar.",
+          "source_id": "o6tgrv5"
+        },
+        {
+          "solution": "achillespees stretchen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meerdere keren per dag.",
+          "source_id": "o6v7qug"
+        }
+      ],
+      "brands_mentioned": [
+        "Timberland",
+        "Red Wing",
+        "Ariat"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet have been really hurting, but only when I wear my work boots.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen echt pijn, maar alleen in mijn werkboots."
+        },
+        {
+          "text": "it’s basically a hardened Fiberglass sheet under foot these days in every brand of boot.",
+          "source_id": "o6u04f5",
+          "kind": "pain",
+          "nl_meaning": "Het is tegenwoordig in elk merk boot eigenlijk een geharde glasvezelplaat onder je voet."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Veiligheidsplaat maakt boots hard; zool als oplossing in verplichte boot."
+    }
+  },
+  {
+    "post_id": "1bbf8of",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Fabrieksmedewerker op betonvloer in Ariat-boots heeft nog nooit inlegzolen gebruikt; twijfelt tussen vier Dr. Scholl's-varianten.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "fabrieksmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Allemaal rommel.",
+          "source_id": "ku9hq6m"
+        },
+        {
+          "solution": "Timberland PRO-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "In elk paar boots, ongeëvenaard.",
+          "source_id": "ku9w0xd"
+        },
+        {
+          "solution": "anti-vermoeidheidsmat",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Vraag werkgever.",
+          "source_id": "ku8zxri"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Ariat",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "They might feel better to try on in the store but your back and legs will be just as worked by the end of your shift.",
+          "source_id": "ku9i83r",
+          "kind": "fails",
+          "nl_meaning": "In de winkel voelen ze misschien beter, maar aan het eind van je dienst zijn je rug en benen net zo kapot."
+        },
+        {
+          "text": "I’ve never used insoles before.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik heb nog nooit inlegzolen gebruikt."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Voelt goed in de winkel, niet na de dienst' = bezwaar tegen schapzolen; eerste-keer-koper."
+    }
+  },
+  {
+    "post_id": "i43fm0",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Schoenhoezen in covid-tijd.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen pijn."
+    }
+  }
+]

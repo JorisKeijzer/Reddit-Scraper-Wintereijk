@@ -1,0 +1,326 @@
+[
+  {
+    "post_id": "1lvhc8x",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Barefoot-loper gaf zichzelf fasciitis plantaris; vraagt naar herstel.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "zelfmassage met tennisbal/foamroller",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Goede ervaringen.",
+          "source_id": "n26095k"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I had good experiences with self-massage, Tennis ball or foam roll under your feet.",
+          "source_id": "n26095k",
+          "kind": "works",
+          "nl_meaning": "Ik had goede ervaringen met zelfmassage: tennisbal of foamroller onder je voeten."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Barefoot-blessure; weinig kernpubliek."
+    }
+  },
+  {
+    "post_id": "al7h7s",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hoe kwam je bij barefoot?",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Barefoot-anekdotes."
+    }
+  },
+  {
+    "post_id": "qt1wje",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Barefoot-liefhebber moet op werk een veiligheidsneus dragen en gaat door veel schoenen met spijt en pijn; overweegt van beroep te wisselen; vond Birkenstock QS700 + Vivobarefoot-zool.",
+      "regions": [
+        "toes",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "work_boots",
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight",
+        "arch_too_high",
+        "heel_too_high"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "diverse veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Spijt en pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstock QS700 + Vivobarefoot-zool",
+          "category": "otc_insole",
+          "brand_or_product": "Vivobarefoot",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Een winnaar.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Vivobarefoot"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've been going through so many different shoes just to end up with regret and pain",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik ga door zoveel verschillende schoenen en eindig steeds met spijt en pijn."
+        },
+        {
+          "text": "Anyone have suggestions I can try aside from quitting this profession?",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Heeft iemand tips, behalve stoppen met dit beroep?"
+        },
+        {
+          "text": "The birkenstock qs 700 paired with the vivobarefoot insole is a winner.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "De Birkenstock QS700 met de Vivobarefoot-zool is een winnaar."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer 'stoppen met beroep'; de zool maakte de verplichte schoen draaglijk."
+    }
+  },
+  {
+    "post_id": "172icu7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Starter met 7-8 uur staan/lopen, 5 dagen per week, wil 2-3 paar rouleren omdat voeten zweten; pijn aan hiel, buitenkant en tenen; voeten zwellen.",
+      "regions": [
+        "heel",
+        "toes",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Blundstone/Birkenstock Profi/Dansko",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Meest comfortabel op beton.",
+          "source_id": "k3x9say"
+        },
+        {
+          "solution": "gelzolen of hielinserts",
+          "category": "heel_cup_gel_pad",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Game changer voor bartender.",
+          "source_id": "k3xeiia"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Blundstone",
+        "Birkenstock",
+        "Dansko",
+        "Hoka",
+        "Merrell",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Looking to buy 2/3 as my feet sweat and I would like to wear others as previous ones air out.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik wil er 2-3 kopen omdat mijn voeten zweten en ik andere wil dragen terwijl de vorige luchten."
+        },
+        {
+          "text": "I strongly recommend gel insoles or heel inserts, as a full-time bartender for many years they were a game changer.",
+          "source_id": "k3xeiia",
+          "kind": "works",
+          "nl_meaning": "Ik raad gelzolen of hielinserts sterk aan; als fulltime bartender waren ze jarenlang een game changer."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Rouleren wegens zweet = koper (frisheid) + 2-pack."
+    }
+  },
+  {
+    "post_id": "6712ze",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met lang geleden ingezakte bogen zoekt slippers/sandalen met goede boogsteun onder $60.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Chaco",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Goede steun.",
+          "source_id": "dgmv8f9"
+        },
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Comfortabel staan, maar knie- en krampklachten bij sommigen.",
+          "source_id": "dgnqwi9"
+        }
+      ],
+      "brands_mentioned": [
+        "Scott Hawaii",
+        "Rainbow",
+        "Chaco",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$60"
+      ],
+      "quotes": [
+        {
+          "text": "the arches in my feet collapsed ages ago and for walking around to feel comfortable I need good arch support",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Mijn bogen zijn lang geleden ingezakt; om comfortabel te lopen heb ik goede boogsteun nodig."
+        },
+        {
+          "text": "they were the most comfortable sandals *to stand in* I've ever had, but the moment I needed to walk anywhere in them they caused all sorts of foot cramps and blisters.",
+          "source_id": "dgnqwi9",
+          "kind": "fails",
+          "nl_meaning": "Het waren de comfortabelste sandalen om in te staan, maar zodra ik moest lopen kreeg ik krampen en blaren."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zomer/sandalen-gat; staan vs lopen verschilt."
+    }
+  }
+]

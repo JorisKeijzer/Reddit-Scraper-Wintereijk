@@ -1,0 +1,173 @@
+[
+  {
+    "post_id": "dhaq7e",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Sporter met flexibele platvoeten droeg jaren orthesen; probeert nu barefoot schoenen; vraagt hoe lang pijn duurt.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running",
+        "sport"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthesen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Jaren gedragen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "barefoot overgang",
+          "category": "barefoot_minimal",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Kan nu uren lopen.",
+          "source_id": "f3nb8y6"
+        }
+      ],
+      "brands_mentioned": [
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My flat feet have been interfering with my running and basketball for a long time now.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn platvoeten zitten mijn hardlopen en basketbal al lang in de weg."
+        },
+        {
+          "text": "I used to wear flip flops in the kitchen when I started cooking because standing barefoot on tile would hurt.",
+          "source_id": "f3p9hd4",
+          "kind": "pain",
+          "nl_meaning": "Ik droeg slippers in de keuken, want blootsvoets op tegels staan deed pijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Barefoot-publiek: minder kernpubliek."
+    }
+  },
+  {
+    "post_id": "y97ovn",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefoot dagelijks, hardlopen op gewone schoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Looptechniek."
+    }
+  },
+  {
+    "post_id": "124s8xg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met neuroom van Morton merkt dat inlegzolen weinig doen; voet voelt alleen goed in schoenen met echte demping; zoekt zero-drop met demping.",
+      "regions": [
+        "forefoot",
+        "nerve"
+      ],
+      "conditions": [
+        "mortons_neuroma"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Doen niet veel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Altra",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Breedste aanbod gedempt zero-drop.",
+          "source_id": "je0l91k"
+        }
+      ],
+      "brands_mentioned": [
+        "Altra",
+        "Lems",
+        "Barebarics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "It looks like adding insoles doesn't do much for me and my foot only feels comfortable in shoes with proper cushioning.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Inlegzolen toevoegen doet weinig voor mij; mijn voet voelt alleen goed in schoenen met echte demping."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Neuroom: zool alleen helpt niet altijd; geen claims over neuroom."
+    }
+  }
+]
