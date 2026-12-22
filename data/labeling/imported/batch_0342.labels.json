@@ -1,0 +1,485 @@
+[
+  {
+    "post_id": "1h2h3xt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker vraagt welke sokken voeten droog en fris houden; spuit zolen met alcohol.",
+      "regions": [
+        "skin"
+      ],
+      "conditions": [
+        "foot_odor",
+        "sweaty_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "odor",
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "merino sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "lzj8e4m"
+        },
+        {
+          "solution": "zolen eruit en met alcohol spuiten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Eigen routine.",
+          "source_id": "lzjcpnl"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I usually just take my insoles out and spray them with alcohol.",
+          "source_id": "lzjcpnl",
+          "kind": "works",
+          "nl_meaning": "Meestal haal ik mijn zolen eruit en spuit ik ze met alcohol."
+        },
+        {
+          "text": "I’m not a sweaty person, just my feet unfortunately.",
+          "source_id": "lzjcpnl",
+          "kind": "pain",
+          "nl_meaning": "Ik zweet niet veel, alleen mijn voeten helaas."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geur in veiligheidsschoenen; zelf zolen desinfecteren = koperhoek (frisheid zonder gedoe)."
+    }
+  },
+  {
+    "post_id": "lscndq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Nieuwe Amazon-medewerker plaatst meme over kapotte voeten na eerste dagen; reacties herkennen het.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "betere schoenen + compressiesokken + inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Hielp 90%.",
+          "source_id": "gor9m6x"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I still feel that when I get out of the car after work.",
+          "source_id": "goqvqms",
+          "kind": "pain",
+          "nl_meaning": "Ik voel dat nog steeds als ik na het werk uit de auto stap."
+        },
+        {
+          "text": "I bought better shoes, compression socks and insoles. Helped 90%",
+          "source_id": "gor9m6x",
+          "kind": "works",
+          "nl_meaning": "Ik kocht betere schoenen, compressiesokken en inlegzolen. Hielp 90%."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Helped 90%' combinatie zool + compressie = bundel."
+    }
+  },
+  {
+    "post_id": "127tug3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Link over voetpijn voorkomen; Amazon-medewerkers klagen over verplichte veiligheidsschoenen: bloedende voeten, plantair fibroom, zolen gaan niet lang mee.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "verplichte veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Fibromen, kan nauwelijks lopen.",
+          "source_id": "jehu246"
+        },
+        {
+          "solution": "brede schoenen, maat groter, voetpoeder",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "jege59u"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I was doing just fine before they made us wear safety shoes.",
+          "source_id": "jegxi4p",
+          "kind": "fails",
+          "nl_meaning": "Ik deed het prima totdat ze ons veiligheidsschoenen lieten dragen."
+        },
+        {
+          "text": "my feet are starting to bleed again from shoes/insoles not lasting very long.",
+          "source_id": "jegcpcj",
+          "kind": "fails",
+          "nl_meaning": "Mijn voeten beginnen weer te bloeden omdat schoenen en zolen niet lang meegaan."
+        },
+        {
+          "text": "Safety shoes will make your feet hot.",
+          "source_id": "jege59u",
+          "kind": "pain",
+          "nl_meaning": "Van veiligheidsschoenen krijg je hete voeten."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplichte veiligheidsschoen = kern; duurzaamheid + hitte = koper/frisheid."
+    }
+  },
+  {
+    "post_id": "1xeoeql",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe magazijnmedewerker kreeg na 5 dagen in toegewezen schoenen paarse, kloppende voeten en drukplekken; manager wil schoenen niet ruilen.",
+      "regions": [
+        "toes",
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "toegewezen werkschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Paarse, kloppende voeten.",
+          "source_id": "post"
+        },
+        {
+          "solution": "dikke sokken + gelinserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "19rlzyizwmls5"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet are almost purple and pumping after i take them.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zijn bijna paars en kloppen als ik ze uittrek."
+        },
+        {
+          "text": "The manager told me she wont change my shoes",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "De manager zei dat ze mijn schoenen niet gaat ruilen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Toegewezen schoen zonder keuze = zool als enige eigen invloed."
+    }
+  },
+  {
+    "post_id": "1iimt86",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Leraren als bemanning van de Titanic.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "428ljo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Leraar na eerste volledige dag in de klas: kloppende, vreselijke voetpijn; zoekt professionele én comfortabele schoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dansko/Mephisto/Born",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Ook al lachen ze je uit.",
+          "source_id": "cz8gzfm"
+        },
+        {
+          "solution": "Clarks",
+          "category": "shoes",
+          "brand_or_product": "Clarks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "2 jaar en nog goed.",
+          "source_id": "cz8n0zo"
+        },
+        {
+          "solution": "Shoes for Crews",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Duur maar waard.",
+          "source_id": "cz8k39w"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Mephisto",
+        "Born",
+        "Clarks",
+        "Sanita",
+        "Shoes for Crews"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Just finished my first full day in the classroom and my feet are killing me!!! We are talking throbbing horrible pain here...",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Net mijn eerste volledige dag in de klas gehad en mijn voeten slopen me!!! Echt kloppende, vreselijke pijn..."
+        },
+        {
+          "text": "they're well worth the money when you're crawling home because of how bad your feet hurt.",
+          "source_id": "cz8k39w",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ze zijn het geld meer dan waard als je naar huis kruipt omdat je voeten zo'n pijn doen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste dag in de klas = hoek 2/4 (professioneel + comfort)."
+    }
+  },
+  {
+    "post_id": "qcd88d",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Postbode (CCA) loopt 10+ uur per dag, 6 dagen per week; kreeg plots hielpijn; liep op Advil door; vreest niet verder te kunnen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "postbode",
+      "situations": [
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Advil",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Hinkend doorgegaan.",
+          "source_id": "post"
+        },
+        {
+          "solution": "schoenen en inserts vaker vervangen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "500 mijl in minder dan 2 maanden.",
+          "source_id": "hhf9uy9"
+        },
+        {
+          "solution": "golfbal rollen + Epsomzout",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eigen ervaring.",
+          "source_id": "hhfcc6a"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I took Advil and limped through the day, finishing my hold down and an hour 30 extra.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik nam Advil en hinkte de dag door, en maakte nog anderhalf uur extra."
+        },
+        {
+          "text": "If this doesn't go away there is no way I can continue to push through it.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Als dit niet overgaat, kan ik echt niet meer doorgaan."
+        },
+        {
+          "text": "How often are you buying new shoes and new inserts?",
+          "source_id": "hhf8xa5",
+          "kind": "buying_trigger",
+          "nl_meaning": "Hoe vaak koop je nieuwe schoenen en nieuwe inserts?"
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vervangritme: 500 mijl in <2 maanden bij postbodes."
+    }
+  }
+]

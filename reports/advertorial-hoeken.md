@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 21 december 2026, op basis van 1.255 gelabelde threads, waarvan 779 relevant, en 1.691 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 22 december 2026, op basis van 1.285 gelabelde threads, waarvan 797 relevant, en 1.733 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -45,6 +45,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Patisserie-stagiaire (dag 5, 9 uur x 6 dagen):** de reacties geven het aanbod zelf: *"You need good insoles. And switch them out every couple.of months."* en *"Get 2 sets and switch them every other day"*.
 - **Cadeau-haakje (14 december):** een zorgassistent: *"I too was resistant due to the price but they made a huge difference. I also got them as a gift since my boyfriend knew I was too stingy to buy them."* Kopidee voor de feestdagen: "Het cadeau voor wie 12 uur op de been staat."
 - **"Ik ben geen watje" (16 december):** een nieuwe postbode: *"I’m not a bitch. Trust me. But my feet hurt so bad every day after work walking 15-20 miles."* Een magazijnstarter: *"my feet start to really hurt about after lunch."* Concurrent: gratis Protalus-zolen via Zappos voor Amazon-medewerkers.
+- **Eerste week, eerste dag (22 december):** een verzorgende: *"I just finished my first week as a CNA and my feet *a c h e* !!"*. Over dure merkschoenen: *"It felt like a nice comfortable shoe but it wasn't a magical moment of relief."* Een leraar: *"Just finished my first full day in the classroom and my feet are killing me!!! We are talking throbbing horrible pain here..."* Bij Target: *"I wore comfortable slippers on my first. day and they literally sent me back home."*
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -57,6 +58,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Zweet in werkboots (13 december):** een nieuwe mijnwerker: *"these 12-hour shifts are an absolute shocker for my feet."* en *"Anyone found a solid pair of socks that actually wicks moisture and doesn't just act like a sponge?"* Een kok: *"they won’t stink as bad if you give them time to dry by alternating."* Merino-sokken (Darn Tough) zijn hier de concurrent.
 - **Geur als sociaal probleem (19 december):** *"my hallways and room smell like cheese. Roommates aren't too happy either"* (bouw). Er staat ook een verwijderde vraag in de data: "Could shoe insoles made with copper prevent stinky socks?". Mensen zoeken dus zelf al naar koper tegen geur.
 - **Concurrent Copper Fit, beide kanten (20 december):** negatief in r/WorkBoots: *"Copper Fit type insoles are mostly soft cushioning, which feels nice at first but doesn’t do much for plantar fasciitis."* en *"What usually helps more is something with a firm arch and a deep heel cup"*. Positief via familie: *"my step dad recommended using Copper fit sport insoles and they worked wonders for him, they are like 12 bucks on Amazon"*. **Les:** een koperzool die vooral zacht is, wordt afgeschreven. Koper moet bovenop een stevige boog en een diepe hielkom komen, niet in plaats daarvan. Het prijsanker van de concurrent is ongeveer $12.
+- **Zolen zelf desinfecteren (22 december):** *"I usually just take my insoles out and spray them with alcohol."* en *"I’m not a sweaty person, just my feet unfortunately."* (Amazon). Over veiligheidsschoenen: *"Safety shoes will make your feet hot."*
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
 - **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
@@ -73,6 +75,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Spijt-haakje:** *"My hip and foot pain disappeared and tbh, I should have done this a decade ago."* (serveerster).
 - **Schaamte over 'oma-schoenen' (18 december):** een bruid met hielspoor schrijft *"I wear the grandma shoes most days without complaint, but I don’t want people staring at my feet"*. Belofte: de steun zit onzichtbaar in de schoen die je mooi vindt.
 - **Apotheek, verplicht zwart (19 december):** *"My work requires me to wear all black shoes but so far, all my shoes do not provide sufficient support for my feet."* en *"I always finish my shifts with painful feet."*
+- **Dresscode breekt de oplossing (22 december):** een barista moet door een nieuwe dresscode haar Skechers opgeven: *"one pair, i couldn’t even get through a whole day with them. they hurt so bad."* en *"i’m not worried about price. more so worried about COMFORT."* Een leraar met hielspoor: *"I use Reebok Club C 85 with insoles from Feetz. I don’t get flares up easily when I wear them, even after hours. It’s my go-to work combo."*
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)

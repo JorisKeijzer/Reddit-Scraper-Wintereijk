@@ -1,0 +1,487 @@
+[
+  {
+    "post_id": "1146ztn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Fysiotherapeut ziet veel patiënten met dubbelzijdige fasciitis plantaris en vraagt naar extra behandelopties; collega's: nachtspalk, vaak misdiagnose.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "nachtspalk",
+          "category": "night_splint",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Verrassend veel bewijs.",
+          "source_id": "j8ulfq9"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Night splints have a surprising amount of evidence supporting their use.",
+          "source_id": "j8ulfq9",
+          "kind": "works",
+          "nl_meaning": "Voor nachtspalken is verrassend veel bewijs."
+        },
+        {
+          "text": "But make sure they actually have plantar fasciitis as it is often misdiagnosed.",
+          "source_id": "j8ulfq9",
+          "kind": "objection",
+          "nl_meaning": "Maar zorg dat ze echt fasciitis plantaris hebben, want het wordt vaak verkeerd gediagnosticeerd."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Professionals: geen diagnoseclaims doen."
+    }
+  },
+  {
+    "post_id": "1jmelv5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe verzorgende (30+, wat zwaarder) heeft na de eerste week kapotte voeten; oude horecaboots deden toen geen pijn; Hoka en On geven geen verlichting.",
+      "regions": [
+        "heel",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verzorgende",
+      "situations": [
+        "healthcare_shift",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka en On",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Geen magisch moment van verlichting.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Verschil is krankzinnig.",
+          "source_id": "mkcu8lf"
+        },
+        {
+          "solution": "Brooks + inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Advies.",
+          "source_id": "mkb7lbj"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "On",
+        "Brooks",
+        "Vans",
+        "Asics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just finished my first week as a CNA and my feet *a c h e* !!",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb net mijn eerste week als verzorgende erop zitten en mijn voeten doen ZÓ'N pijn!"
+        },
+        {
+          "text": "It felt like a nice comfortable shoe but it wasn't a magical moment of relief.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Het voelde als een fijne, comfortabele schoen, maar het was geen magisch moment van verlichting."
+        },
+        {
+          "text": "The difference in my feet wearing them vs when not is insane",
+          "source_id": "mkcu8lf",
+          "kind": "works",
+          "nl_meaning": "Het verschil voor mijn voeten met of zonder is krankzinnig."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste week nieuwe baan (hoek 2); dure merkschoen geeft geen 'magisch moment'."
+    }
+  },
+  {
+    "post_id": "1wtjln4",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe Target-medewerker (fulfillment) werd naar huis gestuurd vanwege slippers; moet dichte harde schoenen; voeten doen pijn bij 20k stappen; zoekt goedkope comfortabele schoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "winkelmedewerker",
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi + rouleren",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn verdwenen.",
+          "source_id": "pcuqlcg"
+        },
+        {
+          "solution": "Hoka Bondi + compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Redden me.",
+          "source_id": "pcvr23q"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I wore comfortable slippers on my first. day and they literally sent me back home.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik droeg op mijn eerste dag comfortabele slippers en ze stuurden me letterlijk naar huis."
+        },
+        {
+          "text": "Don't cheap out on your shoes or you will regret it immensely",
+          "source_id": "pcuw5df",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bezuinig niet op je schoenen, anders krijg je daar enorm spijt van."
+        },
+        {
+          "text": "i have a few pairs that I alternate and my foot pains have really cleared up.",
+          "source_id": "pcuqlcg",
+          "kind": "works",
+          "nl_meaning": "Ik heb een paar paren die ik afwissel en mijn voetpijn is echt verdwenen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode + eerste dag; rouleren opnieuw."
+    }
+  },
+  {
+    "post_id": "1kged9t",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Starbucks-barista moet door nieuwe dresscode andere schoenen; geliefde Skechers Max Cushioning niet toegestaan; nieuwe paren doen zo'n pijn dat ze geen dag volhoudt.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "barista",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers Work Max Cushioning",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Direct comfortabel, 2 jaar.",
+          "source_id": "post"
+        },
+        {
+          "solution": "nieuwe dresscode-schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Geen hele dag vol te houden.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Work Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet overtuigd.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Mise met uitwisselbare zolen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Zolen wasbaar.",
+          "source_id": "mqyly58"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Crocs",
+        "Dr. Martens",
+        "Brooks",
+        "Hoka",
+        "Mise",
+        "Vessi"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "one pair, i couldn’t even get through a whole day with them. they hurt so bad.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Met één paar kwam ik niet eens een hele dag door. Ze deden zo'n pijn."
+        },
+        {
+          "text": "i’m not worried about price. more so worried about COMFORT.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik maak me geen zorgen om de prijs, meer om COMFORT."
+        },
+        {
+          "text": "i need to be able to stand and run around without pain.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik moet kunnen staan en rondrennen zonder pijn."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode breekt bestaande oplossing; zool verplaatsen naar toegestane schoen = hoek 4."
+    }
+  },
+  {
+    "post_id": "150i3jg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Amazon-medewerker tapet voeten na YouTube-video's en voelt groot verschil; minder wrijving; collega's: voeten 'killer by half time'.",
+      "regions": [
+        "toes",
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "medische tape",
+          "category": "taping",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Compleet verschil.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Epsomzout-voetbad",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Hielp peak overleven.",
+          "source_id": "js53c4u"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I started taping parts of my feet after watching some YouTube videos and I must say I feel a complete difference.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Ik begon delen van mijn voeten te tapen na wat YouTube-video's en ik voel echt een compleet verschil."
+        },
+        {
+          "text": "my feet are usually killer by half time and then my shift just drags on and on after lunch",
+          "source_id": "js401w4",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zijn meestal halverwege al kapot en daarna sleept mijn dienst zich maar voort na de lunch."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Halverwege de dienst' = moment waarop pijn begint; wisselzool-argument."
+    }
+  },
+  {
+    "post_id": "16wt3h9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker met platvoeten staat urenlang op één plek; ergomatten helpen maar beperkt; zoekt zolen of composite-toe schoenen.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Biofreeze/Icy Hot",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": false,
+          "reason": "Voor het werk smeren.",
+          "source_id": "k2yw9k1"
+        },
+        {
+          "solution": "schoenen uit in de lunch / tweede paar",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enorm verschil.",
+          "source_id": "k2z6vj4"
+        },
+        {
+          "solution": "ergomatten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpen maar beperkt.",
+          "source_id": "k2yva08"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Any suggestions for insoles or other comp toe shoes that are good for flat feet and just standing in one place primarily for hours.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Tips voor inlegzolen of andere veiligheidsschoenen voor platvoeten bij urenlang op één plek staan?"
+        },
+        {
+          "text": "I just really start to feel it in the middle and near the end of my shift. the mats help but only so much.",
+          "source_id": "k2yva08",
+          "kind": "pain",
+          "nl_meaning": "Ik voel het echt halverwege en tegen het eind van mijn dienst. De matten helpen, maar maar beperkt."
+        },
+        {
+          "text": "It's would feel even better if you had a 2nd pair of shoes to swap out at lunch.",
+          "source_id": "k2z6vj4",
+          "kind": "works",
+          "nl_meaning": "Het voelt nog beter als je in de lunch een tweede paar schoenen kunt aantrekken."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Staan op één plek; wissel in de lunch = 2-pack."
+    }
+  }
+]

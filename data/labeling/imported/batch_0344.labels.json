@@ -1,0 +1,281 @@
+[
+  {
+    "post_id": "1m72gdd",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bankdrukken als voeten de grond niet raken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sporttechniek."
+    }
+  },
+  {
+    "post_id": "yj8stt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met reuma en atypische jicht heeft pijn onder de middenvoetsbeentjes 'als lopen op een blauwe plek'; draagt al orthopedische zolen in zachte Hoka's.",
+      "regions": [
+        "forefoot"
+      ],
+      "conditions": [
+        "rheumatoid_arthritis",
+        "metatarsalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "orthopedische zolen in Hoka's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Pijn begon toch.",
+          "source_id": "iumsey1"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "It feels like I’m walking on a bruise below my 3rd and 4th toe",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het voelt alsof ik op een blauwe plek loop onder mijn derde en vierde teen."
+        },
+        {
+          "text": "It is stopping me from going on walks, the only exercis",
+          "source_id": "iun7qji",
+          "kind": "impact_on_life",
+          "nl_meaning": "Het weerhoudt me van wandelen, de enige beweging die ik nog doe."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Reuma: medisch, voorzichtig."
+    }
+  },
+  {
+    "post_id": "qhjj48",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Jicht in beide voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Jicht."
+    }
+  },
+  {
+    "post_id": "ppemkf",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Persoon met fibromyalgie heeft veel zolen en hiel/teensteun geprobeerd; Vicks + sokken 's nachts verlichtte branderige hielen.",
+      "regions": [
+        "heel",
+        "forefoot"
+      ],
+      "conditions": [
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "diverse inlegzolen en steunen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Al veel geprobeerd.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Vicks VapoRub + sokken 's nachts",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Branden in hielen gestopt.",
+          "source_id": "post"
+        },
+        {
+          "solution": "custom orthesen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eerst hard, na een week beter.",
+          "source_id": "hd3c2v3"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "have tried lots of insoles, heel/toe support etc.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Heb al veel inlegzolen, hiel- en teensteunen geprobeerd."
+        },
+        {
+          "text": "They are hard not very comfy for a week, then you feel better.",
+          "source_id": "hd3c2v3",
+          "kind": "works",
+          "nl_meaning": "Ze zijn een week hard en niet fijn, daarna voel je je beter."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Inloopweek benoemen bij stevige zool."
+    }
+  },
+  {
+    "post_id": "jpc3zt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met fibromyalgie zoekt steunende schoenen die als wolken voelen; nu 'als lopen op prikkeldraad'.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers memory foam",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levensveranderend op werk.",
+          "source_id": "gbeaxf1"
+        },
+        {
+          "solution": "Hoka + Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen voetpijn meer.",
+          "source_id": "gbebl7u"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Altra",
+        "Hoka",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Would be a vast improvement than feeling like walking barbed wire.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Zou een enorme verbetering zijn ten opzichte van het gevoel op prikkeldraad te lopen."
+        },
+        {
+          "text": "I hobble like an old lady because my feet hurt all the time",
+          "source_id": "gbe4bqj",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik strompel als een oude vrouw omdat mijn voeten altijd pijn doen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beeldtaal: prikkeldraad, strompelen als oude vrouw."
+    }
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "post_id": "12i8z2i",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Sandaaltips bij EDS.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "1048vik",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met hEDS, platte brede voeten: gelinserts met 'boogsteun' doen pijn en geven blaren; wil alles betalen, liefst stijlvol.",
+      "regions": [
+        "arch",
+        "skin"
+      ],
+      "conditions": [
+        "ehlers_danlos",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_high"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gelinserts met boogsteun",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijn en blaren, geen boog om te steunen.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Nike",
+        "Vans",
+        "Converse",
+        "New Balance",
+        "Hoka",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve tried all kinds of gel inserts but anything that has “arch support” just aches and causes blisters, because I have no arch to support!",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb allerlei gelinserts geprobeerd, maar alles met 'boogsteun' doet pijn en geeft blaren, want ik heb geen boog om te steunen!"
+        },
+        {
+          "text": "At this point I’ll pay any amount",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Op dit punt betaal ik elk bedrag."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Te hoge boog bij platvoeten = klacht arch_too_high; pasvorm-uitleg."
+    }
+  },
+  {
+    "post_id": "8hla8v",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Burgers met natte voeten (wateroverlast).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "a79788",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Droge voeten in Gelderland (waterbeheer).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "1skko0o",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Schoenen voor brede voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Pasvorm zonder pijn."
+    }
+  },
+  {
+    "post_id": "1ne4jl2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Leraar met fasciitis plantaris staat de hele dag; had in de zomer geen klachten, nu terug op school al ondraaglijke pijn; zoekt leuke sneakers die niet als hardloopschoen ogen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's sneakers + Powerstep Pinnacle",
+          "category": "otc_insole",
+          "brand_or_product": "Powerstep",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Al het derde paar.",
+          "source_id": "ndmaxzc"
+        },
+        {
+          "solution": "Reebok Club C + Feetz-zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen opflakkeringen, ook na uren.",
+          "source_id": "ndm8cpk"
+        },
+        {
+          "solution": "Kuru",
+          "category": "shoes",
+          "brand_or_product": "Kuru",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Complimenten op uiterlijk.",
+          "source_id": "ndmsfzs"
+        }
+      ],
+      "brands_mentioned": [
+        "Apogee",
+        "Kuru",
+        "Dr. Scholl's",
+        "Powerstep",
+        "Reebok",
+        "Feetz"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "over the summer I had zero pf flair ups or pain and now that I am back teaching I’m already in excruciating pain again",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Deze zomer had ik nul opflakkeringen of pijn, en nu ik weer lesgeef heb ik al weer ondraaglijke pijn."
+        },
+        {
+          "text": "I use Reebok Club C 85 with insoles from Feetz. I don’t get flares up easily when I wear them, even after hours. It’s my go-to work combo.",
+          "source_id": "ndm8cpk",
+          "kind": "works",
+          "nl_meaning": "Ik draag Reebok Club C 85 met zolen van Feetz. Ik krijg er niet snel opflakkeringen in, zelfs na uren. Mijn vaste werkcombinatie."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Tweede leraar met zomer-zonder-pijn (zie 18 dec): werkbelasting = oorzaak. Gewone sneaker + zool = hoek 4/6."
+    }
+  },
+  {
+    "post_id": "1nb4g0e",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Teenspreiders en barefoot bij bunion; geen tekst.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen inhoud."
+    }
+  }
+]
