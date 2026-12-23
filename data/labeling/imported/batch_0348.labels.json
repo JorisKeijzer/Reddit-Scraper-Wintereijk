@@ -1,0 +1,246 @@
+[
+  {
+    "post_id": "1o7er5d",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Hardloper op barefootschoenen heeft al 4-5 maanden scherpe voorvoetpijn (7/10); twijfelt of hij moet stoppen met barefoot.",
+      "regions": [
+        "forefoot"
+      ],
+      "conditions": [
+        "metatarsalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "barefootschoenen",
+          "category": "barefoot_minimal",
+          "brand_or_product": "Xero",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijn bij hardlopen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "twee weken rust en opbouwen",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Vaste aanpak.",
+          "source_id": "njnb66d"
+        }
+      ],
+      "brands_mentioned": [
+        "Xero",
+        "Vivobarefoot"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "In the last 1 month the pain has become more sharp and intense, on a scale of 1-10 its at about 7.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "De afgelopen maand is de pijn scherper en heviger geworden, ongeveer een 7 op 10."
+        },
+        {
+          "text": "Im not sure if I should continue wearing the barefoot shoes",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik weet niet of ik de barefootschoenen moet blijven dragen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Barefoot is niet voor iedereen; niet ons segment."
+    }
+  },
+  {
+    "post_id": "15khqit",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Xero-zolen glijden.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "1qqqbes",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Barefoot-hardloper had bijna een jaar fasciitis plantaris; na drie dagen 10 trappen op en af was de pijn verdwenen.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "running",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "traplopen (kuitbelasting)",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn weg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "kuitheffen en dynamisch rekken",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Na 2 jaar keerpunt.",
+          "source_id": "o2jc9xm"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "The pain was gone.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Maar er was niets. De pijn was weg."
+        },
+        {
+          "text": "Calves are a huge part of pf.",
+          "source_id": "o2j7hsd",
+          "kind": "works",
+          "nl_meaning": "Kuiten zijn een groot deel van fasciitis plantaris."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kuitoefeningen als bonus-tip in advertorial (geen wondermiddel claimen)."
+    }
+  },
+  {
+    "post_id": "18s0btr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Beveiliger op een bouwplaats werkt 12-uursdagen op grind en zoekt goedkope maar duurzame stalen-neusschoenen; hoge boog.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "beveiliger",
+      "situations": [
+        "construction",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee paar Skechers afwisselen",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Langer mee.",
+          "source_id": "kf4aepj"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Any shoe or boot you wear 6 days a week is going to get absolutely destroyed.",
+          "source_id": "kf4a5w8",
+          "kind": "objection",
+          "nl_meaning": "Elke schoen of laars die je 6 dagen per week draagt, gaat compleet kapot."
+        },
+        {
+          "text": "Two pair of Sketchers will serve you better than one pair of almost anything",
+          "source_id": "kf4aepj",
+          "kind": "buying_trigger",
+          "nl_meaning": "Twee paar Skechers dienen je beter dan één paar van bijna wat dan ook."
+        },
+        {
+          "text": "My granddad always said that there are three things you should never skimp on: shoes, tires, and mattresses.",
+          "source_id": "kf4t2af",
+          "kind": "buying_trigger",
+          "nl_meaning": "Mijn opa zei altijd: op drie dingen bezuinig je nooit: schoenen, banden en matrassen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "2-pack/rouleren; opa-wijsheid als kop."
+    }
+  }
+]

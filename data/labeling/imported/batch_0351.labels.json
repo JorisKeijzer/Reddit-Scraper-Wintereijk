@@ -1,0 +1,380 @@
+[
+  {
+    "post_id": "1whgz2s",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Kassamedewerker (16) staat 5 uur en loopt elke dag twee keer 25 minuten; voeten doen pijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kassamedewerker",
+      "situations": [
+        "retail",
+        "standing_work",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers werkschoenen + inserts",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eigen keuze.",
+          "source_id": "pa2xgir"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Hoka",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Felt like this for the first few weeks of working, you'll get used to it over time.",
+          "source_id": "pa2pe9y",
+          "kind": "objection",
+          "nl_meaning": "Zo voelde ik me de eerste weken van werken ook, je went er na een tijdje aan."
+        },
+        {
+          "text": "get  inserts and really good shoes.",
+          "source_id": "pa2ge91",
+          "kind": "works",
+          "nl_meaning": "Koop inserts en echt goede schoenen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Je went eraan' = bezwaar om te weerleggen."
+    }
+  },
+  {
+    "post_id": "kqxv8l",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Target-fulfillmentmedewerker heeft elke dag pijnlijke voeten, zelfs op vrije dagen; zoekt betaalbare werkschoenen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "hardloopschoenen + goede zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Elke 6 maanden vervangen.",
+          "source_id": "gi6c228"
+        },
+        {
+          "solution": "inlegzolen ipv nieuwe schoenen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "gi6gvqm"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Adidas",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet hurt every day and even on my off days lol.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen elke dag pijn, zelfs op mijn vrije dagen."
+        },
+        {
+          "text": "Insoles could help without buying an entire new pair of shoes.",
+          "source_id": "gi6gvqm",
+          "kind": "buying_trigger",
+          "nl_meaning": "Inlegzolen kunnen helpen zonder een heel nieuw paar schoenen te kopen."
+        },
+        {
+          "text": "I rather spend $150 on a good shoe that will last me a while than get a cheap shoe and have to deal with constant pain",
+          "source_id": "gi6krem",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik geef liever $150 uit aan een goede schoen die lang meegaat dan een goedkope en constant pijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zool als goedkoper alternatief voor nieuwe schoenen (hoek 4)."
+    }
+  },
+  {
+    "post_id": "ndw9fx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Target-fulfillmentmedewerker werkt 3 weken, voeten doen pijn, heeft al haar schoenen geprobeerd.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "eigen schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Alles geprobeerd.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Skechers walking",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Werkt goed.",
+          "source_id": "gyd5hm0"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Skechers",
+        "New Balance",
+        "Dr. Martens"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've been working in fullfilment for 3 weeks. My feet hurt and I've tried every shoe I own.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik werk 3 weken in fulfillment. Mijn voeten doen pijn en ik heb elke schoen geprobeerd die ik heb."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste weken nieuwe baan."
+    }
+  },
+  {
+    "post_id": "prif7i",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Target-medewerker heeft pijn van lopen en staan; schoen sneed in de enkel.",
+      "regions": [
+        "whole_foot",
+        "ankle",
+        "skin"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers memory foam",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "hdjaeat"
+        },
+        {
+          "solution": "Brooks",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "4-6 mijl per dienst.",
+          "source_id": "hdiwy0s"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Dr. Scholl's",
+        "Skechers",
+        "Asics",
+        "Brooks",
+        "On",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet hurt from walking and standing all day!",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen pijn van de hele dag lopen en staan!"
+        },
+        {
+          "text": "Dr Scholls are nice, but if you’re have bulky or wide feet they don’t work as well.",
+          "source_id": "hdjaeat",
+          "kind": "objection",
+          "nl_meaning": "Dr. Scholl's zijn prima, maar bij brede of grote voeten werken ze minder goed."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Breedte/pasvorm."
+    }
+  },
+  {
+    "post_id": "gmga2i",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Walmart-medewerker (21) heeft enorme voetpijn van staan en lopen; collega's: elke stap pijn, nieuwe schoenen hielpen niet.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet",
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "nieuwe schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpt niet.",
+          "source_id": "fr3gynh"
+        },
+        {
+          "solution": "Adidas NMD + PF-zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn genezen.",
+          "source_id": "fr3ika6"
+        },
+        {
+          "solution": "Walk-Hero zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Walk-Hero",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste $18.",
+          "source_id": "fr3iqh1"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "Walk-Hero"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "18 bucks"
+      ],
+      "quotes": [
+        {
+          "text": "Every step I take is painful.",
+          "source_id": "fr3gpgs",
+          "kind": "pain",
+          "nl_meaning": "Elke stap die ik zet doet pijn."
+        },
+        {
+          "text": "Yep, even bought new shoes and it doesn't help. The fast walking on hard floors in OGP is killing my feet.",
+          "source_id": "fr3gynh",
+          "kind": "fails",
+          "nl_meaning": "Ja, zelfs nieuwe schoenen gekocht en het helpt niet. Het snelle lopen op harde vloeren sloopt mijn voeten."
+        },
+        {
+          "text": "Best 18 bucks you’ll spend",
+          "source_id": "fr3iqh1",
+          "kind": "buying_trigger",
+          "nl_meaning": "De beste 18 dollar die je ooit uitgeeft."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe schoenen helpen niet → zool."
+    }
+  }
+]

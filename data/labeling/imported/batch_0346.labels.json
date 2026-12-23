@@ -1,0 +1,219 @@
+[
+  {
+    "post_id": "pzknp9",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Supershoe voor overpronatie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardloopschoenkeuze."
+    }
+  },
+  {
+    "post_id": "uvs3yr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Iemand zoekt schoenen voor de hele dag staan en lopen op beton; twijfelt tussen Hoka, Red Wing en Dansko.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "werkboots",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Niets verslaat werkboots.",
+          "source_id": "i9nopgd"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Red Wing",
+        "Dansko",
+        "Timberland PRO",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Tbh nothing beats actual workboots for standing all day.",
+          "source_id": "i9nopgd",
+          "kind": "works",
+          "nl_meaning": "Eerlijk: niets verslaat echte werkboots voor de hele dag staan."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beton = vaste context."
+    }
+  },
+  {
+    "post_id": "1wx9meg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Walmart-nachtdienstmedewerker (28) die overdag studeert heeft kapotte voeten, mogelijk fasciitis; te traag bevonden en mag niet van afdeling wisselen.",
+      "regions": [
+        "heel",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "tendinitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn weg.",
+          "source_id": "pdsqqfs"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Fasciitis zo goed als genezen.",
+          "source_id": "pdskgdv"
+        },
+        {
+          "solution": "twee lagen inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": false,
+          "reason": "Voet zit klem.",
+          "source_id": "pdsmtt7"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Superfeet",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet are fucked. It hurts to stand amd lay down.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zijn naar de knoppen. Staan en liggen doen allebei pijn."
+        },
+        {
+          "text": "I was told (after mentioning my foot pain) that I was too slow for the preferred pace",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Nadat ik mijn voetpijn noemde, kreeg ik te horen dat ik te traag was voor het gewenste tempo."
+        },
+        {
+          "text": "they're the only brand of OTC insoles that actually helped with the daily pain.",
+          "source_id": "pdskgdv",
+          "kind": "works",
+          "nl_meaning": "Het is het enige merk losse inlegzolen dat echt hielp tegen de dagelijkse pijn."
+        },
+        {
+          "text": "having to sets of insoles can actually hurt more than help.",
+          "source_id": "pdsmtt7",
+          "kind": "objection",
+          "nl_meaning": "Twee sets inlegzolen kan juist meer kwaad dan goed doen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Voetpijn kost je je beoordeling ('te traag'); niet stapelen, één goede zool."
+    }
+  },
+  {
+    "post_id": "1d8w16r",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Zappos-tegoed voor andere spullen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  }
+]

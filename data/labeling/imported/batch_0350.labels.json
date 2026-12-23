@@ -1,0 +1,463 @@
+[
+  {
+    "post_id": "1xgt860",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Partner zoekt cadeau: comfortabele antislip-schoenen voor vriend die in een restaurant de hele dag staat.",
+      "regions": [
+        "whole_foot",
+        "nerve"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn na 12 uur weg.",
+          "source_id": "19rqj3l01wt40"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Shoes for Crews",
+        "Orthofeet",
+        "Birkenstock",
+        "Blundstone",
+        "Dansko",
+        "Mise",
+        "Snibbs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "So what do you all use that doesn’t make your feet hurt?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Wat gebruiken jullie waar je voeten geen pijn van gaan doen?"
+        },
+        {
+          "text": "not only did this shoe eliminate the pain of being on my feet for 12hr",
+          "source_id": "19rqj3l01wt40",
+          "kind": "works",
+          "nl_meaning": "Deze schoen nam niet alleen de pijn weg van 12 uur op mijn voeten staan."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeau-koper (partner) = doelgroep rond feestdagen."
+    }
+  },
+  {
+    "post_id": "1hmsvs3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok zoekt upgrade voor keukenschoenen; iedereen heeft een andere mening.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste voor voeten.",
+          "source_id": "m3wholp"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Spyderco",
+        "Crocs",
+        "Birkenstock",
+        "Mise"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I choose comfort over style nowadays being in my 30s",
+          "source_id": "m3wtz8f",
+          "kind": "buying_trigger",
+          "nl_meaning": "Nu ik in de dertig ben, kies ik comfort boven stijl."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Terugkerende vraag in horeca."
+    }
+  },
+  {
+    "post_id": "13xgu3b",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Serveerster in nieuwe drukke baan heeft benen 'in brand' na een lange avond; vraagt hersteltips.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Volle dienst 30.000+ stappen.",
+          "source_id": "jmh55kb"
+        },
+        {
+          "solution": "compressiesokken + Oofos",
+          "category": "compression_socks",
+          "brand_or_product": "Oofos",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Advies.",
+          "source_id": "jmhn1n6"
+        },
+        {
+          "solution": "drogisterijzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet veel geholpen.",
+          "source_id": "jmifwv0"
+        }
+      ],
+      "brands_mentioned": [
+        "Oofos",
+        "Liquid IV"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "this morning my legs feel like they’re on fire.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Vanochtend voelen mijn benen alsof ze in brand staan."
+        },
+        {
+          "text": "Insoles. Saved my life, my legs, my feet, and my back.",
+          "source_id": "jmh55kb",
+          "kind": "works",
+          "nl_meaning": "Inlegzolen. Hebben mijn leven, mijn benen, mijn voeten en mijn rug gered."
+        },
+        {
+          "text": "I thought I had good shoes but was still aching a bit. Then got insoles.",
+          "source_id": "jmh55kb",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik dacht dat ik goede schoenen had, maar had nog steeds wat pijn. Toen kocht ik inlegzolen."
+        },
+        {
+          "text": "I’ve tried a couple but they haven’t helped a lot",
+          "source_id": "jmifwv0",
+          "kind": "fails",
+          "nl_meaning": "Ik heb er een paar geprobeerd, maar ze hielpen niet veel."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Goede schoenen maar toch pijn → zool' = kernboodschap."
+    }
+  },
+  {
+    "post_id": "1ayethd",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Serveerster moet hakken dragen in het restaurant van haar vriend; kan na lange weken nauwelijks lopen; vriend wil geen inlegzolen.",
+      "regions": [
+        "forefoot",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "hakken",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Kan nauwelijks lopen.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I feel like I can barely walk out",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik heb het gevoel dat ik nauwelijks nog naar buiten kan lopen."
+        },
+        {
+          "text": "I wanted to get some insoles, but my BF says I should try to get used to it first.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik wilde inlegzolen kopen, maar mijn vriend zegt dat ik er eerst aan moet wennen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bezwaar 'eerst wennen' weerleggen; dresscode."
+    }
+  },
+  {
+    "post_id": "1jzuv0t",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Man zoekt de beste inlegzolen voor zijn vrouw (serveerster), die bij elke dienst pijnlijke voeten heeft; twee Walmart-zolen van $15 hielpen niet; budget $30-100.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Walmart-zolen $15",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Op zoek naar iets beters.",
+          "source_id": "post"
+        },
+        {
+          "solution": "maatzolen podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Game-changer.",
+          "source_id": "mn91c31"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn na 8 uur op beton.",
+          "source_id": "mn9ae4k"
+        },
+        {
+          "solution": "Superfeet Orange",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "6-9 maanden.",
+          "source_id": "mn8zxez"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Superfeet",
+        "Birkenstock",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$15",
+        "$30-$100"
+      ],
+      "quotes": [
+        {
+          "text": "My wife’s feet are killing her every time she is at work.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "De voeten van mijn vrouw slopen haar elke keer dat ze werkt."
+        },
+        {
+          "text": "She’s tried two insoles products from Walmart (around $15 each) but I’m looking to get her something great.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ze heeft twee inlegzolen van Walmart geprobeerd (zo'n $15 per stuk), maar ik wil iets geweldigs voor haar."
+        },
+        {
+          "text": "They last around 6-9 months and are amazing",
+          "source_id": "mn8zxez",
+          "kind": "works",
+          "nl_meaning": "Ze gaan zo'n 6 tot 9 maanden mee en zijn geweldig."
+        },
+        {
+          "text": "I firmly believe in not cheaping out in anything between me and the ground.",
+          "source_id": "mn9cq5t",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik geloof heilig in niet bezuinigen op alles tussen mij en de grond."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner als koper met budget $30-100 = prijspunt; cadeauhoek."
+    }
+  },
+  {
+    "post_id": "1p1ksxa",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender (33) begint nieuwe baan van 40+ uur en voelt na lange diensten zijn voeten; draagt slecht passende antislip-Docs.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work",
+        "aging"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "echte werkboots (Red Wing)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Zachte basis is het probleem.",
+          "source_id": "npqx3vz"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "ECHT geholpen.",
+          "source_id": "npqs34d"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm really starting to feel it in my feet after those long shifts.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik begin het na die lange diensten echt in mijn voeten te voelen."
+        },
+        {
+          "text": "Your feet hurt bc you are on a squishy base and are lacking proper support.",
+          "source_id": "npqx3vz",
+          "kind": "objection",
+          "nl_meaning": "Je voeten doen pijn omdat je op een zachte basis staat en goede steun mist."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer 'zacht = pijn' (stevig > zacht)."
+    }
+  }
+]

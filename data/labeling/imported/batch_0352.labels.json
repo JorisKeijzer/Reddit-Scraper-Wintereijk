@@ -1,0 +1,128 @@
+[
+  {
+    "post_id": "va3txr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Walmart-nachtstocker in week 2 moest twee keer ziek melden; kroop naar de pauzeruimte; droeg al Hoka's met $60-scannerzolen.",
+      "regions": [
+        "heel",
+        "ankle"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka + $60 scannerzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Hoka",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Toch ondraaglijke pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Skechers $60",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Erger.",
+          "source_id": "ic130wk"
+        },
+        {
+          "solution": "lidocaïnespray",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt.",
+          "source_id": "ic03pws"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Skechers",
+        "Asics",
+        "Dr. Scholl's",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$130",
+        "$60"
+      ],
+      "quotes": [
+        {
+          "text": "I'm on week 2, and ive already had to call out once last week and once this week.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik zit in week 2 en heb me al twee keer ziek moeten melden."
+        },
+        {
+          "text": "I wasn't even able to walk back to the break room for lunch yesterday. I had to CRAWL in front of my coworkers",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Gisteren kon ik niet eens terug naar de pauzeruimte lopen. Ik moest KRUIPEN waar mijn collega's bij waren."
+        },
+        {
+          "text": "I was wearing brand new $130 Hoka sneakers with $60 insoles that I got from the foot scanning machine",
+          "source_id": "ic0fmi1",
+          "kind": "fails",
+          "nl_meaning": "Ik droeg gloednieuwe Hoka's van $130 met inlegzolen van $60 uit zo'n voetscanner."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterkste hoek-2-verhaal; ook dure combinatie faalt → eerlijk over gewenningsperiode."
+    }
+  },
+  {
+    "post_id": "uvawn4",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-meme over voetmassageapparaten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grappen."
+    }
+  }
+]

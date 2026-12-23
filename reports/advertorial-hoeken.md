@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 22 december 2026, op basis van 1.285 gelabelde threads, waarvan 797 relevant, en 1.733 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 23 december 2026, op basis van 1.315 gelabelde threads, waarvan 818 relevant, en 1.784 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -46,6 +46,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Cadeau-haakje (14 december):** een zorgassistent: *"I too was resistant due to the price but they made a huge difference. I also got them as a gift since my boyfriend knew I was too stingy to buy them."* Kopidee voor de feestdagen: "Het cadeau voor wie 12 uur op de been staat."
 - **"Ik ben geen watje" (16 december):** een nieuwe postbode: *"I’m not a bitch. Trust me. But my feet hurt so bad every day after work walking 15-20 miles."* Een magazijnstarter: *"my feet start to really hurt about after lunch."* Concurrent: gratis Protalus-zolen via Zappos voor Amazon-medewerkers.
 - **Eerste week, eerste dag (22 december):** een verzorgende: *"I just finished my first week as a CNA and my feet *a c h e* !!"*. Over dure merkschoenen: *"It felt like a nice comfortable shoe but it wasn't a magical moment of relief."* Een leraar: *"Just finished my first full day in the classroom and my feet are killing me!!! We are talking throbbing horrible pain here..."* Bij Target: *"I wore comfortable slippers on my first. day and they literally sent me back home."*
+- **Week 2, ziek gemeld (23 december):** een Walmart-stocker: *"I'm on week 2, and ive already had to call out once last week and once this week."* en *"I wasn't even able to walk back to the break room for lunch yesterday. I had to CRAWL in front of my coworkers"*. Een verzorgende: *"My heels have been hurting tremendously lately and it’s only my second day training as a CNA."* Bezwaar uit de reacties: *"Felt like this for the first few weeks of working, you'll get used to it over time."*
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -76,6 +77,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Schaamte over 'oma-schoenen' (18 december):** een bruid met hielspoor schrijft *"I wear the grandma shoes most days without complaint, but I don’t want people staring at my feet"*. Belofte: de steun zit onzichtbaar in de schoen die je mooi vindt.
 - **Apotheek, verplicht zwart (19 december):** *"My work requires me to wear all black shoes but so far, all my shoes do not provide sufficient support for my feet."* en *"I always finish my shifts with painful feet."*
 - **Dresscode breekt de oplossing (22 december):** een barista moet door een nieuwe dresscode haar Skechers opgeven: *"one pair, i couldn’t even get through a whole day with them. they hurt so bad."* en *"i’m not worried about price. more so worried about COMFORT."* Een leraar met hielspoor: *"I use Reebok Club C 85 with insoles from Feetz. I don’t get flares up easily when I wear them, even after hours. It’s my go-to work combo."*
+- **Goede schoenen, toch pijn (23 december):** *"I thought I had good shoes but was still aching a bit. Then got insoles."* en *"Insoles could help without buying an entire new pair of shoes."* Waarom dun moet: *"My husband bought me nice insoles, but now my big toes feel sore from feeling pinched"*.
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)
@@ -105,6 +107,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **De duurzaamheidsvraag, letterlijk (19 december):** *"I got the dr Scholls inserts, and they’re good for about 2 months tops."* en *"I like my shoes and would love to find an insole that lasts a bit longer!"* (Walmart). Een verzorgende over schoenen van $160+: *"Do you guys have any similar suggestions for wide feet that don't require a car payment every couple of months?"*
 - **Meer demping, meer pijn (20 december):** *"It's going to sound stupid, but shoes that are too soft absolutely kill me."* en *"the more cushion they have the more pain I'll be in."* (apotheker). Een kapper van 23: *"The soft spongy high arch shoes hurt more in the long run."*
 - **De zool redt de verplichte veiligheidsschoen (21 december):** *"Anyone have suggestions I can try aside from quitting this profession?"* en daarna *"The birkenstock qs 700 paired with the vivobarefoot insole is a winner."* Een wandelaar over platgelopen demping: *"doesn’t feel like i’m walking on a yoga mat after a month"*.
+- **De partner koopt (23 december):** *"She’s tried two insoles products from Walmart (around $15 each) but I’m looking to get her something great."* met een budget van $30-100. Ook een vriendin die schoenen zoekt voor haar kok: *"So what do you all use that doesn’t make your feet hurt?"*
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

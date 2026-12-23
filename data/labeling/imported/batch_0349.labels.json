@@ -1,0 +1,319 @@
+[
+  {
+    "post_id": "1nt7pit",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Teenloper met platvoeten koopt voor de derde keer werkzolen; dure zolen hielpen niet, slijten door bij de middenvoet; na 8 uur 'martelwerktuig'.",
+      "regions": [
+        "forefoot",
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive",
+        "no_effect",
+        "flattened_wore_out",
+        "arch_too_high"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "dure inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Alleen bankrekening leeg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "orthopedische maatzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "ngrqco7"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I got told by everybody to go big or go home with the prices, but it's done nothing but kill my bank account.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Iedereen zei: ga voor het dure spul, maar het heeft alleen mijn bankrekening gesloopt."
+        },
+        {
+          "text": "After a single 8 hour shift, they feel like they've been stretched on a medieval torture device.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na één dienst van 8 uur voelen ze alsof ze op een middeleeuws martelwerktuig zijn uitgerekt."
+        },
+        {
+          "text": "What are some good soles that do not feature weird arching",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Welke zolen hebben geen rare boog?"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Duur = beter' werkt niet; boog-afkeer."
+    }
+  },
+  {
+    "post_id": "6in6zl",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Duurzame schoen voor 6 mijl per dag.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Slijtage, geen pijn."
+    }
+  },
+  {
+    "post_id": "7h3qww",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Goedkoop eten zonder keuken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking 'back on my feet'."
+    }
+  },
+  {
+    "post_id": "1wx8c88",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Verpleegkundige (44, lupus en EDS) werkt 12-uursdiensten; compressiesokken en nieuwe zolen helpen onvoldoende, grote tenen knellen; elke avond een uur voetbad en toch pijn.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [
+        "lupus",
+        "ehlers_danlos"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Voeten doen nog pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "inlegzolen van partner",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Grote tenen knellen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Epsomzout-voetbad",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Elke dag pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "niet twee diensten dezelfde schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Demping moet herstellen.",
+          "source_id": "pdvntat"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Dansko",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My husband bought me nice insoles, but now my big toes feel sore from feeling pinched",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Mijn man kocht mooie inlegzolen voor me, maar nu doen mijn grote tenen pijn omdat ze knellen."
+        },
+        {
+          "text": "I already recommend to new nurses to not wear the same shoes two shifts in a row. The padding needs time to reinflate.",
+          "source_id": "pdvntat",
+          "kind": "works",
+          "nl_meaning": "Ik raad nieuwe verpleegkundigen al aan om niet twee diensten achter elkaar dezelfde schoenen te dragen. De demping heeft tijd nodig om te herstellen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dikke zool → knellende tenen (dun is eis); rouleren door verpleegkundigen bevestigd; cadeau door partner."
+    }
+  },
+  {
+    "post_id": "14dzxli",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Verzorgende in opleiding heeft na twee dagen al enorme hielpijn en ziet zichzelf het werk niet volhouden.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verzorgende",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "4 dagen zonder pijnlijke voeten.",
+          "source_id": "jou58go"
+        },
+        {
+          "solution": "Dansko + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Hield me goed.",
+          "source_id": "jot1vec"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Clove",
+        "Dansko",
+        "Sole",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My heels have been hurting tremendously lately and it’s only my second day training as a CNA.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn hielen doen enorm pijn en het is pas mijn tweede opleidingsdag als verzorgende."
+        },
+        {
+          "text": "I can’t see myself lasting doing certain tasks because of my heel pain.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik zie mezelf bepaalde taken niet volhouden door mijn hielpijn."
+        },
+        {
+          "text": "I couldn't believe the difference between Hokas and ordinary sneakers.",
+          "source_id": "jou58go",
+          "kind": "works",
+          "nl_meaning": "Ik kon het verschil tussen Hoka's en gewone sneakers niet geloven."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Weer 'eerste dagen nieuwe baan' (hoek 2)."
+    }
+  }
+]
