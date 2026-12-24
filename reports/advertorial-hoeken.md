@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 23 december 2026, op basis van 1.315 gelabelde threads, waarvan 818 relevant, en 1.784 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 24 december 2026, op basis van 1.345 gelabelde threads, waarvan 831 relevant, en 1.812 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,8 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+
+- **De laatste uren (24 december):** *"I'm usually fine until the last 3 hours of shift then it's just unbearable."* en *"I can't believe this place has ruined by body in such a short time."* (Amazon). Wat hielp: *"that's been more helpful for me than shoes or most anything i have tried for my pain."*
 - **Kop "Your feet make your money" (21 december):** *"Your feet make your money. Invest in them."* (Amazon). Daarbij: *"Being on them literally for 10-12 hours was horrible and damn near crippling."* en *"Sometimes after driving home I was not sure I could make it out of the car because my feet hurt so ba"*. Zolen uit het schap: *"They might feel better to try on in the store but your back and legs will be just as worked by the end of your shift."*
 - **Voetpijn als reden om te stoppen (20 december):** *"me limping to my car (because of my feet being unbearable to walk on) and crying as soon as I sit down took its toll on me"* (Amazon, opgezegd). Een magazijnwerker: *"I just simply want to work, and my feet hurt so much that I physically can't."* en *"I ask my co workers if they have the same pain, and no one knows what I'm talking about. No one."*
 - **Drie keer dezelfde kop (19 december):** *"Never ever go frugal on anything between you and the ground or you and the elements."* (160+ upvotes) en *"Always invest in the things that go between you and the ground. Bed, shoes and tires."* Nieuwe magazijnmedewerker: *"I'm on concrete floors for 10-14 hours a day, the pain I have in my feet after a shift is literally unbearable."* Zijn koopvraag: *"Are they worth the price?"* Het resultaat dat het meest telt: *"I had custom insoles made and it allowed me to keep my job."*
@@ -78,6 +80,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Apotheek, verplicht zwart (19 december):** *"My work requires me to wear all black shoes but so far, all my shoes do not provide sufficient support for my feet."* en *"I always finish my shifts with painful feet."*
 - **Dresscode breekt de oplossing (22 december):** een barista moet door een nieuwe dresscode haar Skechers opgeven: *"one pair, i couldn’t even get through a whole day with them. they hurt so bad."* en *"i’m not worried about price. more so worried about COMFORT."* Een leraar met hielspoor: *"I use Reebok Club C 85 with insoles from Feetz. I don’t get flares up easily when I wear them, even after hours. It’s my go-to work combo."*
 - **Goede schoenen, toch pijn (23 december):** *"I thought I had good shoes but was still aching a bit. Then got insoles."* en *"Insoles could help without buying an entire new pair of shoes."* Waarom dun moet: *"My husband bought me nice insoles, but now my big toes feel sore from feeling pinched"*.
+- **Nederlandse stem (24 december):** *"Mijn probleem is dus dat ik steunzooltjes heb, een grote maat, grote voorvoeten en platvoeten."* en *"Koop in ieder geval niet bij winkels die zeggen 'je gaat er na het inlopen wel inpassen'."* (r/thenetherlands, nette schoenen).
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)

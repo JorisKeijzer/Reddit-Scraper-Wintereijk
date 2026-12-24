@@ -1,0 +1,383 @@
+[
+  {
+    "post_id": "1kgd0u1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker staat 10 uur en heeft de laatste 3 uur van de dienst ondraaglijke pijn; nieuwe zolen moeten nog inlopen.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "half maatje groter + Dr. Scholl's hielkussens",
+          "category": "heel_cup_gel_pad",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Tijd om te wennen.",
+          "source_id": "mqxxxfy"
+        },
+        {
+          "solution": "goede inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meer dan schoenen.",
+          "source_id": "mqyh0xd"
+        },
+        {
+          "solution": "steroïde-injecties",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Lichaam gesloopt.",
+          "source_id": "mqzvqz8"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Orthofeet",
+        "Airwalk",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm usually fine until the last 3 hours of shift then it's just unbearable.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Meestal gaat het goed tot de laatste 3 uur van de dienst, dan is het gewoon ondraaglijk."
+        },
+        {
+          "text": "i remember my feet KILLING me to the point of tears for weeks",
+          "source_id": "mqxxxfy",
+          "kind": "pain",
+          "nl_meaning": "Ik weet nog dat mijn voeten me wekenlang tot tranen toe SLOOPTEN."
+        },
+        {
+          "text": "I can't believe this place has ruined by body in such a short time.",
+          "source_id": "mqzvqz8",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik kan niet geloven dat deze plek mijn lichaam in zo'n korte tijd heeft gesloopt."
+        },
+        {
+          "text": "that's been more helpful for me than shoes or most anything i have tried for my pain.",
+          "source_id": "mqyh0xd",
+          "kind": "works",
+          "nl_meaning": "Dat heeft me meer geholpen dan schoenen of bijna alles wat ik tegen de pijn heb geprobeerd."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Laatste 3 uur' = pijnmoment; zool > schoen."
+    }
+  },
+  {
+    "post_id": "llsuu8",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Leraren over drie voet afstand (corona).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Maat 'feet'."
+    }
+  },
+  {
+    "post_id": "y8fyg8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Leraar vraagt of voetpijn ooit beter wordt (post verwijderd); reacties: betere schoenen, matten, zitten is niet lui, boogsteun.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "betere schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Merk het nauwelijks.",
+          "source_id": "iszxozm"
+        },
+        {
+          "solution": "rubber matten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Groot verschil.",
+          "source_id": "iszu3i1"
+        },
+        {
+          "solution": "boogsteun (Skechers)",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Nooit geweten dat het uitmaakte.",
+          "source_id": "it04v7s"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I second getting better shoes. Spend the money for a good pair or two.",
+          "source_id": "iszw8g8",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik sluit me aan: koop betere schoenen. Geef het geld uit aan een of twee goede paren."
+        },
+        {
+          "text": "I never knew that arch support would actually matter for me, until I started teaching.",
+          "source_id": "it04v7s",
+          "kind": "works",
+          "nl_meaning": "Ik wist nooit dat boogsteun voor mij echt uitmaakte, tot ik ging lesgeven."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Leraar ontdekt boogsteun pas in het beroep."
+    }
+  },
+  {
+    "post_id": "y2dek9",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kapper (2 maanden in eerste zaak) zoekt schoenen voor de hele dag staan; extra eis: geen haar verzamelen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kapper",
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet Blue / Amazon-zolen met boogsteun",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "is2r0kf"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Vans",
+        "Hoka",
+        "Nike",
+        "Converse",
+        "Skechers",
+        "Superfeet",
+        "Blundstone"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I would use insoles. Find one that works best for you.",
+          "source_id": "is2r0kf",
+          "kind": "works",
+          "nl_meaning": "Ik zou inlegzolen gebruiken. Zoek degene die voor jou het beste werkt."
+        },
+        {
+          "text": "Plus they don't collect hair so that's a plus",
+          "source_id": "is2egra",
+          "kind": "buying_trigger",
+          "nl_meaning": "En ze verzamelen geen haar, dat is een plus."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuw beroep: kappers (staan + hygiëne)."
+    }
+  },
+  {
+    "post_id": "1s0emi8",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Stewardessen over blote voeten van passagiers.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Etiquette."
+    }
+  },
+  {
+    "post_id": "oalhay",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Beveiliger kon vroeger 14 uur op Bates-boots; na de coronaperiode zittend werk houdt hij het nu geen uur meer uit; dikke wollen sokken helpen niet.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "beveiliger",
+      "situations": [
+        "standing_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Bates-boots",
+          "category": "shoes",
+          "brand_or_product": "Bates",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Voeten schreeuwen na een uur.",
+          "source_id": "post"
+        },
+        {
+          "solution": "dikke wollen sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpen niet.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Bates",
+        "Rockport",
+        "Nike",
+        "Adidas",
+        "Salomon",
+        "Haix",
+        "Solovair"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I can't be on my feet for more than an hour without my feet screaming",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik kan niet langer dan een uur staan zonder dat mijn voeten schreeuwen."
+        },
+        {
+          "text": "these are about the only things that don’t have me wanting to saw my feet off at the ankle when I get home.",
+          "source_id": "h3i7s33",
+          "kind": "pain",
+          "nl_meaning": "Dit is zo ongeveer het enige waarbij ik mijn voeten niet bij de enkel wil afzagen als ik thuiskom."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Terug naar staand werk na periode zitten = nieuw-op-je-voeten-moment."
+    }
+  }
+]

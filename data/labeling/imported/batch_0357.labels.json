@@ -1,0 +1,216 @@
+[
+  {
+    "post_id": "1cpmwtt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe Amazon-medewerker vraagt welke Zappos-schoenen het comfortabelst zijn; wil later inlegzolen kopen.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok Fusion Flexweave",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Derde paar.",
+          "source_id": "l3m66x6"
+        },
+        {
+          "solution": "Keen Utility",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voeten voelen goed.",
+          "source_id": "l3lvvul"
+        },
+        {
+          "solution": "composietneus Flexweave",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Drukt op grote tenen.",
+          "source_id": "l3mswwq"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Keen",
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I plan on getting insoles eventually for wtv shoes I get.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik ben van plan om uiteindelijk inlegzolen te kopen voor welke schoenen ik ook neem."
+        },
+        {
+          "text": "I been here 6years all of them sucks still haven’t been able to find a good pair lol",
+          "source_id": "l3lryfn",
+          "kind": "fails",
+          "nl_meaning": "Ik werk hier 6 jaar, ze zijn allemaal waardeloos, nog steeds geen goed paar gevonden."
+        },
+        {
+          "text": "the composite toe box was digging into the side of my big toes causing lots of pain.",
+          "source_id": "l3mswwq",
+          "kind": "pain",
+          "nl_meaning": "De composietneus drukte in de zijkant van mijn grote tenen en deed veel pijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgever betaalt schoen (Zappos), zool zelf kopen = aanvulling."
+    }
+  },
+  {
+    "post_id": "7ybay7",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Riool camera-inspectie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Maat 'feet'."
+    }
+  },
+  {
+    "post_id": "3a1fea",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Krampen bij hardlopen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sport."
+    }
+  },
+  {
+    "post_id": "eqijxc",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Nike Zoomfly eerste run.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sport."
+    }
+  },
+  {
+    "post_id": "da3gjb",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Zero-drop met demping.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  }
+]

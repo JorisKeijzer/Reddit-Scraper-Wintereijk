@@ -1,0 +1,504 @@
+[
+  {
+    "post_id": "1l12nr5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met fibromyalgie voelt bij lopen 'rauwe zenuwen zonder demping'; algemene zolen werken niet; moet verhuizen terwijl moeder stervende is.",
+      "regions": [
+        "whole_foot",
+        "nerve"
+      ],
+      "conditions": [
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "veel demping, ook binnen (Hoka, Oofos)",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Grote aanpassing.",
+          "source_id": "mvi0h4b"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpt veel.",
+          "source_id": "mvj1byn"
+        },
+        {
+          "solution": "magnesiumolie",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Draaglijker.",
+          "source_id": "mvi5a90"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Oofos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet feel like I'm walking on raw nerves without any padding.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten voelen alsof ik op rauwe zenuwen loop zonder enige demping."
+        },
+        {
+          "text": "I've tried looking into cushioned shoes and insoles.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb gekeken naar schoenen en zolen met demping."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fibro: zachtheid gewenst; ander segment dan werkers."
+    }
+  },
+  {
+    "post_id": "17vkw0v",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met fibro en fasciitis plantaris (gezwollen hiel) is blij met gelzolen maar vraagt wat thuis te dragen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gelzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Ik ben er blij mee.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Crocs binnen en buiten",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meeste pijn weg.",
+          "source_id": "k9bd5y8"
+        },
+        {
+          "solution": "fysiotherapie",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige wat het liet verdwijnen.",
+          "source_id": "k9bfyyh"
+        },
+        {
+          "solution": "Kuru",
+          "category": "shoes",
+          "brand_or_product": "Kuru",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Duur maar waard.",
+          "source_id": "k9bbyzz"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Kuru"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I got gel insoles for my shoes and I love them. But what about when I'm at home walking around?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik heb gelzolen voor mijn schoenen en ik ben er gek op. Maar wat als ik thuis rondloop?"
+        },
+        {
+          "text": "if i have a day im on my feet a lot w shoes on and come home take shoes off i literally cannot walk",
+          "source_id": "k9bbakb",
+          "kind": "impact_on_life",
+          "nl_meaning": "Als ik een dag veel op mijn voeten sta en thuis mijn schoenen uittrek, kan ik letterlijk niet lopen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Na de dienst schoenen uit = pijnmoment; thuis-slipper-kans."
+    }
+  },
+  {
+    "post_id": "1ogcmhv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Iemand vraagt tips voor lang staan bij concerten of dagen Disneyland.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken + voettraining",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "nlfmwub"
+        },
+        {
+          "solution": "brede teenbox-schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levensveranderend.",
+          "source_id": "nlgqcqu"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Excellent arch-support sole inserts. Thank you for coming to my TED talk.",
+          "source_id": "nlfme23",
+          "kind": "works",
+          "nl_meaning": "Uitstekende inlegzolen met boogsteun. Bedankt voor het bijwonen van mijn TED-talk."
+        },
+        {
+          "text": "I used to be wrecked after a shift on my feet.",
+          "source_id": "nlgqcqu",
+          "kind": "pain",
+          "nl_meaning": "Vroeger was ik kapot na een dienst op mijn voeten."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Event-staan als bijmarkt."
+    }
+  },
+  {
+    "post_id": "513yku",
+    "label": {
+      "relevant": true,
+      "language": "nl",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nederlander met maat 47, platvoeten, brede voorvoet en steunzolen zoekt nette herenschoenen; verkopers zeggen 'inlopen', podoloog zegt dat het lastig is.",
+      "regions": [
+        "arch",
+        "forefoot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "other"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "steunzolen podoloog",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Past slecht in nette schoenen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "schoenen op maat",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "€750-1250.",
+          "source_id": "d794b6l"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans",
+        "Ecco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "€750-1250"
+      ],
+      "quotes": [
+        {
+          "text": "Mijn probleem is dus dat ik steunzooltjes heb, een grote maat, grote voorvoeten en platvoeten.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn probleem is dus dat ik steunzooltjes heb, een grote maat, grote voorvoeten en platvoeten."
+        },
+        {
+          "text": "Koop in ieder geval niet bij winkels die zeggen 'je gaat er na het inlopen wel inpassen'.",
+          "source_id": "d792skq",
+          "kind": "objection",
+          "nl_meaning": "Koop in ieder geval niet bij winkels die zeggen 'je gaat er na het inlopen wel inpassen'."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "NL: steunzool past niet in nette schoen = dunne zool-hoek 4; wantrouwen 'inlopen'."
+    }
+  },
+  {
+    "post_id": "1jhi61c",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voetenfetisj.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetklacht."
+    }
+  },
+  {
+    "post_id": "1nvl793",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met fasciitis plantaris zoekt huisschoenen (instappers, geen sloffen).",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Oofos slides",
+          "category": "shoes",
+          "brand_or_product": "Oofos",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meest genoemd.",
+          "source_id": "nh9dkui"
+        },
+        {
+          "solution": "Hoka recovery slides",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geweldige steun.",
+          "source_id": "nh9ozss"
+        }
+      ],
+      "brands_mentioned": [
+        "Oofos",
+        "Birkenstock",
+        "Hoka",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Hoka recovery slides are AMAZING for support in the house.",
+          "source_id": "nh9ozss",
+          "kind": "works",
+          "nl_meaning": "Hoka recovery slides zijn GEWELDIG als steun in huis."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Thuis-steun-markt (Oofos dominant)."
+    }
+  },
+  {
+    "post_id": "11ruyce",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker (7 maanden, 11+ uur per nacht) zoekt de meest comfortabele Zappos-schoen; huidige met Dr. Scholl's is matig.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok Flexweave",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabelst.",
+          "source_id": "jcb8f0q"
+        },
+        {
+          "solution": "Reebok high top composite",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Slechtste schoen.",
+          "source_id": "jcaqr4u"
+        },
+        {
+          "solution": "Timberland Pro",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Te zwaar.",
+          "source_id": "jcaiggn"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "New Balance",
+        "Timberland",
+        "Keen",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Stay away from the Reebok men’s high tops composite toe.  Worst shoe on the planet!",
+          "source_id": "jcaqr4u",
+          "kind": "fails",
+          "nl_meaning": "Blijf weg van de Reebok high tops met composietneus. Slechtste schoen ter wereld!"
+        },
+        {
+          "text": "I’m in the timberland pros and they are to heavy for me",
+          "source_id": "jcaiggn",
+          "kind": "fails",
+          "nl_meaning": "Ik draag Timberland Pro's en ze zijn me te zwaar."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gewicht telt bij veiligheidsschoenen; lichte zool."
+    }
+  }
+]
