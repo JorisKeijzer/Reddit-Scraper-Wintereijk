@@ -1,0 +1,332 @@
+[
+  {
+    "post_id": "nsqmxm",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Slapen naast elektrische meters.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Maat 'feet'."
+    }
+  },
+  {
+    "post_id": "anv5h6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Mannelijke leraar draagt nette schoenen; na een dag lopen door klas en gangen slopen zijn voeten hem.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "leraar",
+      "situations": [
+        "teaching",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Cole Haan Grand",
+          "category": "shoes",
+          "brand_or_product": "Cole Haan",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Als sneakers.",
+          "source_id": "efwdngi"
+        },
+        {
+          "solution": "inlegzolen van $15",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "efwe0nk"
+        }
+      ],
+      "brands_mentioned": [
+        "Cole Haan",
+        "Red Wing",
+        "New Balance",
+        "Sperry"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "15$"
+      ],
+      "quotes": [
+        {
+          "text": "I have some nice dress shoes I wear but to be honest, after a day of walking around the classroom and halls my feet are absolutely killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik draag mooie nette schoenen, maar eerlijk gezegd slopen mijn voeten me na een dag lopen door de klas en gangen."
+        },
+        {
+          "text": "Spend 15$ on insoles.",
+          "source_id": "efwe0nk",
+          "kind": "buying_trigger",
+          "nl_meaning": "Geef 15 dollar uit aan inlegzolen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nette schoen + zool = hoek 4 (mannen)."
+    }
+  },
+  {
+    "post_id": "1s2hmwb",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kapster (zwaarder, kleine voeten) zoekt schoenen met demping en steun die er niet uitzien als ...",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kapper",
+      "situations": [
+        "standing_work",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "op maat aangemeten inlegzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Grootste game changer.",
+          "source_id": "oc8kq6x"
+        },
+        {
+          "solution": "On Cloud",
+          "category": "shoes",
+          "brand_or_product": "On",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste schoenen ooit.",
+          "source_id": "oc8nwg0"
+        },
+        {
+          "solution": "anti-vermoeidheidsmat",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijn alleen met platte schoenen.",
+          "source_id": "oc8mzs3"
+        }
+      ],
+      "brands_mentioned": [
+        "On",
+        "Vans",
+        "Jordan",
+        "STAND+",
+        "Palladium",
+        "Ariat",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I need something with really good cushion and support but I also HATE the look of r",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik heb iets nodig met echt goede demping en steun, maar ik HAAT het uiterlijk van ..."
+        },
+        {
+          "text": "getting custom fitted insoles was the biggest game changer for me.",
+          "source_id": "oc8kq6x",
+          "kind": "works",
+          "nl_meaning": "Op maat aangemeten inlegzolen waren voor mij de grootste game changer."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kappers: stijl + steun = zool in eigen schoen."
+    }
+  },
+  {
+    "post_id": "188i48q",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Nieuwe UPS-medewerker loopt 17,5-22k stappen per dag in stalen-neusboots en kan aan het eind van de dienst nauwelijks bewegen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "pakketbezorger",
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "stalen-neusboots",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Kan nauwelijks bewegen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "composiet ipv staal",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "kbl22a9"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet are wrecked.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zijn kapot."
+        },
+        {
+          "text": "By the end if today's shiftI could barely move.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Aan het eind van de dienst van vandaag kon ik nauwelijks bewegen."
+        },
+        {
+          "text": "If you show up at my hub with anything other than steel toed or combat boots, you're sent home.",
+          "source_id": "kboi522",
+          "kind": "objection",
+          "nl_meaning": "Als je bij mijn hub verschijnt met iets anders dan stalen neuzen of legerkistjes, word je naar huis gestuurd."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplichte veiligheidsschoen (hoek 2/4)."
+    }
+  },
+  {
+    "post_id": "17a8yd7",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "UPS-mail: werkboots verplicht.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode zonder pijn."
+    }
+  },
+  {
+    "post_id": "1oarzu2",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Stewardessen: gezellige draad.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen klacht."
+    }
+  }
+]

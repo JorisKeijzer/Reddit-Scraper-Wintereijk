@@ -1,0 +1,495 @@
+[
+  {
+    "post_id": "12oac6x",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster koopt kwaliteitsschoenen voor haar vriend (kok, platvoeten, 14 uur achter elkaar) die koppig blijft in oude Walmart-schoenen.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "oude Walmart-schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Oeroud.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Al jaren.",
+          "source_id": "jghitio"
+        },
+        {
+          "solution": "Birkenstock supergrip",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Elke cent waard.",
+          "source_id": "jghicmd"
+        }
+      ],
+      "brands_mentioned": [
+        "Walmart",
+        "Dr. Scholl's",
+        "Mephisto",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "He says of course his feet hurt, he’s often on them 14 hours consecutively",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Hij zegt: natuurlijk doen mijn voeten pijn, ik sta er vaak 14 uur achter elkaar op."
+        },
+        {
+          "text": "I don’t mind investing in expensive shoes at all.",
+          "source_id": "jghjm3n",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik vind het helemaal niet erg om in dure schoenen te investeren."
+        },
+        {
+          "text": "I wish I could take him to a podiatrist and get custom insoles. One can only dream.",
+          "source_id": "jghjsw1",
+          "kind": "desire",
+          "nl_meaning": "Ik zou hem graag naar een podotherapeut brengen voor maatzolen. Je mag dromen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner koopt opnieuw; 'pijn hoort erbij'-bezwaar; maatzool = droom = betaalbaar alternatief."
+    }
+  },
+  {
+    "post_id": "1gnh38t",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Lunchmedewerker op een school: Walmart-antislipschoenen vallen na 3 maanden binnenin uit elkaar; gewone schoenen glijden; Crocs niet toegestaan.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "lunchmedewerker",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Walmart antislip",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Valt uit elkaar.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Bondi antislip",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabelst.",
+          "source_id": "lwam8yr"
+        },
+        {
+          "solution": "Shoes for Crews klompen",
+          "category": "shoes",
+          "brand_or_product": "Shoes for Crews",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "50 dollar, gaat lang mee.",
+          "source_id": "lwaj6hu"
+        }
+      ],
+      "brands_mentioned": [
+        "Walmart",
+        "Skechers",
+        "Hoka",
+        "Keen",
+        "Birkenstock",
+        "New Balance",
+        "Shoes for Crews",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I got none slip shoes from Walmart in August when I started working there and they are already falling apart inside .",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik kocht in augustus antislipschoenen bij Walmart toen ik begon, en ze vallen binnenin al uit elkaar."
+        },
+        {
+          "text": "Are there any decent quality none slip shoes that don’t hurt really bad .",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Zijn er fatsoenlijke antislipschoenen die niet zo erg pijn doen?"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Binnenkant slijt eerst = zool vervangen ipv schoen."
+    }
+  },
+  {
+    "post_id": "1fcuv7q",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Koksstudent (wat zwaarder) heeft na een paar uur in de keuken pijnlijke voeten; moet verplichte stalen-neusschoenen dragen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "work_boots",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gel- of memory-foamzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "lmb11cj"
+        },
+        {
+          "solution": "tweede paar wisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpt veel.",
+          "source_id": "lmbbsd1"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "everytime I'm in the kitchen my feet start to really hurt after afew hours",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Elke keer in de keuken gaan mijn voeten na een paar uur echt pijn doen."
+        },
+        {
+          "text": "Just putting a different pair on once they start hurting helps a lot.",
+          "source_id": "lmbbsd1",
+          "kind": "works",
+          "nl_meaning": "Gewoon een ander paar aantrekken zodra ze pijn gaan doen, helpt veel."
+        },
+        {
+          "text": "we have to wear these specific shoes that have steal toes. But I'll definitely put memory foam in them.",
+          "source_id": "lmb1no4",
+          "kind": "buying_trigger",
+          "nl_meaning": "We moeten deze specifieke schoenen met stalen neus dragen. Maar ik stop er zeker memory foam in."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplichte schoen → zool erin = hoek 4."
+    }
+  },
+  {
+    "post_id": "1ikh89c",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok (30) draagt Crocs Bistro maar voeten slopen haar na 6-8 uur; kan zich geen experimenten veroorloven.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs Bistro LiteRide",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Pijn na 6-8 uur.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstock (kurk)",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Redde mijn lichaam.",
+          "source_id": "mbmdxfv"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Birkenstock",
+        "Dr. Martens",
+        "Hoka",
+        "Dansko",
+        "Sanita",
+        "Blundstone"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've (30f) have been rocking the Crocs Bistro Literide for some time and my feet start killing after 6-8 hours.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik (30, v) draag al een tijd de Crocs Bistro LiteRide en na 6-8 uur gaan mijn voeten me slopen."
+        },
+        {
+          "text": "Wish I had that kind of money to do that. :(",
+          "source_id": "mbmdrqf",
+          "kind": "objection",
+          "nl_meaning": "Had ik maar het geld om dat te doen. :("
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Experimenteren is duur = proefperiode/garantie."
+    }
+  },
+  {
+    "post_id": "1len9bu",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok werkt 10-12 uur, 6 dagen per week; moet stoppen om voeten te wrijven; wil 'mushy' schoenen; reacties: het is geen zachtheid maar boogsteun.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "kitchen Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voetpijn weg.",
+          "source_id": "myhxuhj"
+        },
+        {
+          "solution": "boogsteun ipv zachtheid",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "myhy1gy"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet get so sore that I gotta stop what I’m doing to rub my feet.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn voeten worden zo pijnlijk dat ik moet stoppen met wat ik doe om ze te wrijven."
+        },
+        {
+          "text": "If your soreness is in the middle of your feet or arches, then your problem isnt lack of softness, its lack of arch support.",
+          "source_id": "myhy1gy",
+          "kind": "objection",
+          "nl_meaning": "Als de pijn in het midden van je voet of je boog zit, is het probleem niet te weinig zachtheid, maar te weinig boogsteun."
+        },
+        {
+          "text": "Mushy shoes are not the answer.",
+          "source_id": "myi4554",
+          "kind": "objection",
+          "nl_meaning": "Zachte schoenen zijn niet het antwoord."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kernbezwaar 'zacht wil ik' → stevig uitleggen."
+    }
+  },
+  {
+    "post_id": "wfrekj",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Winkelmedewerker met brede voeten en hoge boog loopt mank van de pijn na het werk; vraagt hersteltips.",
+      "regions": [
+        "whole_foot",
+        "arch"
+      ],
+      "conditions": [
+        "high_arch"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "benen omhoog tegen de muur",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpt ZO veel.",
+          "source_id": "iivyc8t"
+        },
+        {
+          "solution": "zachte inlegzolen + Epsomzout",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Hielp altijd.",
+          "source_id": "iivp6ts"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m in so much pain.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb zo veel pijn."
+        },
+        {
+          "text": "I’m limping, lol.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik loop mank, haha."
+        },
+        {
+          "text": "If you’re working in a retail job that requires you to wear dressy shoes, get a doctors note so you can wear sneakers!",
+          "source_id": "iivw2lc",
+          "kind": "objection",
+          "nl_meaning": "Als je in de winkel nette schoenen moet dragen, haal dan een doktersbriefje zodat je sneakers mag dragen!"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode in retail."
+    }
+  }
+]

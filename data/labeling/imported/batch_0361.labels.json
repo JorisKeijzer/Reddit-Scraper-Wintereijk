@@ -1,0 +1,417 @@
+[
+  {
+    "post_id": "18duj0n",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Seizoenskracht bij Costco (diepvries, karren) heeft allerlei schoenen geprobeerd en krijgt blaren die hij nooit had.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Vans MTE, Nike, Adidas, boots",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Blaren.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Bondi 8",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Game changer.",
+          "source_id": "kcjhz7e"
+        },
+        {
+          "solution": "schoenen meerdere keren per week wisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste van alles.",
+          "source_id": "kcjmu0a"
+        }
+      ],
+      "brands_mentioned": [
+        "Vans",
+        "Nike",
+        "Adidas",
+        "Hoka",
+        "On",
+        "Brooks",
+        "Topo"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "i get horrible blisters that I’ve never had before with my shoes",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik krijg vreselijke blaren die ik nooit eerder had met mijn schoenen."
+        },
+        {
+          "text": "If the arch is supported well, there's less pressure on the ball and the heel of the foot.",
+          "source_id": "kcjhhu6",
+          "kind": "works",
+          "nl_meaning": "Als de boog goed gesteund wordt, is er minder druk op de bal en de hiel van je voet."
+        },
+        {
+          "text": "switching your shoe choice out several times a week is the best of all worlds.",
+          "source_id": "kcjmu0a",
+          "kind": "works",
+          "nl_meaning": "Meerdere keren per week van schoen wisselen is het beste van alle werelden."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitleg mechanisme boogsteun (citeerbaar)."
+    }
+  },
+  {
+    "post_id": "160qstz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Amazon-areamanager (zwaarder, ongetraind) heeft na 5 uur van een 12-uursdienst ondraaglijke voetpijn en vreest het niet vol te houden.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "manager magazijn",
+      "situations": [
+        "warehouse_factory",
+        "overweight",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "bredere schoenen (E/EE)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Voeten zetten uit.",
+          "source_id": "jxosexd"
+        },
+        {
+          "solution": "tennisbal rollen + Epsomzout",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Een maand wennen.",
+          "source_id": "jxo15z4"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet are in absolute agony about 5 hours into my 12 hour shift and I’m really struggling to keep going.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na zo'n 5 uur van mijn 12-uursdienst zijn mijn voeten één grote kwelling en ik kan bijna niet verder."
+        },
+        {
+          "text": "I don’t think I can do this much longer with how much pain I’m in",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik denk niet dat ik dit nog lang volhoud met zoveel pijn."
+        },
+        {
+          "text": "As you go through your shift. your feet will expand.",
+          "source_id": "jxosexd",
+          "kind": "objection",
+          "nl_meaning": "Tijdens je dienst zetten je voeten uit."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Ook managers; 'halverwege de dienst' opnieuw."
+    }
+  },
+  {
+    "post_id": "kbwaec",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Amazon-packer met platvoeten heeft midden in de dienst zoveel pijn dat zelfs naar de wc lopen zwaar is; tips: Zappos-tegoed aan zolen besteden.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's $10",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Doen niets.",
+          "source_id": "gfl5d5y"
+        },
+        {
+          "solution": "Dr. Scholl's $40 scanner",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Nodig bij platvoeten.",
+          "source_id": "gfl5d5y"
+        },
+        {
+          "solution": "Zappos-tegoed aan inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Grote hulp, schoenen niet.",
+          "source_id": "gfndt1u"
+        },
+        {
+          "solution": "Reebok Flexweave",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabel.",
+          "source_id": "gfl62me"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Zappos",
+        "Reebok",
+        "Ugg",
+        "Converse"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$40",
+        "10 dollar",
+        "$110"
+      ],
+      "quotes": [
+        {
+          "text": "During the middle of the shift on breaks I’m in so much pain just walking to the bathroom.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Midden in de dienst, in de pauze, heb ik zoveel pijn dat zelfs naar de wc lopen zwaar is."
+        },
+        {
+          "text": "Don't get the 10 dollar Dr. Scholls they do nothing.",
+          "source_id": "gfl5d5y",
+          "kind": "fails",
+          "nl_meaning": "Koop niet de Dr. Scholl's van 10 dollar, die doen niets."
+        },
+        {
+          "text": "the shoes didn’t work out but the imsoles are a big help.",
+          "source_id": "gfndt1u",
+          "kind": "works",
+          "nl_meaning": "De schoenen werkten niet, maar de inlegzolen helpen veel."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgevertegoed → zolen; goedkope zool faalt."
+    }
+  },
+  {
+    "post_id": "zzxpfr",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Boots onderhouden voor langere levensduur.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Onderhoudstip."
+    }
+  },
+  {
+    "post_id": "1gxovlj",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Warme voeten op de bouw.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kou, geen pijn."
+    }
+  },
+  {
+    "post_id": "6idsq7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Elektricien wanhopig over hete, zweterige voeten in Red Wings in de zomer; talloze sokken geprobeerd; moet composietneus.",
+      "regions": [
+        "skin"
+      ],
+      "conditions": [
+        "sweaty_feet",
+        "foot_odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "elektricien",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "veel sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Talloze geprobeerd.",
+          "source_id": "post"
+        },
+        {
+          "solution": "twee paar rouleren + bootdroger",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "dj5s8mu"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing",
+        "Keen",
+        "Reebok",
+        "Ariat"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm at a loss here..I've tried more socks then I can count.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik weet het niet meer. Ik heb meer sokken geprobeerd dan ik kan tellen."
+        },
+        {
+          "text": "Whatever you find, I highly recommend buying two pairs. Rotate boots daily and throw them on a boot drier.",
+          "source_id": "dj5s8mu",
+          "kind": "works",
+          "nl_meaning": "Wat je ook vindt, koop twee paar. Wissel elke dag en zet ze op een schoendroger."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hitte + zweet in werkboots = hoek 3 (koper/frisheid)."
+    }
+  }
+]

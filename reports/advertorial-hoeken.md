@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 24 december 2026, op basis van 1.345 gelabelde threads, waarvan 831 relevant, en 1.812 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 25 december 2026, op basis van 1.375 gelabelde threads, waarvan 850 relevant, en 1.858 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -62,6 +62,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Geur als sociaal probleem (19 december):** *"my hallways and room smell like cheese. Roommates aren't too happy either"* (bouw). Er staat ook een verwijderde vraag in de data: "Could shoe insoles made with copper prevent stinky socks?". Mensen zoeken dus zelf al naar koper tegen geur.
 - **Concurrent Copper Fit, beide kanten (20 december):** negatief in r/WorkBoots: *"Copper Fit type insoles are mostly soft cushioning, which feels nice at first but doesn’t do much for plantar fasciitis."* en *"What usually helps more is something with a firm arch and a deep heel cup"*. Positief via familie: *"my step dad recommended using Copper fit sport insoles and they worked wonders for him, they are like 12 bucks on Amazon"*. **Les:** een koperzool die vooral zacht is, wordt afgeschreven. Koper moet bovenop een stevige boog en een diepe hielkom komen, niet in plaats daarvan. Het prijsanker van de concurrent is ongeveer $12.
 - **Zolen zelf desinfecteren (22 december):** *"I usually just take my insoles out and spray them with alcohol."* en *"I’m not a sweaty person, just my feet unfortunately."* (Amazon). Over veiligheidsschoenen: *"Safety shoes will make your feet hot."*
+- **Hitte en geur in werkboots (25 december):** een elektricien: *"I'm at a loss here..I've tried more socks then I can count."* Een verzorgende: *"Omg I just got off work and my feet are just hot pulsating shooting pain."* Een verpleegkundige over geur: *"The bacteria that causes a decent portion of the odor can't live at freezer temps."* Over pantoffels: *"Slippers will smell eventually since your can't wash them."*
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
 - **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
@@ -81,6 +82,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Dresscode breekt de oplossing (22 december):** een barista moet door een nieuwe dresscode haar Skechers opgeven: *"one pair, i couldn’t even get through a whole day with them. they hurt so bad."* en *"i’m not worried about price. more so worried about COMFORT."* Een leraar met hielspoor: *"I use Reebok Club C 85 with insoles from Feetz. I don’t get flares up easily when I wear them, even after hours. It’s my go-to work combo."*
 - **Goede schoenen, toch pijn (23 december):** *"I thought I had good shoes but was still aching a bit. Then got insoles."* en *"Insoles could help without buying an entire new pair of shoes."* Waarom dun moet: *"My husband bought me nice insoles, but now my big toes feel sore from feeling pinched"*.
 - **Nederlandse stem (24 december):** *"Mijn probleem is dus dat ik steunzooltjes heb, een grote maat, grote voorvoeten en platvoeten."* en *"Koop in ieder geval niet bij winkels die zeggen 'je gaat er na het inlopen wel inpassen'."* (r/thenetherlands, nette schoenen).
+- **Zacht is niet het antwoord (25 december):** een kok wil 'mushy' schoenen, de reacties: *"If your soreness is in the middle of your feet or arches, then your problem isnt lack of softness, its lack of arch support."* en *"Mushy shoes are not the answer."* Een leraar in nette schoenen: *"Spend 15$ on insoles."*
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)
