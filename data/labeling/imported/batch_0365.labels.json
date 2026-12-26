@@ -1,0 +1,260 @@
+[
+  {
+    "post_id": "1iqanlb",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met EDS heeft een staande baan en zoveel voet- en beenpijn dat ze huilt, ook op vrije dagen; New Balance en Brooks helpen niet; boogsteun doet juist pijn.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [
+        "ehlers_danlos",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_high"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance en Brooks",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Verlamd.",
+          "source_id": "post"
+        },
+        {
+          "solution": "boogsteun",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Doet juist pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka Gaviota 5",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Een van de weinige.",
+          "source_id": "mcz154w"
+        },
+        {
+          "solution": "compressiekousen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpt veel.",
+          "source_id": "mczismt"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Brooks",
+        "Crocs",
+        "Merrell",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I can't function at all like this, I've been in tears due to the pain.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik kan zo helemaal niet functioneren, ik heb gehuild van de pijn."
+        },
+        {
+          "text": "I've noticed arch support actually just hurts, historically.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik merk dat boogsteun eigenlijk altijd gewoon pijn doet."
+        },
+        {
+          "text": "I have no energy from all the pain and my life is falling apart due to this.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik heb geen energie door alle pijn en mijn leven valt hierdoor uit elkaar."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bezwaar 'boogsteun doet pijn' bij platte/hypermobiele voeten → lage boog-variant."
+    }
+  },
+  {
+    "post_id": "1l4nqh1",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Kraaienpootjes rond de ogen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "93swlo",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Toegang tot universiteitsdatabase.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "1nnyte9",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hoe belangrijk zijn voeten van je partner.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uiterlijk."
+    }
+  },
+  {
+    "post_id": "1ql6v5t",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Neuroom van 15 mm, operatie overwegen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medisch/chirurgie, hardloper."
+    }
+  },
+  {
+    "post_id": "10p0m6u",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Betrouwbare wandelschoen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  }
+]

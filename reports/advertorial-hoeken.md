@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 25 december 2026, op basis van 1.375 gelabelde threads, waarvan 850 relevant, en 1.858 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 26 december 2026, op basis van 1.405 gelabelde threads, waarvan 862 relevant, en 1.890 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -20,6 +20,8 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 ## Zes advertorial-hoeken, gerangschikt op bewijs in de data
 
 ### 1. "Staan op beton": retail, magazijn, apotheek (sterkste hoek)
+
+- **Duur gekocht, toch pijn (26 december):** een Walmart-stocker: *"thought i'd invest in good shoes upfront. bought some boots marketed for warehouse work. heavy, supportive, 170 down the drain."* en *"by 11am my arches are on fire. tried insoles too, another 50 still hurts."* Afsluiter: *"or am i just doomed to hurt forever."* Bij Amazon: *"Using too much arch support is a big mistake if you don't have high foot arches, and most people don't have high arches."*
 
 - **De laatste uren (24 december):** *"I'm usually fine until the last 3 hours of shift then it's just unbearable."* en *"I can't believe this place has ruined by body in such a short time."* (Amazon). Wat hielp: *"that's been more helpful for me than shoes or most anything i have tried for my pain."*
 - **Kop "Your feet make your money" (21 december):** *"Your feet make your money. Invest in them."* (Amazon). Daarbij: *"Being on them literally for 10-12 hours was horrible and damn near crippling."* en *"Sometimes after driving home I was not sure I could make it out of the car because my feet hurt so ba"*. Zolen uit het schap: *"They might feel better to try on in the store but your back and legs will be just as worked by the end of your shift."*

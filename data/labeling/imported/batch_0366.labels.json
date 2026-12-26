@@ -1,0 +1,467 @@
+[
+  {
+    "post_id": "xpxl8r",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Walmart OGP-medewerker (minder dan een maand) heeft al diverse schoenen en pijnstillers geprobeerd en vraagt zich af of hij een huilebalk is.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance Fresh Foam, Converse",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Werkt niet.",
+          "source_id": "iq6ptbp"
+        },
+        {
+          "solution": "Tylenol, Aspercreme",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niets werkt.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Skechers Max Cushion",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "iq6gx9j"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Converse",
+        "Skechers",
+        "Hoka",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I don't really know if this is due to my shoes or if it's natural retail pain and I'm just being a dumb crybaby complaining for nothing",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik weet niet of het aan mijn schoenen ligt of dat het gewoon normale winkelpijn is en ik een domme huilebalk ben die om niets klaagt."
+        },
+        {
+          "text": "Old people on Walmart scooters drive faster than me as I walk all the way to the back of the store at the end of my shift.",
+          "source_id": "iq6rnl2",
+          "kind": "impact_on_life",
+          "nl_meaning": "Oude mensen op Walmart-scootmobielen rijden sneller dan ik als ik aan het eind van mijn dienst naar achterin de winkel loop."
+        },
+        {
+          "text": "That's what I keep hearing from my family \"takes time to adjust\"",
+          "source_id": "iq6ptbp",
+          "kind": "objection",
+          "nl_meaning": "Dat hoor ik steeds van mijn familie: 'Je moet even wennen.'"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Schaamte ('huilebalk') + 'even wennen' = bezwaren."
+    }
+  },
+  {
+    "post_id": "1u9jahx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Walmart-DC-stocker kocht voor $170 zware 'magazijnboots' en voor $50 zolen; om 11 uur staan zijn bogen in brand; vraagt of hij gedoemd is.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "$170 magazijnboots",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Weggegooid geld.",
+          "source_id": "post"
+        },
+        {
+          "solution": "$50 inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Doet nog pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka met steun",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn meer.",
+          "source_id": "osgpjxr"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "osgrrmb"
+        },
+        {
+          "solution": "twee paar kopen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "osgz557"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Brooks"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "170",
+        "50",
+        "$150"
+      ],
+      "quotes": [
+        {
+          "text": "thought i'd invest in good shoes upfront. bought some boots marketed for warehouse work. heavy, supportive, 170 down the drain.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik dacht: ik investeer meteen in goede schoenen. Kocht boots speciaal voor magazijnwerk. Zwaar, steunend, 170 dollar weggegooid."
+        },
+        {
+          "text": "by 11am my arches are on fire. tried insoles too, another 50 still hurts.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Om 11 uur staan mijn bogen in brand. Ook inlegzolen geprobeerd, weer 50 erbij, nog steeds pijn."
+        },
+        {
+          "text": "or am i just doomed to hurt forever.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Of ben ik gewoon gedoemd om voor altijd pijn te hebben?"
+        },
+        {
+          "text": "every shoe and boot I've tried makes me hobble out the doors at close.",
+          "source_id": "osgpjxr",
+          "kind": "pain",
+          "nl_meaning": "Elke schoen en laars die ik probeerde, laat me bij sluitingstijd naar buiten strompelen."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterk: duur ≠ goed; 'gedoemd' = wanhoop; 'bij sluitingstijd strompelen'."
+    }
+  },
+  {
+    "post_id": "1ir8ea8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker vraagt of hij vrijstelling kan krijgen voor veiligheidsschoenen; 5 paar en veel zolen geprobeerd, pijn ondraaglijk; collega's: verplicht, te veel boogsteun is een fout.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_high",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "5 verschillende veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Pijn ondraaglijk.",
+          "source_id": "post"
+        },
+        {
+          "solution": "diverse zolen en boogpads",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Geprobeerd.",
+          "source_id": "post"
+        },
+        {
+          "solution": "podotherapeut ($30 eigen bijdrage)",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "md6kycy"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've tried 5 different ones and the pain on my foot is excruciating",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb er 5 verschillende geprobeerd en de pijn aan mijn voet is ondraaglijk."
+        },
+        {
+          "text": "They are mandatory and nobody wants to wear them.",
+          "source_id": "md6cww1",
+          "kind": "objection",
+          "nl_meaning": "Ze zijn verplicht en niemand wil ze dragen."
+        },
+        {
+          "text": "Using too much arch support is a big mistake if you don't have high foot arches, and most people don't have high arches.",
+          "source_id": "md6icy9",
+          "kind": "objection",
+          "nl_meaning": "Te veel boogsteun is een grote fout als je geen hoge boog hebt, en de meeste mensen hebben geen hoge boog."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplicht + 'te veel boog' = productontwerp: gematigde boog."
+    }
+  },
+  {
+    "post_id": "ltaakc",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "FedEx-pakket vast in El Paso.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "3s1uqq",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Gevoelloze tenen na 5 km hardlopen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sport."
+    }
+  },
+  {
+    "post_id": "1mddath",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Wandelaar (4-5 km per dag) heeft pijnlijke voeten na het lopen en zoekt betaalbare wandelschoenen.",
+      "regions": [
+        "whole_foot",
+        "forefoot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks Ghost",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "20k stappen geen pijn.",
+          "source_id": "n621unn"
+        },
+        {
+          "solution": "loopanalyse in hardloopwinkel",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabele New Balance.",
+          "source_id": "n60vm7z"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Skechers",
+        "New Balance",
+        "Asics"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet hurt so much after I walk.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen zo'n pijn na het lopen."
+        },
+        {
+          "text": "My old Skechers, though looked in great shape still, lost their comfort.",
+          "source_id": "n610l6l",
+          "kind": "fails",
+          "nl_meaning": "Mijn oude Skechers zagen er nog prima uit, maar hadden hun comfort verloren."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Onzichtbare slijtage = vervangreden."
+    }
+  },
+  {
+    "post_id": "1puerik",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Meme over voeten na Disneyland.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grap."
+    }
+  }
+]

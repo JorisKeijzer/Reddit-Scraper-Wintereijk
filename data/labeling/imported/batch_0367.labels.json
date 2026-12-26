@@ -1,0 +1,188 @@
+[
+  {
+    "post_id": "1k3oy34",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Diabetes en amputatie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Diabetes."
+    }
+  },
+  {
+    "post_id": "1w82grs",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met fibromyalgie (allodynie) zoekt vakantieschoenen; bijna alles aan de voeten doet na een tijdje pijn, sneakers het meest.",
+      "regions": [
+        "whole_foot",
+        "skin"
+      ],
+      "conditions": [
+        "fibromyalgia"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zacht voelt eerst fijn, betaal je later.",
+          "source_id": "p800pqq"
+        },
+        {
+          "solution": "Dansko klompen (hard)",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Grijpen niet om de enkel.",
+          "source_id": "p81pcmk"
+        },
+        {
+          "solution": "Skechers",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Onverwoestbaar.",
+          "source_id": "p80k212"
+        }
+      ],
+      "brands_mentioned": [
+        "Ugg",
+        "Birkenstock",
+        "Skechers",
+        "Crocs",
+        "New Balance",
+        "Asics",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "while something with a more plush bottom might feel good initially, I pay the price later.",
+          "source_id": "p800pqq",
+          "kind": "objection",
+          "nl_meaning": "Iets met een zachtere bodem voelt in het begin misschien goed, maar daar betaal ik later de prijs voor."
+        },
+        {
+          "text": "The insides are hard, not cushy",
+          "source_id": "p81pcmk",
+          "kind": "works",
+          "nl_meaning": "De binnenkant is hard, niet zacht."
+        },
+        {
+          "text": "trying to find something that doesn't feel like a vice grip after 20 minutes is a nightmare.",
+          "source_id": "p7zbpwu",
+          "kind": "pain",
+          "nl_meaning": "Iets vinden dat na 20 minuten niet als een bankschroef voelt, is een nachtmerrie."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Zacht voelt eerst goed, betaal je later' = winkelgevoel-bezwaar."
+    }
+  },
+  {
+    "post_id": "1lluj44",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Familieconflict over schoenen bij EDS.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Familiezaak."
+    }
+  },
+  {
+    "post_id": "uw9srx",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Knieklachten en platvoeten bij barefoot-hardloper.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlopen."
+    }
+  }
+]

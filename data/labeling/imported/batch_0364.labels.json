@@ -1,0 +1,334 @@
+[
+  {
+    "post_id": "14yh63s",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Disney-bezoeker had zoveel boogpijn dat de helft van de trip in een rolstoel ging; pijn nog steeds aanwezig; zoekt iets op Amazon voor de volgende trip.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "travel",
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "vaker nieuwe schoenen (elke 2 maanden)",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Advies podotherapeut.",
+          "source_id": "jrshy86"
+        },
+        {
+          "solution": "Brooks + Sofsole high arch",
+          "category": "otc_insole",
+          "brand_or_product": "Sofsole",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eigen routine.",
+          "source_id": "jrsti9r"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Sofsole",
+        "Amazon"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I had to use a wheel chair for half of my trip.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik moest de helft van mijn reis een rolstoel gebruiken."
+        },
+        {
+          "text": "Is there something on Amazon I could buy to support my arch on my feet?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Is er iets op Amazon dat ik kan kopen om de boog van mijn voet te steunen?"
+        },
+        {
+          "text": "I do not buy shoes I can’t change the insoles in.",
+          "source_id": "jrsti9r",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik koop geen schoenen waarvan ik de zool er niet uit kan halen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Reishoek: voorbereiding volgende trip; 'uitneembare zool' als eis."
+    }
+  },
+  {
+    "post_id": "s5cff6",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Trouwschoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bruiloft."
+    }
+  },
+  {
+    "post_id": "45tm0s",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Diabetes: voeten binnenshuis beschermen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Diabetes."
+    }
+  },
+  {
+    "post_id": "1jddfmm",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Diabetes: coördinatieverlies.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Diabetes."
+    }
+  },
+  {
+    "post_id": "j4npjy",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "experience_report",
+      "problem_summary_nl": "Jongvolwassene met EDS zat 3 jaar in een rolstoel; een gratis paar Skechers dat goed paste gaf zoveel steun dat dagelijkse wandelingen weer lukken.",
+      "regions": [
+        "whole_foot",
+        "ankle"
+      ],
+      "conditions": [
+        "ehlers_danlos"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goed passende Skechers",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levensveranderend.",
+          "source_id": "post"
+        },
+        {
+          "solution": "maatzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "g7lfqdg"
+        },
+        {
+          "solution": "Vionic",
+          "category": "shoes",
+          "brand_or_product": "Vionic",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Leven veranderd.",
+          "source_id": "g7l1oag"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Dr. Martens",
+        "Vionic"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "A pair of sneakers that fit me properly and give me the support I need.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Een paar sneakers dat goed past en me de steun geeft die ik nodig heb."
+        },
+        {
+          "text": "Don’t skimp on shoes, glasses or bras (if applicable). You wear them every day. Getting quality may cost you but it pays out 1000 fold.",
+          "source_id": "g7kr1oe",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bezuinig niet op schoenen, brillen of beha's. Je draagt ze elke dag. Kwaliteit kost wat, maar betaalt zich duizendvoudig terug."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Je draagt ze elke dag'-argument (prijs per dag)."
+    }
+  },
+  {
+    "post_id": "16z7d97",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met EDS zoekt zakelijke schoenen die geen pijn doen; geen hakken, flats staan niet.",
+      "regions": [
+        "whole_foot",
+        "ankle"
+      ],
+      "conditions": [
+        "ehlers_danlos"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "office"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Martens + tennisschoenzool",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Martens",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zo comfortabel als stabiliteitsschoenen.",
+          "source_id": "k3dbipo"
+        },
+        {
+          "solution": "leren Skechers + halve zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Netjes en comfortabel.",
+          "source_id": "k3ddz7y"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Brooks",
+        "Nurse Mates",
+        "Vionic",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "if you have to wear a suit or professional dress, what shoes would you wear that won't hurt your feet?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Als je een pak of zakelijke kleding moet dragen, welke schoenen draag je dan die geen pijn doen?"
+        },
+        {
+          "text": "I have some black leather Skechers which are tidy enough for work but comfy enough with partial inner soles for added arch support",
+          "source_id": "k3ddz7y",
+          "kind": "works",
+          "nl_meaning": "Ik heb zwarte leren Skechers die netjes genoeg zijn voor werk en comfortabel genoeg met halve inlegzolen voor extra boogsteun."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nette schoen + zool (hoek 4)."
+    }
+  }
+]
