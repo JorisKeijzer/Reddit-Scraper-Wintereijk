@@ -1,0 +1,484 @@
+[
+  {
+    "post_id": "1hea6tw",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bartender na 10 jaar kantoor staat sinds 2 weken achter de bar; voeten zijn het niet gewend; Dr. Scholl's helpt een beetje.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt een beetje.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Even belangrijk als schoenen.",
+          "source_id": "m22brza"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just started bartending  2 weeks ago after 10 years of a corporate desk job and my feet are not used to it.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben 2 weken geleden begonnen als bartender na 10 jaar kantoorbaan, en mijn voeten zijn het niet gewend."
+        },
+        {
+          "text": "It'll take a couple/few months for your feet to become accustomed to the extra work.",
+          "source_id": "m227qwb",
+          "kind": "objection",
+          "nl_meaning": "Het duurt een paar maanden voordat je voeten gewend zijn aan het extra werk."
+        },
+        {
+          "text": "It's your shoes",
+          "source_id": "m23mfzk",
+          "kind": "buying_trigger",
+          "nl_meaning": "Het zijn je schoenen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Carrièreswitch van kantoor (hoek 2-variant)."
+    }
+  },
+  {
+    "post_id": "t7gy2m",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Target-meme: voeten rusten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grap."
+    }
+  },
+  {
+    "post_id": "1d7af64",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon Fresh-medewerker: 5 uur staan sloopt de voeten; collega's reageren spottend; advies: Amcare-zolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "zolen via Amcare",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "l6y17y7"
+        },
+        {
+          "solution": "goedkope Amazon-veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Te zwaar.",
+          "source_id": "l6z4k8u"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Work at a fresh FC and standing for 5 hours is wrecking my feet",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk bij een Amazon Fresh-centrum en 5 uur staan sloopt mijn voeten."
+        },
+        {
+          "text": "Stand on the other foot and think about something else",
+          "source_id": "l6y8qq5",
+          "kind": "objection",
+          "nl_meaning": "Ga op je andere voet staan en denk aan iets anders."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Spot van collega's = schaamte; steun aan starter."
+    }
+  },
+  {
+    "post_id": "1xcmf01",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vriendin wil haar vriend (magazijn elektrotechniek, lange dagen) veiligheidsschoenen geven voor kerst; kocht al sokken tegen pijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "DC composite veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabel.",
+          "source_id": "19rhqf4c3921t"
+        },
+        {
+          "solution": "Timberland Pro",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "9 jaar.",
+          "source_id": "19rhpn6pmuysl"
+        }
+      ],
+      "brands_mentioned": [
+        "DC",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I really want to get my boyfriend a nice pair of steel toe boots for Christmas.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik wil mijn vriend echt een mooi paar veiligheidsschoenen geven voor kerst."
+        },
+        {
+          "text": "Double check he doesn't get a boot voucher from his job first.",
+          "source_id": "19rhppze310v8",
+          "kind": "objection",
+          "nl_meaning": "Check eerst of hij geen schoenvoucher van zijn werk krijgt."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kerstcadeau partner; werkgever betaalt schoen → zool als cadeau."
+    }
+  },
+  {
+    "post_id": "33o2ga",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Grote man met eerder gebroken enkel begint seizoenswerk in de bouw; zware stalen-neus Timberlands doen na een paar uur pijn; Superfeet Green helpt.",
+      "regions": [
+        "arch",
+        "whole_foot",
+        "ankle"
+      ],
+      "conditions": [
+        "high_arch"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "work_boots",
+        "after_injury"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet Green",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpt veel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Red Wings",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijnvrij 10 uur.",
+          "source_id": "cqn620t"
+        }
+      ],
+      "brands_mentioned": [
+        "Timberland",
+        "Superfeet",
+        "Red Wing",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "whenever I am working in them for more than a few hours my feet ache.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Als ik er meer dan een paar uur in werk, doen mijn voeten pijn."
+        },
+        {
+          "text": "I do wear the superfeet green insoles, which help out a lot.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Ik draag de Superfeet Green inlegzolen, die helpen veel."
+        },
+        {
+          "text": "My feet hurt constantly for years.",
+          "source_id": "cqn620t",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten deden jarenlang constant pijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bouw: zool in boot."
+    }
+  },
+  {
+    "post_id": "19103r5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Broer wil zijn broer (postbode) inlegzolen geven voor zijn verjaardag.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "postbode",
+      "situations": [
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zweer erbij.",
+          "source_id": "kgs20s0"
+        },
+        {
+          "solution": "maatzolen via verzekering",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levensveranderend.",
+          "source_id": "kgs1yib"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "Powerstep",
+        "Red Wing"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$100-$200"
+      ],
+      "quotes": [
+        {
+          "text": "I want to get him some insoles for his birthday to help with being on his feet most of the day.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik wil hem inlegzolen geven voor zijn verjaardag, zodat hij het beter volhoudt op zijn voeten."
+        },
+        {
+          "text": "I bought many $100-$200 insoles before I knew this and none compare.",
+          "source_id": "kgs1yib",
+          "kind": "fails",
+          "nl_meaning": "Ik kocht veel inlegzolen van $100-200 voordat ik dit wist, en geen enkele kan eraan tippen."
+        },
+        {
+          "text": "They aren’t a squishy pad to make shoes more comfortable, they are hard plastic and your feet form",
+          "source_id": "kgsp2r3",
+          "kind": "works",
+          "nl_meaning": "Het zijn geen zachte kussentjes om schoenen comfortabeler te maken, ze zijn van hard plastic en je voeten vormen zich ernaar."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Cadeau (verjaardag); stevig > zacht opnieuw."
+    }
+  },
+  {
+    "post_id": "s8uhr5",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe beveiliger met eerdere blessure wil 10+ uursdiensten lopen zonder constante voet- en beenpijn.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "beveiliger",
+      "situations": [
+        "walking_work",
+        "work_boots",
+        "after_injury"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goede boots en inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "htiqt4j"
+        },
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "htirus7"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I know that sore feet etc are a given when first starting out in security",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik weet dat pijnlijke voeten erbij horen als je net begint in de beveiliging."
+        },
+        {
+          "text": "It does it better, then it stops really bothering you.",
+          "source_id": "htis9g9",
+          "kind": "objection",
+          "nl_meaning": "Het wordt beter, daarna stoort het je niet meer echt."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Hoort erbij'-bezwaar."
+    }
+  }
+]

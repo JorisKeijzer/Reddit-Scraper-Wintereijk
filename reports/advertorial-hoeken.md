@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 26 december 2026, op basis van 1.405 gelabelde threads, waarvan 862 relevant, en 1.890 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 27 december 2026, op basis van 1.435 gelabelde threads, waarvan 877 relevant, en 1.927 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -51,6 +51,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **"Ik ben geen watje" (16 december):** een nieuwe postbode: *"I’m not a bitch. Trust me. But my feet hurt so bad every day after work walking 15-20 miles."* Een magazijnstarter: *"my feet start to really hurt about after lunch."* Concurrent: gratis Protalus-zolen via Zappos voor Amazon-medewerkers.
 - **Eerste week, eerste dag (22 december):** een verzorgende: *"I just finished my first week as a CNA and my feet *a c h e* !!"*. Over dure merkschoenen: *"It felt like a nice comfortable shoe but it wasn't a magical moment of relief."* Een leraar: *"Just finished my first full day in the classroom and my feet are killing me!!! We are talking throbbing horrible pain here..."* Bij Target: *"I wore comfortable slippers on my first. day and they literally sent me back home."*
 - **Week 2, ziek gemeld (23 december):** een Walmart-stocker: *"I'm on week 2, and ive already had to call out once last week and once this week."* en *"I wasn't even able to walk back to the break room for lunch yesterday. I had to CRAWL in front of my coworkers"*. Een verzorgende: *"My heels have been hurting tremendously lately and it’s only my second day training as a CNA."* Bezwaar uit de reacties: *"Felt like this for the first few weeks of working, you'll get used to it over time."*
+- **Van kantoor naar de vloer (27 december):** een bartender: *"I just started bartending  2 weeks ago after 10 years of a corporate desk job and my feet are not used to it."* Een dierenartsassistent: *"Not used to being on my feet so much and holy cow this first week has been torturous."* en *"When I get home all I wanna do is put my feet up and not move."*
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -115,6 +116,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Meer demping, meer pijn (20 december):** *"It's going to sound stupid, but shoes that are too soft absolutely kill me."* en *"the more cushion they have the more pain I'll be in."* (apotheker). Een kapper van 23: *"The soft spongy high arch shoes hurt more in the long run."*
 - **De zool redt de verplichte veiligheidsschoen (21 december):** *"Anyone have suggestions I can try aside from quitting this profession?"* en daarna *"The birkenstock qs 700 paired with the vivobarefoot insole is a winner."* Een wandelaar over platgelopen demping: *"doesn’t feel like i’m walking on a yoga mat after a month"*.
 - **De partner koopt (23 december):** *"She’s tried two insoles products from Walmart (around $15 each) but I’m looking to get her something great."* met een budget van $30-100. Ook een vriendin die schoenen zoekt voor haar kok: *"So what do you all use that doesn’t make your feet hurt?"*
+- **Retourangst en cadeaus (27 december):** een serveerster over nieuwe schoenen: *"My only issue is I’m scared it’s gonna be hard to return em."* Een vriendin: *"I really want to get my boyfriend a nice pair of steel toe boots for Christmas."* en het advies *"Double check he doesn't get a boot voucher from his job first."* Een broer: *"I want to get him some insoles for his birthday to help with being on his feet most of the day."*
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

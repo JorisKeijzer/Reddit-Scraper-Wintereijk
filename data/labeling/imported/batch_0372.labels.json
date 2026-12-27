@@ -1,0 +1,492 @@
+[
+  {
+    "post_id": "1cy8dve",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Beginnend arts-assistent met fasciitis plantaris draagt Tread Labs-zolen in tweedehands Brooks; zoekt niet te smalle schoenen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "arts",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Tread Labs inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Tread Labs",
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Draagt ze.",
+          "source_id": "post"
+        },
+        {
+          "solution": "willekeurige sneaker + goede zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "l57zwjo"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Hoka",
+        "On",
+        "Altra",
+        "Clove",
+        "Tread Labs",
+        "Allbirds",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "otherwise you could get whatever sneaker and just shell out a bit for some nice arch support insoles",
+          "source_id": "l57zwjo",
+          "kind": "buying_trigger",
+          "nl_meaning": "Anders koop je gewoon een willekeurige sneaker en geef je wat uit aan goede inlegzolen met boogsteun."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Gewone sneaker + goede zool' = hoek 6."
+    }
+  },
+  {
+    "post_id": "plx0n6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe dierenartsassistent is niet gewend aan staan; eerste week was een marteling; thuis alleen nog voeten omhoog.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "dierenartsassistent",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste vrienden.",
+          "source_id": "hcdrm55"
+        },
+        {
+          "solution": "Crocs werkschoenen",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige zonder kromme rug van pijn.",
+          "source_id": "hcdtdvg"
+        },
+        {
+          "solution": "Alegria met vervangbare inserts",
+          "category": "shoes",
+          "brand_or_product": "Alegria",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Langer mee.",
+          "source_id": "hce2c4e"
+        }
+      ],
+      "brands_mentioned": [
+        "Puma",
+        "Skechers",
+        "Hoka",
+        "Adidas",
+        "Crocs",
+        "Brooks",
+        "Birkenstock",
+        "Dansko",
+        "Alegria"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Not used to being on my feet so much and holy cow this first week has been torturous.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben niet gewend om zoveel op mijn voeten te staan, en jeetje, deze eerste week was een marteling."
+        },
+        {
+          "text": "When I get home all I wanna do is put my feet up and not move.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Als ik thuiskom wil ik alleen mijn voeten omhoog en niet meer bewegen."
+        },
+        {
+          "text": "They have replaceable inserts so the shoes last longer!",
+          "source_id": "hce2c4e",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ze hebben vervangbare inserts, dus de schoenen gaan langer mee!"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuw beroep: dierenartsassistenten; eerste week (hoek 2); vervangbare zool."
+    }
+  },
+  {
+    "post_id": "tjoipg",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Dierenartsassistent zoekt steunende schoenen; Crocs zijn te weinig steun; draagt oude crosscountryschoenen.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "dierenartsassistent",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet steunend genoeg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Lelijk maar steunend.",
+          "source_id": "i1lg3m5"
+        },
+        {
+          "solution": "sneakers + custom orthesen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Elke 6 maanden.",
+          "source_id": "i1lg3m5"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Alegria",
+        "Dansko",
+        "Hoka",
+        "Brooks",
+        "Asics",
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Crocs aren’t supportive enough for my feet.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Crocs geven mijn voeten niet genoeg steun."
+        },
+        {
+          "text": "I wear Danskos. They are hideous and clunky, but SO supportive.",
+          "source_id": "i1lg3m5",
+          "kind": "works",
+          "nl_meaning": "Ik draag Dansko's. Ze zijn lelijk en lomp, maar ZO steunend."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Steun vs uiterlijk."
+    }
+  },
+  {
+    "post_id": "jow44s",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Ambulance: welke boots draag je.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Merklijst zonder pijn."
+    }
+  },
+  {
+    "post_id": "1d9yov7",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hoeveel voet tape per dag.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Maat 'feet'."
+    }
+  },
+  {
+    "post_id": "vnwm1u",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Ervaren serveerster heeft door het inlopen van nieuwe schoenen een grote blaar en een verkleurde teennagel; zus met schoenwinkel: schoenen die bij inlopen pijn doen, blijven pijn doen.",
+      "regions": [
+        "toes",
+        "skin"
+      ],
+      "conditions": [
+        "bunion",
+        "blisters"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Epsomzout-voetbad",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Tegen ontsteking.",
+          "source_id": "ie9m5us"
+        },
+        {
+          "solution": "schoenen inlopen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Blaar en teennagel.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "never had a pair hurt me so bad throughout the break in process.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Nooit eerder deed een paar me zo'n pijn tijdens het inlopen."
+        },
+        {
+          "text": "if you're \"breaking in\" new shoes and they hurt your feet with blisters or just overall foot pain, they'll always do that.",
+          "source_id": "iea0pom",
+          "kind": "objection",
+          "nl_meaning": "Als je nieuwe schoenen 'inloopt' en ze geven blaren of gewoon pijn, dan blijven ze dat doen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Inlopen-mythe (ook NL 24 dec)."
+    }
+  },
+  {
+    "post_id": "1n3pof1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Serveerster hatte Snibbs (deden extreem pijn), Skechers glijden; bang dat schoenen niet terug kunnen als ze gedragen zijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "slipping",
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Snibbs",
+          "category": "shoes",
+          "brand_or_product": "Snibbs",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Doen pijn als geen ander.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Skechers D'Lux Walker",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Glijden.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dansko XP 2.0",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "14-18 maanden, PF weg.",
+          "source_id": "nbfiupl"
+        },
+        {
+          "solution": "Shoes for Crews",
+          "category": "shoes",
+          "brand_or_product": "Shoes for Crews",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Pijn, <6 maanden.",
+          "source_id": "nbgr3u0"
+        }
+      ],
+      "brands_mentioned": [
+        "Snibbs",
+        "Skechers",
+        "Dansko",
+        "Shoes for Crews",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "So I’ve tried Snibbs. I hate them, they hurt my feet like no other shoe I’ve ever worn before.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb Snibbs geprobeerd. Ik haat ze, ze doen mijn voeten pijn als geen andere schoen die ik ooit droeg."
+        },
+        {
+          "text": "My only issue is I’m scared it’s gonna be hard to return em.",
+          "source_id": "nbfdy9h",
+          "kind": "objection",
+          "nl_meaning": "Mijn enige probleem: ik ben bang dat terugsturen moeilijk wordt."
+        },
+        {
+          "text": "Like Snibbs has a policy that if they’re worn you can’t ret",
+          "source_id": "nbfdy9h",
+          "kind": "objection",
+          "nl_meaning": "Snibbs heeft bijvoorbeeld beleid dat je gedragen schoenen niet kunt retourneren."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Retourangst = proefperiode met gedragen-retour als USP."
+    }
+  }
+]

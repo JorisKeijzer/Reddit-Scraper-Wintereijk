@@ -1,0 +1,419 @@
+[
+  {
+    "post_id": "kegr2r",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Lems-boot heeft boogsteun.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Barefoot-productvraag."
+    }
+  },
+  {
+    "post_id": "17perxf",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Werknemer staat urenlang op beton; rubbermatten helpen nauwelijks; zoekt zolen die een jaar of langer meegaan.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "rubbermatten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpt nauwelijks.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dr. Scholl's",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Vroeger goed.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Al jaren.",
+          "source_id": "k85s9w5"
+        },
+        {
+          "solution": "orthesen van voetarts",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Gamechanger.",
+          "source_id": "k84vvn0"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Superfeet",
+        "Easyfit"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My job requires standing on concrete for hours at a time. There are black rubber mats that I try to stand on, but that hardly helps.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Voor mijn werk sta ik urenlang op beton. Er liggen zwarte rubbermatten waar ik op probeer te staan, maar dat helpt nauwelijks."
+        },
+        {
+          "text": "I don't expect soles that literally last for life, but something that'll last a year or more.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik verwacht geen zolen die letterlijk een leven lang meegaan, maar wel iets dat een jaar of langer meegaat."
+        },
+        {
+          "text": "They have a hard cup for the heel that make you land your foot properly",
+          "source_id": "k85s9w5",
+          "kind": "works",
+          "nl_meaning": "Ze hebben een harde hielkom waardoor je je voet goed neerzet."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Levensduurverwachting: 1 jaar."
+    }
+  },
+  {
+    "post_id": "4dpiib",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Duurzame wandelschoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Slijtage."
+    }
+  },
+  {
+    "post_id": "1qr8giz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Machinist met extreem brede voeten (4-6E) heeft pijn en gevoelloze voeten in stalen-neusboots; draagt nu sneakers tegen OSHA in.",
+      "regions": [
+        "toes",
+        "forefoot",
+        "nerve"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "machinist",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "12W stalen-neusboot",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Pijn en gevoelloos.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Keen wide",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabel.",
+          "source_id": "o2re2wi"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing",
+        "JK",
+        "Keen",
+        "Carolina"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet are literally disfigured from shoes.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zijn letterlijk misvormd door schoenen."
+        },
+        {
+          "text": "i am in PAIN, numb foot when at work (machinist).",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb PIJN, gevoelloze voet op het werk (machinist)."
+        },
+        {
+          "text": "nobodys Wides are wide enough.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Niemands brede modellen zijn breed genoeg."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Breedte: zool moet bijknipbaar/dun zijn."
+    }
+  },
+  {
+    "post_id": "c5l7th",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Pas afgestudeerde verpleegkundige heeft na een 12-uursdienst pijnlijke voeten in Puma-sneakers.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Puma-sneakers",
+          "category": "shoes",
+          "brand_or_product": "Puma",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet goed genoeg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Brooks + compressiesokken",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn eind van dag.",
+          "source_id": "es2jga8"
+        },
+        {
+          "solution": "Hoka/Asics rouleren",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Drukpunten wisselen.",
+          "source_id": "es2ljx0"
+        },
+        {
+          "solution": "Birkenstock-klompen (hard)",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Harde zolen beste.",
+          "source_id": "es2iuh5"
+        }
+      ],
+      "brands_mentioned": [
+        "Puma",
+        "Brooks",
+        "Hoka",
+        "Asics",
+        "Merrell",
+        "Dansko",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I also rotate between my hokas and asics if I’m working more than a couple days in a row to change pressure points",
+          "source_id": "es2ljx0",
+          "kind": "works",
+          "nl_meaning": "Ik wissel ook tussen mijn Hoka's en Asics als ik meer dan een paar dagen achter elkaar werk, om de drukpunten te veranderen."
+        },
+        {
+          "text": "Hard soles are the best, my feet rarely hurt.",
+          "source_id": "es2iuh5",
+          "kind": "works",
+          "nl_meaning": "Harde zolen zijn het best, mijn voeten doen zelden pijn."
+        },
+        {
+          "text": "I go through shoes every 3 months usually.",
+          "source_id": "es2q66n",
+          "kind": "fails",
+          "nl_meaning": "Ik verslijt meestal elke 3 maanden schoenen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Harde zolen zijn het best' + rouleren."
+    }
+  },
+  {
+    "post_id": "1ejcz4s",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Patiëntvervoerder in het ziekenhuis loopt 8 mijl per dienst; Hoka Bondi 8 heeft te veel boogsteun en te weinig hielsteun.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "patiëntvervoerder",
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_high"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi 8",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Te veel boog.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Nooit pijn.",
+          "source_id": "lgcvezb"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Birkenstock",
+        "Nike",
+        "Brooks",
+        "Oboz",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I am working as a transporter walked around 8 miles per shift, and my feet feel like they are dying.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk als patiëntvervoerder, loop zo'n 8 mijl per dienst, en mijn voeten voelen alsof ze doodgaan."
+        },
+        {
+          "text": "supportive in the heel without too much in the arch.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Steun in de hiel, zonder te veel in de boog."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Opnieuw 'te veel boog'; hielsteun gewenst."
+    }
+  }
+]
