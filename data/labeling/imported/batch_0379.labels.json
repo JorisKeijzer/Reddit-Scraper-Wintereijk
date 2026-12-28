@@ -1,0 +1,213 @@
+[
+  {
+    "post_id": "bfhg2r",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vriend zoekt schoenen voor zijn vriendin met hypermobiele voeten en knieën in semi-retail; wat in de winkel comfortabel voelt, is op de lange termijn vreselijk.",
+      "regions": [
+        "whole_foot",
+        "ankle"
+      ],
+      "conditions": [
+        "hypermobility"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "knielaarzen zonder hak",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Stabiliseren enkels.",
+          "source_id": "eldzrql"
+        },
+        {
+          "solution": "Adidas Cloudfoam",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zegen.",
+          "source_id": "elfg5lz"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "We've tried all manner of footwear but whatever seems to be most comfortable in store is terrible long term.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "We hebben allerlei schoenen geprobeerd, maar wat in de winkel het comfortabelst voelt, is op de lange termijn vreselijk."
+        },
+        {
+          "text": "would prefer some options that are somewhat business oriented / smart looking (without looking like grandma shoes)",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Het liefst iets dat er zakelijk en netjes uitziet (zonder oma-schoenen)."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Winkelgevoel vs lange termijn (opnieuw); partner koopt."
+    }
+  },
+  {
+    "post_id": "77g3x8",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bootsdrager vermoedt dat zweetvoeten het voetbed van zijn boots voortijdig ruïneren; reacties: rouleren, wollen sokken, bacteriën zijn de oorzaak.",
+      "regions": [
+        "skin"
+      ],
+      "conditions": [
+        "sweaty_feet",
+        "foot_odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat",
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "boots afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Laten luchten.",
+          "source_id": "dolj8xc"
+        },
+        {
+          "solution": "wollen sokken (antimicrobieel)",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "dolm6ww"
+        }
+      ],
+      "brands_mentioned": [
+        "Smartwool",
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Don’t wear the same boots every day. Alternate days so that the boots can air out.",
+          "source_id": "dolj8xc",
+          "kind": "works",
+          "nl_meaning": "Draag niet elke dag dezelfde boots. Wissel af zodat ze kunnen luchten."
+        },
+        {
+          "text": "They are anti microbial, which I believe the issue with this usually stems from the bacteria not necessarily the sweat itself.",
+          "source_id": "dolm6ww",
+          "kind": "copper",
+          "nl_meaning": "Ze zijn antimicrobieel; het probleem komt meestal door de bacteriën, niet per se door het zweet zelf."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Antimicrobieel = koper-mechanisme (hoek 3); bacterie vs zweet."
+    }
+  },
+  {
+    "post_id": "93fc9u",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Strak gevoel onder voet bij hardlopen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sport."
+    }
+  },
+  {
+    "post_id": "1gvbw7q",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Barefoot-hardloper kreeg fasciitis.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlopen."
+    }
+  }
+]

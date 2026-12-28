@@ -1,0 +1,571 @@
+[
+  {
+    "post_id": "1ircaf6",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "27-jarige met hypermobiliteit heeft sinds 2021 fasciitis plantaris, alles geprobeerd, na fysio erger en zenuwpijn; voelt zich hopeloos.",
+      "regions": [
+        "heel",
+        "arch",
+        "nerve"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "hypermobility",
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "fysiotherapie",
+          "category": "physio",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Erger en zenuwpijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "extreem stijve orthese",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Werkt goed.",
+          "source_id": "md7qjkh"
+        },
+        {
+          "solution": "super stijve boog",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pas toen verbetering.",
+          "source_id": "md8m2nd"
+        },
+        {
+          "solution": "gel, vilt, hiel",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Eerder geprobeerd.",
+          "source_id": "md8m2nd"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I feel completely hopeless I'll never get better.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik voel me compleet hopeloos, ik word nooit meer beter."
+        },
+        {
+          "text": "an extremely rigid orthotic works well for me.",
+          "source_id": "md7qjkh",
+          "kind": "works",
+          "nl_meaning": "Een extreem stijve orthese werkt goed voor mij."
+        },
+        {
+          "text": "It was only once I got some that were super rigid at the arch that I started to feel improvement",
+          "source_id": "md8m2nd",
+          "kind": "works",
+          "nl_meaning": "Pas toen ik zolen kreeg die bij de boog superstijf waren, begon ik verbetering te voelen."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Stijf > zacht, sterkste bewijs (gel/vilt faalde)."
+    }
+  },
+  {
+    "post_id": "1ivdrxy",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Persoon met hypermobiele voeten (hoge boog die bij staan inzakt) vindt alleen Crocs steunend; zoekt alternatieven.",
+      "regions": [
+        "arch",
+        "ankle"
+      ],
+      "conditions": [
+        "hypermobility",
+        "overpronation"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige die steunen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Leven veranderd.",
+          "source_id": "me6gbic"
+        },
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Advies.",
+          "source_id": "me724x4"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Hoka",
+        "Dr. Martens",
+        "Keen",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My arches are high until I stand, where my feet overpronate and my arches flatten.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn bogen zijn hoog tot ik ga staan; dan pronoeren mijn voeten en worden mijn bogen plat."
+        },
+        {
+          "text": "My life changed when I got my first pair of hokas tbh. I can walk twice the distance a day in them",
+          "source_id": "me6gbic",
+          "kind": "works",
+          "nl_meaning": "Mijn leven veranderde met mijn eerste paar Hoka's. Ik kan er twee keer zo ver mee lopen per dag."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Inzakkende boog."
+    }
+  },
+  {
+    "post_id": "xpnaka",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Doorbloeding handen en voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Biohacking."
+    }
+  },
+  {
+    "post_id": "3w071s",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Walmart-uitlader (2 maanden) draagt gewone tennisschoenen met goedkope zolen die slijten; zoekt duurzame schoenen/zolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goedkope inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Slijten.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Saucony hardloopschoenen",
+          "category": "shoes",
+          "brand_or_product": "Saucony",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Elke 3 maanden versleten.",
+          "source_id": "cxsckvx"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "cxsde4a"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Skechers",
+        "Saucony",
+        "Superfeet",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Turns out running shoes aren't actually meant for all-day wear (even though they are super comfy.)",
+          "source_id": "cxsckvx",
+          "kind": "objection",
+          "nl_meaning": "Hardloopschoenen zijn eigenlijk niet bedoeld voor de hele dag dragen (ook al zijn ze super comfortabel)."
+        },
+        {
+          "text": "bc a 10 hour shift needs to be comfortable on day 1",
+          "source_id": "cxta8rn",
+          "kind": "desire",
+          "nl_meaning": "Want een dienst van 10 uur moet op dag 1 comfortabel zijn."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Comfortabel op dag 1' = geen inloop-belofte."
+    }
+  },
+  {
+    "post_id": "1e1v59v",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Walmart-kassamedewerker staat de hele dag op één plek; goede schoenen, dure nieuwe zolen en een mat helpen niet.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kassamedewerker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "dure inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Doet nog steeds pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "mat",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Helpt niet veel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Red Wing Ashby + zool",
+          "category": "shoes",
+          "brand_or_product": "Red Wing",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn 12 uur.",
+          "source_id": "lcwyr07"
+        },
+        {
+          "solution": "meer bewegen tijdens kassawerk",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt een beetje.",
+          "source_id": "lcx4ysy"
+        }
+      ],
+      "brands_mentioned": [
+        "Red Wing",
+        "Hoka",
+        "Fit2Run"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$65"
+      ],
+      "quotes": [
+        {
+          "text": "I’m a Cashier. So I’m standing in mostly one place all day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben kassamedewerker, dus ik sta de hele dag vooral op één plek."
+        },
+        {
+          "text": "I have good shoes that weren’t cheap and are normally pretty comfy for walking and stuff, and I have relatively expensive insoles",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb goede schoenen die niet goedkoop waren en normaal prima lopen, en vrij dure inlegzolen."
+        },
+        {
+          "text": "I have a mat to stand on too but it doesn’t help much.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb ook een mat om op te staan, maar die helpt niet veel."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Stilstaan op één plek; alles geprobeerd."
+    }
+  },
+  {
+    "post_id": "1urpqiq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker krijgt $130 voor nieuwe schoenen en vraagt of zolen erbij zitten; collega kocht zelf zolen omdat de vergoede tegenviel.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok Flexweave",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "3e/4e paar.",
+          "source_id": "owhm4z9"
+        },
+        {
+          "solution": "vergoede Zappos-zool",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet goed, zelf gekocht.",
+          "source_id": "owhk49c"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Keen",
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$130",
+        "$10-$15"
+      ],
+      "quotes": [
+        {
+          "text": "I need insoles too. Will they come together or I need to buy?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik heb ook inlegzolen nodig. Zitten die erbij of moet ik ze kopen?"
+        },
+        {
+          "text": "I did not like the insole so I just bought a different pair off Amazon for $10-$15 with my own",
+          "source_id": "owhk49c",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik vond de inlegzool niet goed, dus kocht ik zelf een ander paar op Amazon voor $10-15."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Werkgevertegoed; zool apart kopen."
+    }
+  },
+  {
+    "post_id": "tq8zze",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Amazon-medewerker: Reebok-veiligheidsschoenen via Zappos scheuren binnenin na 2 maanden; collega's: krappe composietneus, 4 paar geretourneerd.",
+      "regions": [
+        "toes",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok via Zappos",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Scheuren binnenin.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Reebok half boots + aftermarket zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Reebok",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zolen nodig.",
+          "source_id": "i2fn9v6"
+        },
+        {
+          "solution": "Timberland Pro",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Comfortabel.",
+          "source_id": "i2fsun4"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Zappos",
+        "New Balance",
+        "Timberland",
+        "Skechers",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Only been two months and shoes are not comfortable anymore",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Pas twee maanden en de schoenen zijn al niet meer comfortabel."
+        },
+        {
+          "text": "I've already returned 4 pairs trying to find one I like.",
+          "source_id": "i2fne6a",
+          "kind": "fails",
+          "nl_meaning": "Ik heb al 4 paar geretourneerd in de zoektocht naar een paar dat ik fijn vind."
+        },
+        {
+          "text": "I like them but they 100% need aftermarket insoles.",
+          "source_id": "i2fn9v6",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik vind ze fijn, maar ze hebben 100% losse inlegzolen nodig."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Veiligheidsschoen + losse zool = standaard."
+    }
+  }
+]

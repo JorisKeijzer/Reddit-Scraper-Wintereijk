@@ -1,0 +1,489 @@
+[
+  {
+    "post_id": "1f0dvwx",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Comfortabele pantoffels.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "1lrtfk7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Arts-assistent krijgt hiel- en lage rugpijn van lang staan bij visites; Ultraboosts zijn versleten; wil geen $200 uitgeven zonder advies.",
+      "regions": [
+        "heel",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "arts",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee paar: staan en lopen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eigen systeem.",
+          "source_id": "n1dvmic"
+        },
+        {
+          "solution": "Dansko in de OK",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Uitstekend voor staan.",
+          "source_id": "n1dg1h0"
+        },
+        {
+          "solution": "Altra (rouleren)",
+          "category": "shoes",
+          "brand_or_product": "Altra",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voeten best eind van dag.",
+          "source_id": "n1e1b3q"
+        }
+      ],
+      "brands_mentioned": [
+        "Adidas",
+        "New Balance",
+        "Hoka",
+        "Brooks",
+        "Dansko",
+        "Birkenstock",
+        "Merrell",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$200"
+      ],
+      "quotes": [
+        {
+          "text": "I get pretty bad heel pain and lower back pain during work because I'm standing for so long",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik krijg flinke hiel- en lage rugpijn op het werk omdat ik zo lang sta."
+        },
+        {
+          "text": "I don't want to blow $200 on a pair of shoes without getting other recommendations",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik wil geen $200 aan een paar schoenen uitgeven zonder andere aanbevelingen."
+        },
+        {
+          "text": "I’m an ortho resident so I need 2 pairs of shoes: one for standing and one for walking.",
+          "source_id": "n1dvmic",
+          "kind": "works",
+          "nl_meaning": "Ik ben orthopedie-assistent, dus ik heb 2 paar schoenen nodig: een voor staan en een voor lopen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Staan ≠ lopen; aparte behoefte."
+    }
+  },
+  {
+    "post_id": "3iokog",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Apotheker deelt routine tegen pijnlijke benen/voeten van staan: Dr. Scholl's + compressiekousen; anderen: afvallen, voetbad.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's + compressiekousen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Bijna nooit pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "70 pond afvallen",
+          "category": "weight_loss",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "cuigntt"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Nabee",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "When helping at pickup or drive-thru I would stand on my ankles to try to shift the weight a little bit.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Bij de afhaal of drive-thru ging ik op mijn enkels staan om het gewicht een beetje te verplaatsen."
+        },
+        {
+          "text": "I'm almost never sore at the end of an 8-10 hour shift.",
+          "source_id": "post",
+          "kind": "works",
+          "nl_meaning": "Ik heb bijna nooit pijn aan het eind van een dienst van 8-10 uur."
+        },
+        {
+          "text": "WASH YO FEET! For real though, wash your shoes or find a way to neutralize that odor.",
+          "source_id": "cuis0wq",
+          "kind": "copper",
+          "nl_meaning": "WAS JE VOETEN! Maar serieus: was je schoenen of zoek een manier om die geur te neutraliseren."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geur neutraliseren (hoek 3)."
+    }
+  },
+  {
+    "post_id": "1o7xb2t",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nachtdienst-verzorgende overweegt Crocs als werkschoen; huidige schoenen op; geen groot budget; reacties: glad, geen steun, maar één collega kan er 16 uur in.",
+      "regions": [
+        "whole_foot",
+        "ankle"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "verzorgende",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "slipping"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Glad en geen steun vs 16 uur geen pijn.",
+          "source_id": "njr0fk4"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I just know my shoes are on their last string of life it feels and I need something new but not bank braking.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik weet dat mijn schoenen op hun laatste benen lopen en ik heb iets nieuws nodig, maar niet peperduur."
+        },
+        {
+          "text": "No arch support. Slippery when wet.",
+          "source_id": "njryuj4",
+          "kind": "objection",
+          "nl_meaning": "Geen boogsteun. Glad als het nat is."
+        },
+        {
+          "text": "crocs I can wear 16 hours and my feet dont hurt",
+          "source_id": "njr0fk4",
+          "kind": "works",
+          "nl_meaning": "Crocs kan ik 16 uur dragen en mijn voeten doen geen pijn."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Budget-gevoelig; Crocs-debat."
+    }
+  },
+  {
+    "post_id": "9ccuhi",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Dansko's kapot na enkele weken.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Duurzaamheid, geen pijn."
+    }
+  },
+  {
+    "post_id": "1ae7qmr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Kok geeft tip: twee lagen inlegzolen en dikke sokken tegen vermoeidheid op beton; reacties: compressiekousen, geen overgewicht, steun boven demping.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "twee lagen inlegzolen + dikke sokken",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": true,
+          "reason": "Eigen tip.",
+          "source_id": "post"
+        },
+        {
+          "solution": "compressiekousen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geheim wapen.",
+          "source_id": "kk6qv2t"
+        },
+        {
+          "solution": "wollen sokken + Birkenstock",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Meer steun dan demping nodig.",
+          "source_id": "kk6l7sb"
+        }
+      ],
+      "brands_mentioned": [
+        "Sika",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Providing yourself with as much cushion as possible is",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Jezelf zoveel mogelijk demping geven is ..."
+        },
+        {
+          "text": "I needed support more than cushioning.",
+          "source_id": "kk6l7sb",
+          "kind": "objection",
+          "nl_meaning": "Ik had meer steun nodig dan demping."
+        },
+        {
+          "text": "Compression socks are a secret weapon for surgeons too.",
+          "source_id": "kk6qv2t",
+          "kind": "works",
+          "nl_meaning": "Compressiesokken zijn ook een geheim wapen voor chirurgen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Demping-mythe vs 'support more than cushioning'."
+    }
+  },
+  {
+    "post_id": "13ur9lq",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Kok met fasciitis plantaris vraagt wat het werk draaglijker maakt; reacties: balletje rollen, boogsteun, cortisone, Dansko gaf PF.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "tennisbal rollen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige wat helpt.",
+          "source_id": "jm20u9w"
+        },
+        {
+          "solution": "cortisonespuiten",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Een tot 3 maanden.",
+          "source_id": "jm2869e"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Gaf PF.",
+          "source_id": "jm216rs"
+        },
+        {
+          "solution": "Skechers + gelinserts",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "PF weg.",
+          "source_id": "jm216rs"
+        }
+      ],
+      "brands_mentioned": [
+        "Dansko",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’ve had three rounds of cortisone shots into my heels.",
+          "source_id": "jm2869e",
+          "kind": "fails",
+          "nl_meaning": "Ik heb drie rondes cortisonespuiten in mijn hielen gehad."
+        },
+        {
+          "text": "I used to get home and be in so much pain after a full shift.",
+          "source_id": "jm2so01",
+          "kind": "pain",
+          "nl_meaning": "Vroeger kwam ik thuis met zoveel pijn na een volle dienst."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Gemengd: Dansko-kritiek."
+    }
+  }
+]
