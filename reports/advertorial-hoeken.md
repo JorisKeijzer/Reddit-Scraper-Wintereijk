@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 28 december 2026, op basis van 1.465 gelabelde threads, waarvan 890 relevant, en 1.960 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 29 december 2026, op basis van 1.495 gelabelde threads, waarvan 907 relevant, en 2.003 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -52,6 +52,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Eerste week, eerste dag (22 december):** een verzorgende: *"I just finished my first week as a CNA and my feet *a c h e* !!"*. Over dure merkschoenen: *"It felt like a nice comfortable shoe but it wasn't a magical moment of relief."* Een leraar: *"Just finished my first full day in the classroom and my feet are killing me!!! We are talking throbbing horrible pain here..."* Bij Target: *"I wore comfortable slippers on my first. day and they literally sent me back home."*
 - **Week 2, ziek gemeld (23 december):** een Walmart-stocker: *"I'm on week 2, and ive already had to call out once last week and once this week."* en *"I wasn't even able to walk back to the break room for lunch yesterday. I had to CRAWL in front of my coworkers"*. Een verzorgende: *"My heels have been hurting tremendously lately and it’s only my second day training as a CNA."* Bezwaar uit de reacties: *"Felt like this for the first few weeks of working, you'll get used to it over time."*
 - **Van kantoor naar de vloer (27 december):** een bartender: *"I just started bartending  2 weeks ago after 10 years of a corporate desk job and my feet are not used to it."* Een dierenartsassistent: *"Not used to being on my feet so much and holy cow this first week has been torturous."* en *"When I get home all I wanna do is put my feet up and not move."*
+- **Eerste week (29 december):** een barback: *"So I just started working my first barbacking gig on Tuesday"* en *"my feet are killing me. I have some insoles that help a bit"*. Een magazijnmedewerker van 30: *"my body is falling apart and I’m only 30 years old."* en *"I keep thinking I’m just being a baby"*.
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -67,6 +68,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Zolen zelf desinfecteren (22 december):** *"I usually just take my insoles out and spray them with alcohol."* en *"I’m not a sweaty person, just my feet unfortunately."* (Amazon). Over veiligheidsschoenen: *"Safety shoes will make your feet hot."*
 - **Hitte en geur in werkboots (25 december):** een elektricien: *"I'm at a loss here..I've tried more socks then I can count."* Een verzorgende: *"Omg I just got off work and my feet are just hot pulsating shooting pain."* Een verpleegkundige over geur: *"The bacteria that causes a decent portion of the odor can't live at freezer temps."* Over pantoffels: *"Slippers will smell eventually since your can't wash them."*
 - **Bacteriën, niet zweet (28 december):** over wollen sokken: *"They are anti microbial, which I believe the issue with this usually stems from the bacteria not necessarily the sweat itself."* en *"Don’t wear the same boots every day. Alternate days so that the boots can air out."* Een apotheker: *"WASH YO FEET! For real though, wash your shoes or find a way to neutralize that odor."*
+- **Alles geprobeerd tegen geur (29 december):** een serveerster: *"What do you do to stop them from reeking? I've tried everything and nothing seems to work."* Het advies is dagelijks werk: *"Also spray your shoes with foot spray, after each shift."*
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
 - **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
@@ -119,6 +121,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **De zool redt de verplichte veiligheidsschoen (21 december):** *"Anyone have suggestions I can try aside from quitting this profession?"* en daarna *"The birkenstock qs 700 paired with the vivobarefoot insole is a winner."* Een wandelaar over platgelopen demping: *"doesn’t feel like i’m walking on a yoga mat after a month"*.
 - **De partner koopt (23 december):** *"She’s tried two insoles products from Walmart (around $15 each) but I’m looking to get her something great."* met een budget van $30-100. Ook een vriendin die schoenen zoekt voor haar kok: *"So what do you all use that doesn’t make your feet hurt?"*
 - **Retourangst en cadeaus (27 december):** een serveerster over nieuwe schoenen: *"My only issue is I’m scared it’s gonna be hard to return em."* Een vriendin: *"I really want to get my boyfriend a nice pair of steel toe boots for Christmas."* en het advies *"Double check he doesn't get a boot voucher from his job first."* Een broer: *"I want to get him some insoles for his birthday to help with being on his feet most of the day."*
+- **Het is de zool, niet de schoen (29 december):** een kok: *"maybe it’s not about the shoes but the inserts?"* Reacties: *"Yep, been swearing by hard inserts for years now."* en *"They'll keep your feet from hurting even when you're wearing $20 Walmart shoe"*. Een bartender: *"I've worn Doc Martens with insoles to Chuck Taylor's with insoles, but always insoles."* Een magazijnmedewerker: *"Not the shoes... get the insoles"*.
 - **Waarom het werkt:** het verlaagt de drempel (geen nieuwe schoenen nodig) en rechtvaardigt de zoolprijs naast een goedkope of verplichte werkschoen.
 
 ## Wat je níet moet doen (claims)

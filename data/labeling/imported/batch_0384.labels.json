@@ -1,0 +1,579 @@
+[
+  {
+    "post_id": "48vu70",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe barback (sinds dinsdag) heeft kapotte voeten; zolen helpen een beetje.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "barback",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpen een beetje.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Doc Martens + gevoerde zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Martens",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Uren staan.",
+          "source_id": "d0n9aua"
+        },
+        {
+          "solution": "vloermatten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Game changer.",
+          "source_id": "d0mzrtd"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Mozo",
+        "Converse",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "So I just started working my first barbacking gig on Tuesday",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik ben dinsdag begonnen met mijn eerste baan als barback."
+        },
+        {
+          "text": "my feet are killing me. I have some insoles that help a bit",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten slopen me. Ik heb inlegzolen die een beetje helpen."
+        },
+        {
+          "text": "I can start feeling the difference on a bare floor after about three hours.",
+          "source_id": "d0mzrtd",
+          "kind": "pain",
+          "nl_meaning": "Op een kale vloer begin ik het verschil na ongeveer drie uur te voelen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste week (hoek 2)."
+    }
+  },
+  {
+    "post_id": "8wwk4z",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Horecamedewerker moet volledig zwarte schoenen voor twee banen; heeft alles geprobeerd; zoekt iets tegen kloppende voeten en pijnlijke bogen na 8-12 uur.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Doc Martens + inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Martens",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Sexy en comfortabel.",
+          "source_id": "e1zr67b"
+        },
+        {
+          "solution": "twee paar afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Langer mee en beter voor voeten.",
+          "source_id": "e1z78qe"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Dansko",
+        "Nike",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Anybody have shoes that save their feet from throbbing and arches from aching after 8-12 hour shifts?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Heeft iemand schoenen die je voeten behoeden voor kloppen en je bogen voor pijn na diensten van 8-12 uur?"
+        },
+        {
+          "text": "Buy two good pairs of shoes and wear each pair on alternate shifts.",
+          "source_id": "e1z78qe",
+          "kind": "works",
+          "nl_meaning": "Koop twee goede paren en draag ze om de dienst."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode zwart; rouleren."
+    }
+  },
+  {
+    "post_id": "m8ijgj",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Walmart OGP-medewerker met platvoeten heeft al voor de lunch kapotte voeten; vraagt zolen of schoen.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Timberland Pro werkboots",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Super comfortabel.",
+          "source_id": "grhxyfa"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Timberland",
+        "Keen",
+        "Georgia",
+        "New Balance"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have flat feet, and my feet are literally killing me before I get to lunch lmao.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb platvoeten en mijn voeten slopen me letterlijk al voor de lunch."
+        },
+        {
+          "text": "Insoles or a specific shoe?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Inlegzolen of een specifieke schoen?"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Voor de lunch' = tijdmoment."
+    }
+  },
+  {
+    "post_id": "sr6pk1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-meme 'RIP my feet'; reacties over het verbod op zitten voor laagbetaalde werknemers.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "trapjes om op te zitten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Helpt ZO veel.",
+          "source_id": "hwqanvx"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I will never understand why US companies think low wage employees sitting is a sin.",
+          "source_id": "hwqb6l0",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik zal nooit begrijpen waarom Amerikaanse bedrijven zitten voor laagbetaalde werknemers een zonde vinden."
+        },
+        {
+          "text": "I got written up for sitting on one while waiting for work",
+          "source_id": "hwr7j9k",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik kreeg een aantekening omdat ik op een trapje zat terwijl ik op werk wachtte."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Niet mogen zitten = kern staanzijn."
+    }
+  },
+  {
+    "post_id": "x27squ",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker heeft na 9 maanden nog steeds voetpijn en wil alles doen om er vanaf te komen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken + hardere wandelschoenen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levensredder.",
+          "source_id": "imhxpao"
+        },
+        {
+          "solution": "Zappos-veiligheidsschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": false,
+          "reason": "Niet comfortabel.",
+          "source_id": "imi4507"
+        }
+      ],
+      "brands_mentioned": [
+        "Under Armour",
+        "Zappos",
+        "Keen"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I been at Amazon 9 months now & still having foot pain . How do y’all do it ???",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik zit 9 maanden bij Amazon en heb nog steeds voetpijn. Hoe doen jullie het???"
+        },
+        {
+          "text": "I’ll do anything to get rid of this pain!",
+          "source_id": "imibbqb",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik doe alles om van deze pijn af te komen!"
+        },
+        {
+          "text": "I also prefer harder soled hiking shoes vs more cushioned shoes.",
+          "source_id": "imhxpao",
+          "kind": "works",
+          "nl_meaning": "Ik geef ook de voorkeur aan wandelschoenen met hardere zool boven schoenen met meer demping."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Wennen' werkt niet na 9 maanden; harder > zacht."
+    }
+  },
+  {
+    "post_id": "1v3rnky",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "product_review",
+      "problem_summary_nl": "Amazon-medewerker toont nieuwe zolen van hetzelfde merk ($10, 3 maanden); collega's: Protalus deed pijn (voor hoge boog), MOVE $50.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "magazijnmedewerker",
+      "situations": [
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "arch_too_high",
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goedkope zolen $10",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "3 maanden.",
+          "source_id": "oz5h0h8"
+        },
+        {
+          "solution": "Protalus",
+          "category": "otc_insole",
+          "brand_or_product": "Protalus",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Bleef pijn doen.",
+          "source_id": "oz5n11q"
+        }
+      ],
+      "brands_mentioned": [
+        "MOVE",
+        "Protalus"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "50 bucks",
+        "10 bucks"
+      ],
+      "quotes": [
+        {
+          "text": "I use MOVE All Day insoles but don’t want to pay 50 bucks for another pair",
+          "source_id": "oz5d1ar",
+          "kind": "objection",
+          "nl_meaning": "Ik gebruik MOVE All Day-zolen, maar wil geen 50 dollar betalen voor een nieuw paar."
+        },
+        {
+          "text": "The protalus insoles hurt my feet. I tried them for a month to see if I needed to break them in but it kept hurting the same.",
+          "source_id": "oz5n11q",
+          "kind": "fails",
+          "nl_meaning": "De Protalus-zolen deden pijn aan mijn voeten. Ik probeerde ze een maand om te zien of ze moesten inlopen, maar het bleef even veel pijn doen."
+        },
+        {
+          "text": "Protalus are made for supper high arch feet.",
+          "source_id": "oz5pevj",
+          "kind": "objection",
+          "nl_meaning": "Protalus zijn gemaakt voor voeten met een superhoge boog."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Prijsdrempel $50 voor vervanging; te hoge boog (5e keer)."
+    }
+  },
+  {
+    "post_id": "1v6n1ki",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Magazijnmedewerker (30) loopt 15-20k stappen in 10-11 uur; voeten, enkels, knieën en rug doen zo'n pijn dat slapen niet lukt; wil elk bedrag betalen.",
+      "regions": [
+        "whole_foot",
+        "ankle",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet $65",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Ok, beter dan Dr. Scholl's.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Michelin werkboots",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "1,5 jaar nog goed.",
+          "source_id": "ozrr4lm"
+        }
+      ],
+      "brands_mentioned": [
+        "Orthofeet",
+        "Dr. Feet",
+        "Superfeet",
+        "Dr. Scholl's",
+        "Michelin"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "65"
+      ],
+      "quotes": [
+        {
+          "text": "my body is falling apart and I’m only 30 years old.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn lichaam valt uit elkaar en ik ben pas 30."
+        },
+        {
+          "text": "I keep thinking I’m just being a baby",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik blijf denken dat ik me gewoon aanstel."
+        },
+        {
+          "text": "my feet, ankles, knees, back hurt so bad I can’t sleep at night",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Mijn voeten, enkels, knieën en rug doen zo'n pijn dat ik 's nachts niet kan slapen."
+        },
+        {
+          "text": "I don’t care how much they cost at this point. I just need something better.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Het kan me niet schelen wat ze kosten. Ik heb gewoon iets beters nodig."
+        },
+        {
+          "text": "Not the shoes... get the insoles",
+          "source_id": "ozscin0",
+          "kind": "works",
+          "nl_meaning": "Niet de schoenen... koop de inlegzolen."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Sterk: wanhoop + prijsongevoelig + 'aanstellen'-schaamte."
+    }
+  },
+  {
+    "post_id": "10nrtvk",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Badkamerventilatie.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  }
+]

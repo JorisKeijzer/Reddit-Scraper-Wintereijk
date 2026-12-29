@@ -1,0 +1,203 @@
+[
+  {
+    "post_id": "bx498v",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Beveiliger loopt 20 km per 12-uursdienst; voeten vol blaren en rauwe plekken; boots pas een maand oud; geen budget voor nieuwe.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [
+        "blisters"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "beveiliger",
+      "situations": [
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "moleskin",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Bij lange diensten.",
+          "source_id": "eq3lojg"
+        },
+        {
+          "solution": "Powerstep + Darn Tough",
+          "category": "otc_insole",
+          "brand_or_product": "Powerstep",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voeten zullen je danken.",
+          "source_id": "eq3ettp"
+        }
+      ],
+      "brands_mentioned": [
+        "Danner",
+        "Powerstep",
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my feet are covered in so many blisters and places where my skin is worn raw",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten zitten vol blaren en plekken waar de huid rauw is geschuurd."
+        },
+        {
+          "text": "I'm not in a place financially to dish out on new boots yet, these are only a month old",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik kan me financieel nog geen nieuwe boots veroorloven, deze zijn pas een maand oud."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Budget: zool goedkoper dan nieuwe boot (hoek 6)."
+    }
+  },
+  {
+    "post_id": "7k5fje",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Warme voeten en handen in de kou (leger).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kou."
+    }
+  },
+  {
+    "post_id": "156ex4s",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Schoenen voor stedentrips.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "9ws8kv",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Sokken en schoenen voor Disneyland.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "2r0eo5",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Natuurlijke bevalling.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  }
+]

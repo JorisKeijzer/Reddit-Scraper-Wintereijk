@@ -1,0 +1,593 @@
+[
+  {
+    "post_id": "1qd2g4e",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Koksstudent moet zwarte antislip-leren schoenen; de voorgeschreven zijn lelijk en $190; overweegt Dr. Martens maar vreest inloop-pijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Martens werkveilig",
+          "category": "shoes",
+          "brand_or_product": "Dr. Martens",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Gaat jaren mee.",
+          "source_id": "nzmuu71"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Shoes for Crews",
+        "SRMax"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$190"
+      ],
+      "quotes": [
+        {
+          "text": "I'm not dropping $190 on clunky leather slip ons",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik geef geen $190 uit aan lompe leren instappers."
+        },
+        {
+          "text": "Yeah they're the ugliest shoes you've ever seen but its between that and a job.",
+          "source_id": "nzmug67",
+          "kind": "objection",
+          "nl_meaning": "Ja, het zijn de lelijkste schoenen ooit, maar het is dat of geen baan."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode + uiterlijk; zool in eigen gekozen schoen."
+    }
+  },
+  {
+    "post_id": "1r7o1td",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Kok stelt dat het misschien niet om de schoen maar om de insert gaat: goedkope Dr. Scholl's in $60 Crocs = $100+ schoen; reacties: harde inserts al jaren.",
+      "regions": [
+        "whole_foot",
+        "arch",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Crocs Bistro + Dr. Scholl's hiel/boog",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Als $100+ schoen.",
+          "source_id": "post"
+        },
+        {
+          "solution": "harde inserts (Red Wing/Superfeet)",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zelfs in $20 Walmart-schoenen.",
+          "source_id": "o5yuy2g"
+        },
+        {
+          "solution": "Nunn Bush serveerschoenen",
+          "category": "shoes",
+          "brand_or_product": "Nunn Bush",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Als planken, rug verpest.",
+          "source_id": "o5yv93r"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Dr. Scholl's",
+        "Nunn Bush",
+        "Red Wing",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$60",
+        "$100+",
+        "$50",
+        "$20"
+      ],
+      "quotes": [
+        {
+          "text": "maybe it’s not about the shoes but the inserts?",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Misschien gaat het niet om de schoenen maar om de inlegzolen?"
+        },
+        {
+          "text": "Yep, been swearing by hard inserts for years now.",
+          "source_id": "o5yuy2g",
+          "kind": "works",
+          "nl_meaning": "Ja, ik zweer al jaren bij harde inlegzolen."
+        },
+        {
+          "text": "They'll keep your feet from hurting even when you're wearing $20 Walmart shoe",
+          "source_id": "o5yuy2g",
+          "kind": "works",
+          "nl_meaning": "Ze voorkomen voetpijn, zelfs als je Walmart-schoenen van $20 draagt."
+        },
+        {
+          "text": "they felt like walking on planks and royally screwed up my back.",
+          "source_id": "o5yv93r",
+          "kind": "fails",
+          "nl_meaning": "Ze voelden alsof ik op planken liep en hebben mijn rug flink verpest."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kern van hoek 6: 'het is de zool, niet de schoen'."
+    }
+  },
+  {
+    "post_id": "1peqgq7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vriend zoekt kerstcadeau: werkschoenen voor zijn vriendin (kok, 40+ uur); haar klompen vallen uit elkaar en kneuzen haar voeten.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "oude klompen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Kneuzen voeten.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Crocs Bistro",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen inloop, $40.",
+          "source_id": "nsght41"
+        }
+      ],
+      "brands_mentioned": [
+        "Mellow Walk",
+        "Hoka",
+        "Blundstone",
+        "Redback",
+        "Crocs",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "She currently has some clog type shoes that are falling apart and bruising her feet.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ze heeft nu klompachtige schoenen die uit elkaar vallen en haar voeten kneuzen."
+        },
+        {
+          "text": "Hoping to get them ordered for Christmas TYIA!",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Hopelijk kan ik ze bestellen voor kerst, alvast bedankt!"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner-cadeau voor kerst (5e keer)."
+    }
+  },
+  {
+    "post_id": "1njwmw7",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok met zwakke enkels vindt de boogsteun van zijn veterantislipschoenen onvoldoende, zelfs met speciale zolen.",
+      "regions": [
+        "arch",
+        "ankle"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "speciale inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Boogsteun niet goed genoeg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Birkenstock Boston supergrip",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Boogsteun.",
+          "source_id": "netmn76"
+        },
+        {
+          "solution": "Armadillo-klompen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zware man, minder pijn.",
+          "source_id": "nevhd0f"
+        }
+      ],
+      "brands_mentioned": [
+        "Birkenstock",
+        "Hoka",
+        "Armadillo"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm finding the arch support just isn't what I'd like it to be even with   special insoles",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik merk dat de boogsteun niet is wat ik wil, zelfs met speciale zolen."
+        },
+        {
+          "text": "it hurt my feet for the first few days and its still a bit uncomfortable now but better.",
+          "source_id": "neu33dw",
+          "kind": "objection",
+          "nl_meaning": "Het deed de eerste dagen pijn en het is nog wat oncomfortabel, maar beter."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Inloopperiode eerlijk benoemen."
+    }
+  },
+  {
+    "post_id": "nwpmse",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Serveerster vraagt hoe collega's hun voeten verzorgen en vooral hoe je stinkende voeten stopt; alles geprobeerd.",
+      "regions": [
+        "skin",
+        "whole_foot"
+      ],
+      "conditions": [
+        "foot_odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "odor"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "antibacteriële zeep + voetspray na elke dienst",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "h1aed7u"
+        },
+        {
+          "solution": "anti-fatigue werkboot-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Al jaren.",
+          "source_id": "h1anoae"
+        },
+        {
+          "solution": "sokken wisselen bij dubbele dienst",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Eigen routine.",
+          "source_id": "h1abzg8"
+        }
+      ],
+      "brands_mentioned": [
+        "Timberland",
+        "Wolverine",
+        "Yoga Toes"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "What do you do to stop them from reeking? I've tried everything and nothing seems to work.",
+          "source_id": "post",
+          "kind": "copper",
+          "nl_meaning": "Wat doen jullie om te voorkomen dat ze stinken? Ik heb alles geprobeerd en niets lijkt te werken."
+        },
+        {
+          "text": "Also spray your shoes with foot spray, after each shift.",
+          "source_id": "h1aed7u",
+          "kind": "objection",
+          "nl_meaning": "Spuit je schoenen ook na elke dienst in met voetspray."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geur 'alles geprobeerd' → koper zonder dagelijks gedoe (hoek 3)."
+    }
+  },
+  {
+    "post_id": "1czt8lo",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Lange zware serveerder (1,90m, 107 kg) werkt 10-12 uur, 5 dagen; Skechers, Nike en Shoes for Crews helpen niet; knieën en voeten doen pijn.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerder",
+      "situations": [
+        "hospitality",
+        "walking_work",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers, Nike, Shoes for Crews",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet gevonden.",
+          "source_id": "post"
+        },
+        {
+          "solution": "twee paar afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Zolen herstellen.",
+          "source_id": "l5iyriy"
+        },
+        {
+          "solution": "Hoka Bondi SR",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levensredder.",
+          "source_id": "l5ip0we"
+        },
+        {
+          "solution": "Timberland werkschoenen",
+          "category": "shoes",
+          "brand_or_product": "Timberland",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen pijn meer.",
+          "source_id": "l5j6n08"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Nike",
+        "Shoes for Crews",
+        "Hoka",
+        "Dansko",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "you need two pairs of shoes, alternate them everyday so that the insoles have a chance completely recuperate.",
+          "source_id": "l5iyriy",
+          "kind": "works",
+          "nl_meaning": "Je hebt twee paar schoenen nodig; wissel elke dag zodat de zolen volledig kunnen herstellen."
+        },
+        {
+          "text": "I wish there were still old school shoe stores where you could go and get an expert’s opinion.",
+          "source_id": "l5k49lm",
+          "kind": "desire",
+          "nl_meaning": "Ik wou dat er nog ouderwetse schoenwinkels waren waar je een expert om advies kon vragen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Advieswens = advertorial als 'expert'; rouleren."
+    }
+  },
+  {
+    "post_id": "on2f2w",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bartender heeft allerlei antislipschoenen versleten en vraagt wat anderen dragen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Docs of Chucks + altijd inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Altijd inlegzolen.",
+          "source_id": "h5p3wfh"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beter dan alles.",
+          "source_id": "h5q3ki2"
+        },
+        {
+          "solution": "Skechers + inlegzolen",
+          "category": "otc_insole",
+          "brand_or_product": "Skechers",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "De manier.",
+          "source_id": "h5prk65"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Converse",
+        "Dansko",
+        "Red Wing",
+        "Skechers",
+        "Merrell"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've worn Doc Martens with insoles to Chuck Taylor's with insoles, but always insoles.",
+          "source_id": "h5p3wfh",
+          "kind": "works",
+          "nl_meaning": "Ik droeg Doc Martens met inlegzolen tot Chuck Taylors met inlegzolen, maar altijd inlegzolen."
+        },
+        {
+          "text": "Insoles are bae",
+          "source_id": "h5pqk6s",
+          "kind": "works",
+          "nl_meaning": "Inlegzolen zijn alles."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Altijd inlegzolen' = hoek 4/6."
+    }
+  }
+]
