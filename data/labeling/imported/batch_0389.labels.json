@@ -1,0 +1,477 @@
+[
+  {
+    "post_id": "1ljscn5",
+    "label": {
+      "relevant": true,
+      "language": "nl",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nederlander met nieuwe baan waarin hij/zij de hele dag staat en loopt, heeft platvoeten en veel last na een werkdag; heeft geen verstand van inlegzolen.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "standing_work",
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "advies in schoenenwinkel",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "mzm9441"
+        },
+        {
+          "solution": "comfortzolen van werkschoenmerk",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Veiligheid: niet elk zooltje.",
+          "source_id": "mzmznmb"
+        },
+        {
+          "solution": "maatzolen podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Scheelt enorm.",
+          "source_id": "mzncv0x"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Ik heb sindskort een nieuwe baan waarbij ik de hele dag sta en loop",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb sinds kort een nieuwe baan waarbij ik de hele dag sta en loop."
+        },
+        {
+          "text": "na zo'n werkdag heb ik erg last van mijn voeten",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Na zo'n werkdag heb ik erg last van mijn voeten."
+        },
+        {
+          "text": "Als je een veiligheidschoen hebt mag je namelijk niet zomaar elk zooltje erin doen",
+          "source_id": "mzmznmb",
+          "kind": "objection",
+          "nl_meaning": "Als je een veiligheidsschoen hebt, mag je niet zomaar elk zooltje erin doen."
+        },
+        {
+          "text": "Is wel prijzig maar het scheelt voor mij enorm hoe vermoeid/pijnlijk mijn voeten",
+          "source_id": "mzncv0x",
+          "kind": "works",
+          "nl_meaning": "Is wel prijzig, maar het scheelt voor mij enorm hoe vermoeid/pijnlijk mijn voeten zijn."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "NL nieuwe baan + geen kennis; veiligheidsschoen-certificering als bezwaar."
+    }
+  },
+  {
+    "post_id": "1q4mcde",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Persoon met neuroom van Morton overweegt Oofos-slippers voor thuis (3 trappen zonder lift); reacties verdeeld: te zacht vs pijnvermindering.",
+      "regions": [
+        "forefoot",
+        "nerve"
+      ],
+      "conditions": [
+        "mortons_neuroma"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Oofos",
+          "category": "shoes",
+          "brand_or_product": "Oofos",
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Te zacht vs helpt.",
+          "source_id": "nxtoe68"
+        },
+        {
+          "solution": "Birkenstock binnenshuis",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Vaste binnenpaar.",
+          "source_id": "nxtoe68"
+        }
+      ],
+      "brands_mentioned": [
+        "Oofos",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "they were so soft that it aggravated my neuroma",
+          "source_id": "nxtoe68",
+          "kind": "fails",
+          "nl_meaning": "Ze waren zo zacht dat mijn neuroom erger werd."
+        },
+        {
+          "text": "My oofos are very helpful at reducing pain walking around the house.",
+          "source_id": "nxtsw8h",
+          "kind": "works",
+          "nl_meaning": "Mijn Oofos helpen goed om pijn thuis te verminderen."
+        },
+        {
+          "text": "The beauty of birks is they’re essentially all the same due to the insole.",
+          "source_id": "nxu33o6",
+          "kind": "works",
+          "nl_meaning": "Het mooie van Birks is dat ze door het voetbed eigenlijk allemaal hetzelfde zijn."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Te zacht verergert (6e keer); voetbed = product."
+    }
+  },
+  {
+    "post_id": "14mcxn2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Magazijnmedewerker staat 10 uur; Hoka Cliftons slopen voeten en knieën; reactie: hyperdemping laat je wegzakken.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft",
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Clifton",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Voeten en knieën.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "New Balance",
+        "ASICS"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Hoka Clifton's have killed my feet, so those are a no go. They also hurt my knees.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Hoka Cliftons hebben mijn voeten gesloopt, dus die vallen af. Ze deden ook pijn aan mijn knieën."
+        },
+        {
+          "text": "Hyper cushioned shoes actually have you sink into the shoe over a long period of time.",
+          "source_id": "jq260yx",
+          "kind": "objection",
+          "nl_meaning": "Bij hypergedempte schoenen zak je na lange tijd juist weg in de schoen."
+        },
+        {
+          "text": "Are you STANDING only? Or will you be MOVING also?",
+          "source_id": "jq26bqb",
+          "kind": "desire",
+          "nl_meaning": "Sta je ALLEEN? Of BEWEEG je ook?"
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wegzakken in demping → knieën; stevig voor stilstaan."
+    }
+  },
+  {
+    "post_id": "dmaqho",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Payless-sandalen 11 jaar.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Frugal-lof."
+    }
+  },
+  {
+    "post_id": "mxbw7p",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Patiënt met groene voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medische anekdote."
+    }
+  },
+  {
+    "post_id": "1obxpub",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Apotheker (23) met hoge bogen staat 10+ uur op harde vloer; Brooks en On geprobeerd; reacties: schoenen alleen niet genoeg, inlegzolen + compressie.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "high_arch"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "healthcare_shift",
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks, On",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Geprobeerd.",
+          "source_id": "post"
+        },
+        {
+          "solution": "orthopedische inserts + compressiesokken",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Schoenen alleen niet genoeg.",
+          "source_id": "nkj9rnl"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zeer behulpzaam.",
+          "source_id": "nkj5p8y"
+        },
+        {
+          "solution": "Birkenstock",
+          "category": "shoes",
+          "brand_or_product": "Birkenstock",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Harde zool, stevige boog.",
+          "source_id": "nkjajgn"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "On",
+        "Hoka",
+        "Adidas",
+        "Superfeet",
+        "Birkenstock",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m on my feet for at least 10 hours a day on a hard floor",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik sta minstens 10 uur per dag op een harde vloer."
+        },
+        {
+          "text": "I have hokas but shoes alone don’t get the job find.",
+          "source_id": "nkj9rnl",
+          "kind": "fails",
+          "nl_meaning": "Ik heb Hoka's, maar schoenen alleen doen het niet."
+        },
+        {
+          "text": "Birkenstocks worked for me…hard sole and solid arch",
+          "source_id": "nkjajgn",
+          "kind": "works",
+          "nl_meaning": "Birkenstocks werkten voor mij... harde zool en stevige boog."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Shoes alone don't' = hoek 6; hard > zacht."
+    }
+  },
+  {
+    "post_id": "1i0sn03",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-medewerker toont nieuwe high tops.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Show-off zonder pijn."
+    }
+  },
+  {
+    "post_id": "egbacp",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Verkeerde hardloopschoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlopen."
+    }
+  }
+]

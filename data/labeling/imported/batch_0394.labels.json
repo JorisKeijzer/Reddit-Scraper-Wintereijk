@@ -1,0 +1,184 @@
+[
+  {
+    "post_id": "1txz33f",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw met fasciitis/hielspoor zoekt mooie steunende chelsea boots; Docs en Blundstones zijn achteruitgegaan; bereid ook zolen te kopen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis",
+        "heel_spur"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking",
+        "office"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "zool in Blundstones vervangen",
+          "category": "otc_insole",
+          "brand_or_product": "Blundstone",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eigen zool erin.",
+          "source_id": "opzsyfh"
+        },
+        {
+          "solution": "veel stretchen",
+          "category": "stretching_exercise",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "PF weg.",
+          "source_id": "opzrd02"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Martens",
+        "Blundstone",
+        "Lems",
+        "Orthofeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "i've heard that doc martens and blundstones have really gone downhill in the last decade",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik heb gehoord dat Doc Martens en Blundstones de laatste tien jaar flink achteruit zijn gegaan."
+        },
+        {
+          "text": "i am prepared to also purchase insoles!",
+          "source_id": "opzn574",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik ben bereid om ook inlegzolen te kopen!"
+        },
+        {
+          "text": "Had similar issues with heel pain from being on my feet all day doing IT support calls.",
+          "source_id": "opzmhdv",
+          "kind": "pain",
+          "nl_meaning": "Had vergelijkbare hielpijn door de hele dag op de been te zijn voor IT-support."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Mooie schoen + zool = combinatie (hoek 4)."
+    }
+  },
+  {
+    "post_id": "1alxxmo",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Steunende pantoffels.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "1p8x93p",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Arts-assistent vraagt of chirurgen wennen aan staan en bukken; rug, benen en voeten slopen na elke chirurgische stage; reacties: 5-6 maanden wennen of ergonomie.",
+      "regions": [
+        "legs_knees_back",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "arts",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "wennen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "5-6 maanden.",
+          "source_id": "nr88jok"
+        },
+        {
+          "solution": "ergonomie (tafelhoogte)",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Voorkomt pijn.",
+          "source_id": "nr8awkr"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "my lower back, legs, and feet are always killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn onderrug, benen en voeten slopen me altijd."
+        },
+        {
+          "text": "You get used to it. It takes a surprisingly long time though. For me it took at least 5-6 months.",
+          "source_id": "nr88jok",
+          "kind": "objection",
+          "nl_meaning": "Je went eraan. Het duurt alleen verrassend lang. Bij mij minstens 5-6 maanden."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Wennen' duurt maanden — inloopmythe."
+    }
+  }
+]

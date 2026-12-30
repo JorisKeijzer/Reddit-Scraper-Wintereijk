@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 29 december 2026, op basis van 1.495 gelabelde threads, waarvan 907 relevant, en 2.003 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 30 december 2026, op basis van 1.525 gelabelde threads, waarvan 918 relevant, en 2.034 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -53,6 +53,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Week 2, ziek gemeld (23 december):** een Walmart-stocker: *"I'm on week 2, and ive already had to call out once last week and once this week."* en *"I wasn't even able to walk back to the break room for lunch yesterday. I had to CRAWL in front of my coworkers"*. Een verzorgende: *"My heels have been hurting tremendously lately and it’s only my second day training as a CNA."* Bezwaar uit de reacties: *"Felt like this for the first few weeks of working, you'll get used to it over time."*
 - **Van kantoor naar de vloer (27 december):** een bartender: *"I just started bartending  2 weeks ago after 10 years of a corporate desk job and my feet are not used to it."* Een dierenartsassistent: *"Not used to being on my feet so much and holy cow this first week has been torturous."* en *"When I get home all I wanna do is put my feet up and not move."*
 - **Eerste week (29 december):** een barback: *"So I just started working my first barbacking gig on Tuesday"* en *"my feet are killing me. I have some insoles that help a bit"*. Een magazijnmedewerker van 30: *"my body is falling apart and I’m only 30 years old."* en *"I keep thinking I’m just being a baby"*.
+- **Nederlands, nieuwe baan (30 december):** *"Ik heb sindskort een nieuwe baan waarbij ik de hele dag sta en loop"* en *"na zo'n werkdag heb ik erg last van mijn voeten"*. Een bezwaar uit dezelfde thread: *"Als je een veiligheidschoen hebt mag je namelijk niet zomaar elk zooltje erin doen"*. Een chirurg over wennen: *"You get used to it. It takes a surprisingly long time though. For me it took at least 5-6 months."*
 - **Kopidee:** "De eerste 30 dagen van je nieuwe baan: zo kom je ze door zonder kapotte voeten".
 - **Aanbod:** een starterspakket met zool, sokken en een korte routine (benen omhoog, schoenen afwisselen). Alle drie worden in de data spontaan genoemd.
 
@@ -90,6 +91,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Nederlandse stem (24 december):** *"Mijn probleem is dus dat ik steunzooltjes heb, een grote maat, grote voorvoeten en platvoeten."* en *"Koop in ieder geval niet bij winkels die zeggen 'je gaat er na het inlopen wel inpassen'."* (r/thenetherlands, nette schoenen).
 - **Zacht is niet het antwoord (25 december):** een kok wil 'mushy' schoenen, de reacties: *"If your soreness is in the middle of your feet or arches, then your problem isnt lack of softness, its lack of arch support."* en *"Mushy shoes are not the answer."* Een leraar in nette schoenen: *"Spend 15$ on insoles."*
 - **Stijf werkt, gel niet (28 december):** iemand met hypermobiliteit: *"It was only once I got some that were super rigid at the arch that I started to feel improvement"* en *"an extremely rigid orthotic works well for me."* Een kok: *"I needed support more than cushioning."* Veiligheidsschoenen: *"I like them but they 100% need aftermarket insoles."*
+- **Wegzakken in demping (30 december):** *"Hoka Clifton's have killed my feet, so those are a no go. They also hurt my knees."* en *"Hyper cushioned shoes actually have you sink into the shoe over a long period of time."* Iemand met een neuroom: *"they were so soft that it aggravated my neuroma"*. Een apotheker: *"Birkenstocks worked for me…hard sole and solid arch"*.
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)
