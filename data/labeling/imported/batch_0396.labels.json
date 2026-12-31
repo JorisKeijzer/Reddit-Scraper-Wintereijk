@@ -1,0 +1,421 @@
+[
+  {
+    "post_id": "1ldef3s",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bartender heeft veel uitgegeven aan sneakers en On, maar is het comfortabelst in Converse met inserts (Spenco, $20) na 12 uur.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "bartender",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "On en andere dure sneakers",
+          "category": "shoes",
+          "brand_or_product": "On",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Minder comfortabel.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Converse + Spenco-inserts",
+          "category": "otc_insole",
+          "brand_or_product": "Spenco",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste bar-schoen.",
+          "source_id": "my8c89x"
+        }
+      ],
+      "brands_mentioned": [
+        "On",
+        "Converse",
+        "Vans",
+        "Nike",
+        "Hoka",
+        "Adidas",
+        "Spenco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "20 bucks"
+      ],
+      "quotes": [
+        {
+          "text": "I have spent $$$ on many different sneakers & restaurant shoes, including the on (cloud?) brand.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb veel geld uitgegeven aan sneakers en restaurantschoenen, inclusief On."
+        },
+        {
+          "text": "They’re Spenco, 20 bucks.",
+          "source_id": "my8c89x",
+          "kind": "works",
+          "nl_meaning": "Het zijn Spenco's, 20 dollar."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Plat schoen + goede zool > dure schoen (hoek 6)."
+    }
+  },
+  {
+    "post_id": "1xhb1v0",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Target-fulfilmentmedewerker hinkt op dag twee door pijn bij het os naviculare.",
+      "regions": [
+        "midfoot",
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goedkope hardloopschoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Enige verlichting.",
+          "source_id": "19rrblns6qkmd"
+        },
+        {
+          "solution": "Hoka Bondi + goede zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Hoka",
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Premium, >$100.",
+          "source_id": "19rrblns6qkmd"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Dr. Scholl's",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "100$"
+      ],
+      "quotes": [
+        {
+          "text": "I just started fulfillment, and on my second day, my left foot is causing me to limp with pain every step I take.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben net begonnen bij fulfilment, en op mijn tweede dag hink ik bij elke stap van de pijn in mijn linkervoet."
+        },
+        {
+          "text": "Welcome to retail. One day you’re like “man, my feet hurt today” and then it kinda just never goes away. Ever.",
+          "source_id": "19rrcgh090u03",
+          "kind": "impact_on_life",
+          "nl_meaning": "Welkom in de retail. Op een dag denk je 'man, mijn voeten doen pijn vandaag' en dan gaat het eigenlijk nooit meer weg. Nooit."
+        },
+        {
+          "text": "the premium option is HOKA bondis and good insoles but those are over 100$ per pair.",
+          "source_id": "19rrblns6qkmd",
+          "kind": "objection",
+          "nl_meaning": "De premium optie is Hoka Bondi's met goede zolen, maar die kosten meer dan $100 per paar."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dag 2; 'never goes away. Ever.' — sterke opening."
+    }
+  },
+  {
+    "post_id": "1jpe264",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Target-schoenen dresscode.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Dresscode."
+    }
+  },
+  {
+    "post_id": "17llsft",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-nieuwkomer (eerste baan, week 2) staat 10 uur; voeten en botten doen zo'n pijn dat ze nauwelijks kan lopen; wil stoppen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "nieuwe zolen elke maand ($20)",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "k7f90qb"
+        },
+        {
+          "solution": "wennen (2 weken)",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Went.",
+          "source_id": "k7f5njx"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "20 bucks"
+      ],
+      "quotes": [
+        {
+          "text": "this is my second week working at Amazon ,   its my first job  and i feel like quiting .",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Dit is mijn tweede week bij Amazon, het is mijn eerste baan en ik wil stoppen."
+        },
+        {
+          "text": "Standing for 10 hours makes my feet and bones hurt so bad i can barely walk",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Door 10 uur staan doen mijn voeten en botten zo'n pijn dat ik nauwelijks kan lopen."
+        },
+        {
+          "text": "make sure u remove those ones before putting in the ones u bought! i made this mistake lol",
+          "source_id": "k7gm8bm",
+          "kind": "objection",
+          "nl_meaning": "Haal de oude zolen eruit voor je de gekochte erin legt! Die fout maakte ik."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerste baan, wil stoppen = hoek 2; montage-instructie."
+    }
+  },
+  {
+    "post_id": "1n0kl6g",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Ervaren Amazon-medewerker heeft na elke dienst nog steeds pijn, soms als op dag één; twijfelt aan zolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Kan het niet genoeg zeggen.",
+          "source_id": "nasemt0"
+        },
+        {
+          "solution": "Dr. Scholl's runners",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "nar7lz4"
+        },
+        {
+          "solution": "BioFreeze voor dienst",
+          "category": "medication_injection",
+          "brand_or_product": "Biofreeze",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Elke dienst.",
+          "source_id": "nar9m6w"
+        }
+      ],
+      "brands_mentioned": [
+        "Biofreeze",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I've been doing this awhile, but my feet still hurt after every shift",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik doe dit al een tijdje, maar mijn voeten doen nog steeds pijn na elke dienst."
+        },
+        {
+          "text": "find out your arch type and buy insoles based on that.",
+          "source_id": "nar5x02",
+          "kind": "buying_trigger",
+          "nl_meaning": "Zoek je boogtype uit en koop zolen die daarbij passen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wennen gebeurt niet."
+    }
+  },
+  {
+    "post_id": "1uayd5z",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-picker (bijna 1 maand) loopt 30-35.000 stappen per dag; epsomzout, wiet en Tylenol helpen niet.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "epsomzout, Tylenol",
+          "category": "rest_ice",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet genoeg.",
+          "source_id": "post"
+        },
+        {
+          "solution": "bevroren fles rollen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Verlicht.",
+          "source_id": "osry3z7"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I average 30-35,000 steps per day",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik zet gemiddeld 30-35.000 stappen per dag."
+        },
+        {
+          "text": "I’ve soaked in epsom salt, smoked weed, Tylenol lol there’s gotta be something",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik heb in epsomzout geweekt, wiet gerookt, Tylenol genomen... er moet toch iets zijn."
+        },
+        {
+          "text": "took about 40-45 days for my feet to stop being sore",
+          "source_id": "osrusqf",
+          "kind": "objection",
+          "nl_meaning": "Het duurde zo'n 40-45 dagen voor mijn voeten geen pijn meer deden."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "40-45 dagen wennen."
+    }
+  }
+]

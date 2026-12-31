@@ -1,0 +1,568 @@
+[
+  {
+    "post_id": "1c1n3ft",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Aankomend arts-assistent wil investeren in goede schoenen; krijgt vaak fasciitis; anders koopt ze inlegzolen.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "arts",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks",
+          "category": "shoes",
+          "brand_or_product": "Brooks",
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Podiatry fellow zweert erbij.",
+          "source_id": "kz4hifv"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Goede boogsteun.",
+          "source_id": "kz4ecse"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Hoka",
+        "Altra",
+        "Dansko",
+        "Crocs",
+        "Adidas",
+        "Asics",
+        "Fleet Feet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "So I start residency this July! I want to invest in a great pair of shoes.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik begin in juli als arts-assistent! Ik wil investeren in een goed paar schoenen."
+        },
+        {
+          "text": "if not I’ll get insoles",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Zo niet, dan koop ik inlegzolen."
+        },
+        {
+          "text": "Hoka’s are OK but they overdo it with the cushioning imo",
+          "source_id": "kz4hifv",
+          "kind": "objection",
+          "nl_meaning": "Hoka's zijn oké, maar ze overdrijven met de demping vind ik."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe baan = aankoopmoment (hoek 2)."
+    }
+  },
+  {
+    "post_id": "u5o9nr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Apotheker vraagt of goedkope schoenen met Dr. Scholl's/Superfeet net zo goed zijn als dure Ultraboosts; reacties verdeeld.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Ultraboost",
+          "category": "shoes",
+          "brand_or_product": "Adidas",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Niet voor mij.",
+          "source_id": "i537yoy"
+        },
+        {
+          "solution": "Hoka",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Demping helpt.",
+          "source_id": "i53gqq5"
+        },
+        {
+          "solution": "boots + Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Wonderen.",
+          "source_id": "i55off7"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Superfeet",
+        "Adidas",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Is wearing a reasonably priced pair of shoes with dr scholls or superfeet insoles just as good",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Is een redelijk geprijsd paar schoenen met Dr. Scholl's of Superfeet net zo goed?"
+        },
+        {
+          "text": "It took 6 months for my ultraboost to break in. They hurt my feet for that long",
+          "source_id": "i53yayv",
+          "kind": "fails",
+          "nl_meaning": "Het duurde 6 maanden voor mijn Ultraboosts ingelopen waren. Zo lang deden ze pijn."
+        },
+        {
+          "text": "I was sick of walking through my cheap sneakers in a few months and the insoles worked wonders on my sore feet.",
+          "source_id": "i55off7",
+          "kind": "works",
+          "nl_meaning": "Ik was het zat om in een paar maanden door mijn goedkope sneakers heen te lopen, en de inlegzolen deden wonderen voor mijn pijnlijke voeten."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hoek 6 als letterlijke vraag; 6 maanden inlopen."
+    }
+  },
+  {
+    "post_id": "1frfbpn",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Scrubs en schoenen voor revalidatie-stage.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kledingvraag."
+    }
+  },
+  {
+    "post_id": "y2mhah",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Koks delen hoe ze hun voeten redden op de line: ballen rollen, dure schoenen, voeten omhoog, compressie, twee paar per dienst.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "lacrosseballen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Al 10 jaar PF.",
+          "source_id": "is3ub5y"
+        },
+        {
+          "solution": "compressie + twee paar per dienst",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Preventief.",
+          "source_id": "is3zf86"
+        },
+        {
+          "solution": "dieet + golfbal + zolen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "PF weg.",
+          "source_id": "is5feip"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Good shoes(yes they’re fucking expensive, just do it)",
+          "source_id": "is3yips",
+          "kind": "buying_trigger",
+          "nl_meaning": "Goede schoenen (ja, ze zijn verdomd duur, doe het gewoon)."
+        },
+        {
+          "text": "two pairs of shoes (changing halfway through a shift helps somehow, dunno the science)",
+          "source_id": "is3zf86",
+          "kind": "works",
+          "nl_meaning": "Twee paar schoenen (halverwege de dienst wisselen helpt op een of andere manier, geen idee waarom)."
+        },
+        {
+          "text": "Don't skimp on shoes, and get insoles.",
+          "source_id": "is5feip",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bezuinig niet op schoenen, en koop inlegzolen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Wisselen halverwege dienst."
+    }
+  },
+  {
+    "post_id": "108nfk2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Kok (eigen zaak) werkt sinds haar 15e staand; na een bevalling van een baby van 10 pond is de voetpijn op een ander niveau, vooral bij opstaan.",
+      "regions": [
+        "heel",
+        "whole_foot"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work",
+        "pregnancy"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "bal rollen",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpt veel.",
+          "source_id": "j3tb8u7"
+        },
+        {
+          "solution": "comfortmatten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Zweert erbij.",
+          "source_id": "j3tddaf"
+        },
+        {
+          "solution": "halve maat groter na zwangerschap",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "j3tsd78"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I remember the first days when foot pain was unbearable, then got used to it.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik herinner me de eerste dagen dat de voetpijn ondraaglijk was, daarna wende ik eraan."
+        },
+        {
+          "text": "The foot pain now is on another level. It doesn’t go away when I put them up at home. It hits hard when I step out of bed.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "De voetpijn is nu van een ander niveau. Het gaat niet weg als ik ze thuis omhoog leg. Het slaat hard toe als ik uit bed stap."
+        },
+        {
+          "text": "Your shoe size can actually increase when you're pregnant, it's one of the few things that doesn't ever \"bounce back.\"",
+          "source_id": "j3tsd78",
+          "kind": "objection",
+          "nl_meaning": "Je schoenmaat kan groter worden tijdens zwangerschap; het is een van de weinige dingen die nooit terugveren."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Na zwangerschap terug aan het werk: nieuw segment."
+    }
+  },
+  {
+    "post_id": "53c4rn",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Kok koopt goedkoopste antislipschoenen bij Walmart; die gaan 4 maanden mee en doen pijn, zelfs met zolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out",
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "goedkope Walmart + zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Doden voeten.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "5 jaar.",
+          "source_id": "d7swn0i"
+        }
+      ],
+      "brands_mentioned": [
+        "Crocs",
+        "Dansko",
+        "Mozo",
+        "Birkenstock"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I usually just go for the cheapest at Walmart, but those only last maybe 4 months.  They also kill my feet even with insoles.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik koop meestal de goedkoopste bij Walmart, maar die gaan maar 4 maanden mee. Ze slopen ook mijn voeten, zelfs met inlegzolen."
+        },
+        {
+          "text": "I'm all about the Birk's free insoles for life. Worth it.",
+          "source_id": "d7rt0c8",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik ben fan van de gratis voetbedden voor het leven van Birkenstock. Het waard."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Levenslange vervanging als belofte."
+    }
+  },
+  {
+    "post_id": "1rmj1gw",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Koken met je voeten (grap).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Grap."
+    }
+  },
+  {
+    "post_id": "156w6mx",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Serveerster met fasciitis kan niet rusten (4 dagen achter elkaar); doffe pijn bij staan maakt haar misselijk.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "betere schoenen + PF-zool",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enorm geholpen.",
+          "source_id": "jt1rbdl"
+        },
+        {
+          "solution": "Solemender-roller",
+          "category": "massage_rolling",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voor en na werk.",
+          "source_id": "jt1t5dn"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Orthofeet",
+        "Solemender"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "most of the recommendations i have been getting are to rest my legs/feet but i work 4 days in a row this week.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "De meeste adviezen zijn rust nemen, maar ik werk deze week 4 dagen achter elkaar."
+        },
+        {
+          "text": "makes me severely nauseous",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik word er erg misselijk van."
+        },
+        {
+          "text": "i found a combo of better shoes plus an insole made for p.f. has helped tremendously.",
+          "source_id": "jt1rbdl",
+          "kind": "works",
+          "nl_meaning": "Een combinatie van betere schoenen plus een zool voor fasciitis heeft enorm geholpen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Rust' is geen optie → zool tijdens het werk."
+    }
+  }
+]

@@ -1,0 +1,493 @@
+[
+  {
+    "post_id": "1s3wi66",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Amazon-medewerkers bespreken of ze de originele zolen vervangen door Dr. Scholl's; Tread Labs (hard plastic) gaat 5 jaar mee.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's Work",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Beter dan origineel, soms nog pijn.",
+          "source_id": "ocio18g"
+        },
+        {
+          "solution": "Tread Labs",
+          "category": "otc_insole",
+          "brand_or_product": "Tread Labs",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "5 jaar, hard plastic.",
+          "source_id": "ocj2h7s"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Protalus",
+        "Vans",
+        "Tread Labs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I got Dr Scholls “Work” insoles but my feet still hurt sometimes so idk if I would recommend them",
+          "source_id": "ocio18g",
+          "kind": "fails",
+          "nl_meaning": "Ik nam Dr. Scholl's 'Work'-zolen, maar mijn voeten doen soms nog pijn, dus ik weet niet of ik ze zou aanraden."
+        },
+        {
+          "text": "They're pricy but they last forever and ever because they're hard plastic",
+          "source_id": "ocj2h7s",
+          "kind": "works",
+          "nl_meaning": "Ze zijn prijzig, maar gaan eeuwig mee omdat ze van hard plastic zijn."
+        },
+        {
+          "text": "They 're like ergo mats for your shoes.",
+          "source_id": "ockpkd1",
+          "kind": "desire",
+          "nl_meaning": "Ze zijn als ergonomische matten voor in je schoenen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Ergo mat voor je schoenen' = kopidee."
+    }
+  },
+  {
+    "post_id": "10iu9ls",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker zonder goede schoenen voelt elke 10 stappen een schokgolf van ondraaglijke pijn; reacties: stijve orthese, geen zacht memory foam.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_soft"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "rigide orthesen + stretchen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Memory foam biedt geen steun.",
+          "source_id": "j5ibu9f"
+        },
+        {
+          "solution": "Furuian veiligheidssneakers",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "$50 elk dubbeltje waard.",
+          "source_id": "j5hb9q1"
+        }
+      ],
+      "brands_mentioned": [
+        "Reebok",
+        "Furuian",
+        "Zappos",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$50"
+      ],
+      "quotes": [
+        {
+          "text": "my feet feels like I'm walking on concrete while being stung at the bottom of my feet",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten voelen alsof ik op beton loop terwijl ik onder mijn voeten gestoken word."
+        },
+        {
+          "text": "Soft memory foam numbers offer no support for your feet walking around on that concrete.",
+          "source_id": "j5ibu9f",
+          "kind": "objection",
+          "nl_meaning": "Zacht memory foam geeft je voeten geen steun op dat beton."
+        },
+        {
+          "text": "You gotta break your feet in lol it gets better.",
+          "source_id": "j5hco1u",
+          "kind": "objection",
+          "nl_meaning": "Je moet je voeten inlopen, het wordt beter."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Beton + zacht faalt = hoek 1/4."
+    }
+  },
+  {
+    "post_id": "1bbc2vy",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bouwvakker met erg zweterige voeten zoekt boots die niet laten zweten; reacties: sokken, roteren, bootdroger, geen membraan.",
+      "regions": [
+        "skin"
+      ],
+      "conditions": [
+        "sweaty_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "bootdroger + 2 paar roteren",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Eigen routine.",
+          "source_id": "ku8acg2"
+        },
+        {
+          "solution": "merino sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Game changer.",
+          "source_id": "ku8i139"
+        }
+      ],
+      "brands_mentioned": [
+        "Feetures",
+        "Gore-Tex",
+        "Keen",
+        "Peet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet sweat a ton. Like even in tennis shoes.",
+          "source_id": "post",
+          "kind": "copper",
+          "nl_meaning": "Mijn voeten zweten enorm. Zelfs in tennisschoenen."
+        },
+        {
+          "text": "Went from Vietnam monsoon feet to temperate beach breeze.",
+          "source_id": "ku8i139",
+          "kind": "works",
+          "nl_meaning": "Van moessonvoeten naar een gematigde zeebries."
+        },
+        {
+          "text": "I use a boot dryer and also rotate my boots (2 pairs) every other day.",
+          "source_id": "ku8acg2",
+          "kind": "works",
+          "nl_meaning": "Ik gebruik een schoenendroger en wissel mijn boots (2 paar) om de dag."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Zweet in boots; 'monsoon feet' (hoek 3)."
+    }
+  },
+  {
+    "post_id": "1kgio0x",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Vakman die nu meer rondloopt (verhuizing werkplaats) in stalen neuzen merkt pijn en vreemde gevoelens in de voeten.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "wollen sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": false,
+          "reason": "Enige antwoord.",
+          "source_id": "mqz2wys"
+        },
+        {
+          "solution": "(maat)zolen + voetpoeder",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "mqza6o3"
+        }
+      ],
+      "brands_mentioned": [
+        "Darn Tough",
+        "Costco"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m looking for the best ways to keep my feet not fucked up, and also still protect them from the general day to day of a worksite.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik zoek de beste manieren om mijn voeten niet te slopen en ze toch te beschermen op de bouwplaats."
+        },
+        {
+          "text": "Insoles, custom if you can swing the price. Medicated foot powder.",
+          "source_id": "mqza6o3",
+          "kind": "buying_trigger",
+          "nl_meaning": "Inlegzolen, op maat als je het kunt betalen. Medicinaal voetpoeder."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bescherming + comfort."
+    }
+  },
+  {
+    "post_id": "158k2gz",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Bouwvakker met platvoeten in zware boots, veel lopen; zoekt beste inlegzool.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "construction",
+        "work_boots",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Advies.",
+          "source_id": "jtb7ihe"
+        },
+        {
+          "solution": "maatzolen",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Jaren geholpen.",
+          "source_id": "jtamo4p"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "50$"
+      ],
+      "quotes": [
+        {
+          "text": "The first few days with them may feel a bit rough as they push everything back in to alignment, after that you'll wonder how you did it before",
+          "source_id": "jtb7ihe",
+          "kind": "works",
+          "nl_meaning": "De eerste dagen voelt het wat ruw terwijl alles weer recht wordt gezet; daarna vraag je je af hoe je het eerder deed."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Eerlijke korte wenperiode."
+    }
+  },
+  {
+    "post_id": "vc5qqi",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Orthesen vs voetversterking bij hardlopen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlopen."
+    }
+  },
+  {
+    "post_id": "1pcjsn0",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw wil haar man verrassen met wandelschoenen tegen zijn fasciitis; prioriteit boogsteun en duurzaamheid.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Clifton 9",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Wonder, direct verlichting.",
+          "source_id": "nryq2vb"
+        },
+        {
+          "solution": "Vionic",
+          "category": "shoes",
+          "brand_or_product": "Vionic",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Hielp.",
+          "source_id": "nrykjxa"
+        }
+      ],
+      "brands_mentioned": [
+        "Vionic",
+        "Brooks",
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Want to surprise my husband with a walking shoe that helps his plantar fasciitis.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik wil mijn man verrassen met een wandelschoen die helpt tegen zijn fasciitis."
+        },
+        {
+          "text": "I’m sorry to tell you there are no shoes that will stop PF. They might make the pain decrease, but not go away.",
+          "source_id": "nrz4m4i",
+          "kind": "objection",
+          "nl_meaning": "Sorry, maar er zijn geen schoenen die PF stoppen. Ze kunnen de pijn verminderen, maar niet laten verdwijnen."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner-cadeau (6e keer); eerlijke claims."
+    }
+  }
+]
