@@ -1,0 +1,354 @@
+[
+  {
+    "post_id": "1x3m6a2",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Werknemer staat 60 uur per week op beton; bogen doen altijd pijn ondanks Thorogood wedge-boots en Red Wing-zolen met hoge boog.",
+      "regions": [
+        "arch"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "work_boots",
+        "standing_work",
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Red Wing hoge boog-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Red Wing",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Nog steeds pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Superfeet werkboot-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Gedempt, medium boog.",
+          "source_id": "pfd4riy"
+        }
+      ],
+      "brands_mentioned": [
+        "Thorogood",
+        "Red Wing",
+        "Superfeet",
+        "Dr. Scholl's",
+        "Timberland"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I work 60 hours a week on concrete and the arches of my feet hurt all the time.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk 60 uur per week op beton en mijn voetbogen doen altijd pijn."
+        },
+        {
+          "text": "Concrete is one of the worst things for our feet and backs.",
+          "source_id": "pged3mm",
+          "kind": "pain",
+          "nl_meaning": "Beton is een van de slechtste dingen voor onze voeten en rug."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "60 uur beton; dure zolen werken niet."
+    }
+  },
+  {
+    "post_id": "1wtjy0i",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe Amazon-picker (1 week) staat 10 uur op één plek; de laatste 1-2 uur slopen de voeten; lopen doet juist minder pijn; transfer geweigerd.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiesokken + voet op trapje",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "unknown",
+          "first_hand": false,
+          "reason": "Advies.",
+          "source_id": "pcvndy3"
+        },
+        {
+          "solution": "Darn Tough-sokken",
+          "category": "lifestyle_other",
+          "brand_or_product": "Darn Tough",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Moe maar niet pijnlijk.",
+          "source_id": "pcwldo3"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m usually fine for the first 7-8 hours, but by the last hour or two my feet are absolutely kil",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "De eerste 7-8 uur gaat het meestal, maar het laatste uur of twee slopen mijn voeten me."
+        },
+        {
+          "text": "my feet hurt WAY less when I’m able to actually walk around and move instead of standing in the same spot all night.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen VEEL minder pijn als ik kan rondlopen in plaats van de hele nacht op dezelfde plek te staan."
+        },
+        {
+          "text": "the best thing is get the recommended insoles from Zappos and just wait til you get accustomed",
+          "source_id": "pcv0eed",
+          "kind": "objection",
+          "nl_meaning": "Het beste is de aanbevolen zolen van Zappos nemen en wachten tot je gewend bent."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Stilstaan > lopen voor pijn; laatste uren."
+    }
+  },
+  {
+    "post_id": "cus83k",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Sit-ups: voeten vasthouden.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Leger."
+    }
+  },
+  {
+    "post_id": "2tgqjl",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voeten van hardlopers.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlopen."
+    }
+  },
+  {
+    "post_id": "5fg2xd",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Pijnlijke nieuwe hardloopschoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hardlopen."
+    }
+  },
+  {
+    "post_id": "1k2l0xc",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Wandelaar vindt moeilijk schoenen: nieuwe Brooks-versie voelt anders, Asics te stijf, Hoka te smal, On ongeschikt; tenen worden gevoelloos; vraagt of inlopen normaal is.",
+      "regions": [
+        "toes",
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight",
+        "too_hard"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Brooks, Asics, Hoka, On",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "mixed",
+          "first_hand": true,
+          "reason": "Versies veranderen.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Brooks",
+        "Asics",
+        "Hoka",
+        "On"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have a really hard time finding shoes.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik vind heel moeilijk schoenen."
+        },
+        {
+          "text": "Lots of shoes I buy now have zero break in period.",
+          "source_id": "mnuzrc5",
+          "kind": "objection",
+          "nl_meaning": "Veel schoenen die ik nu koop hebben geen inloopperiode."
+        },
+        {
+          "text": "Bought the same shoe in the next model and hate them.",
+          "source_id": "mnvmr2f",
+          "kind": "fails",
+          "nl_meaning": "Kocht hetzelfde model in de nieuwe versie en haat ze."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Nieuwe versies verschillen; zool = constant."
+    }
+  },
+  {
+    "post_id": "1bdx2qc",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Voetspieren versterken (30 mijl).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Hiking."
+    }
+  }
+]

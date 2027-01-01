@@ -1,6 +1,6 @@
 # Advertorial-hoeken uit de Reddit-VOC
 
-*Stand: 31 december 2026, op basis van 1.555 gelabelde threads, waarvan 936 relevant, en 2.080 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
+*Stand: 1 januari 2027, op basis van 1.585 gelabelde threads, waarvan 946 relevant, en 2.107 letterlijke citaten. Dit document wordt aangevuld door de dagelijkse run.*
 
 ## Wat een goede advertorial hier moet doen
 
@@ -73,6 +73,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Hitte en geur in werkboots (25 december):** een elektricien: *"I'm at a loss here..I've tried more socks then I can count."* Een verzorgende: *"Omg I just got off work and my feet are just hot pulsating shooting pain."* Een verpleegkundige over geur: *"The bacteria that causes a decent portion of the odor can't live at freezer temps."* Over pantoffels: *"Slippers will smell eventually since your can't wash them."*
 - **Bacteriën, niet zweet (28 december):** over wollen sokken: *"They are anti microbial, which I believe the issue with this usually stems from the bacteria not necessarily the sweat itself."* en *"Don’t wear the same boots every day. Alternate days so that the boots can air out."* Een apotheker: *"WASH YO FEET! For real though, wash your shoes or find a way to neutralize that odor."*
 - **Alles geprobeerd tegen geur (29 december):** een serveerster: *"What do you do to stop them from reeking? I've tried everything and nothing seems to work."* Het advies is dagelijks werk: *"Also spray your shoes with foot spray, after each shift."*
+- **Microben, vriezer en droger (1 januari):** *"Polyester socks tend to grow microbes and smell more easily"* en *"putting you boots in a freezer once in a while within a trash bag will help kill bacteria."* Iemand doet elke nacht dit: *"Get a boot dryer and dry your boots every night"*.
 - **Mechanisme:** koper als geurremmend materiaal in de toplaag, gecombineerd met ventilatie. Formuleer dit als materiaalclaim, zonder medische taal.
 - **Precedent:** Tommie Copper mag na een class action alleen nog claimen dat koper helpt tegen geur: *"now claiming that the copper in their compression wear is only to help with odor"*. Ook sceptici erkennen *"other than perhaps reduce stink producing bacteria"*. Geur is dus de juridisch veilige claim.
 - **Concurrent-zwakte:** *"My previous ones were Copper Compression brand, I got the perfect ones for my foot shape but they flattened out in 2 months which got ridiculously painful."* Combineer koper daarom met een belofte en garantie op vormvastheid.
@@ -95,6 +96,7 @@ Een advertorial werkt als het leest als een verhaal van iemand zoals de lezer, e
 - **Zacht is niet het antwoord (25 december):** een kok wil 'mushy' schoenen, de reacties: *"If your soreness is in the middle of your feet or arches, then your problem isnt lack of softness, its lack of arch support."* en *"Mushy shoes are not the answer."* Een leraar in nette schoenen: *"Spend 15$ on insoles."*
 - **Stijf werkt, gel niet (28 december):** iemand met hypermobiliteit: *"It was only once I got some that were super rigid at the arch that I started to feel improvement"* en *"an extremely rigid orthotic works well for me."* Een kok: *"I needed support more than cushioning."* Veiligheidsschoenen: *"I like them but they 100% need aftermarket insoles."*
 - **Wegzakken in demping (30 december):** *"Hoka Clifton's have killed my feet, so those are a no go. They also hurt my knees."* en *"Hyper cushioned shoes actually have you sink into the shoe over a long period of time."* Iemand met een neuroom: *"they were so soft that it aggravated my neuroma"*. Een apotheker: *"Birkenstocks worked for me…hard sole and solid arch"*.
+- **Verwarring tussen stevig en zacht (1 januari):** een bouwvakker: *"I’ve always heard that firmer insoles are supposed to be better for plantar fasciitis, and that too much cushion can actually make it worse."* Het beste antwoord: *"If there's too much cusion, the support isn't there."* en *"I think the shoe provides the cushion and the insole provide the support"*. Stijl telt ook: *"I’m simply no longer willing to suffer for fashion."*
 - **Eis aan het product:** dun genoeg voor oxfords en Docs. *"I stick to oxfords with insoles at work"*
 
 ### 5. "Het setje voor de dienst": horeca (zool + koperen compressiesok)

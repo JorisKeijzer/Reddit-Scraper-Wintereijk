@@ -1,0 +1,273 @@
+[
+  {
+    "post_id": "11pjf95",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Fibro: pijn waar voet en been samenkomen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medisch."
+    }
+  },
+  {
+    "post_id": "1xshqba",
+    "label": {
+      "relevant": false,
+      "language": "nl",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Koude handen en voeten.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Kou/doorbloeding."
+    }
+  },
+  {
+    "post_id": "1pqkuo8",
+    "label": {
+      "relevant": false,
+      "language": "de",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vraag of mannen op voeten vallen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fetisj."
+    }
+  },
+  {
+    "post_id": "1nji7yk",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Bouwvakker (40) op beton heeft steeds ergere PF; hoorde dat stevige zolen beter zijn maar twijfelt of zachte drukverlichting geven.",
+      "regions": [
+        "heel",
+        "arch"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "bouwvakker",
+      "situations": [
+        "construction",
+        "work_boots",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Veel geholpen.",
+          "source_id": "neqrly1"
+        },
+        {
+          "solution": "gedempte schoen + steunzool",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Schoen demping, zool steun.",
+          "source_id": "neqm1jr"
+        }
+      ],
+      "brands_mentioned": [
+        "Superfeet",
+        "Asics",
+        "Brooks",
+        "Hoka",
+        "Topo"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I’m a 40-year-old guy working construction, mostly on concrete floors all day. Lately my foot pain has been getting worse.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik ben een man van 40 in de bouw, meestal de hele dag op betonvloeren. De laatste tijd wordt mijn voetpijn erger."
+        },
+        {
+          "text": "I’ve always heard that firmer insoles are supposed to be better for plantar fasciitis, and that too much cushion can actually make it worse.",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik heb altijd gehoord dat stevigere zolen beter zijn bij fasciitis, en dat te veel demping het juist erger kan maken."
+        },
+        {
+          "text": "If there's too much cusion, the support isn't there.",
+          "source_id": "neqiz29",
+          "kind": "objection",
+          "nl_meaning": "Als er te veel demping is, is de steun er niet."
+        },
+        {
+          "text": "I think the shoe provides the cushion and the insole provide the support",
+          "source_id": "neqm1jr",
+          "kind": "works",
+          "nl_meaning": "Ik denk dat de schoen de demping geeft en de zool de steun."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verwarring stevig vs zacht → uitleg: schoen demping, zool steun."
+    }
+  },
+  {
+    "post_id": "1opczfk",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Podotherapeut over bunions.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Vakdiscussie."
+    }
+  },
+  {
+    "post_id": "1om16lt",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Vrouwen met neuroom van Morton missen hakken en mooie schoenen; sommigen accepteren comfort, anderen voelen zich ongemakkelijk bij speciale gelegenheden.",
+      "regions": [
+        "forefoot",
+        "nerve"
+      ],
+      "conditions": [
+        "mortons_neuroma"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "daily_walking"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Every single day of my life. And not even so much heels, I miss my Vans and Chucks.",
+          "source_id": "nmm09qb",
+          "kind": "impact_on_life",
+          "nl_meaning": "Elke dag van mijn leven. En niet eens zozeer hakken; ik mis mijn Vans en Chucks."
+        },
+        {
+          "text": "sometimes I feel awkward wearing unflattering",
+          "source_id": "nmlzo6u",
+          "kind": "impact_on_life",
+          "nl_meaning": "Soms voel ik me ongemakkelijk in onflatteuze schoenen."
+        },
+        {
+          "text": "I’m simply no longer willing to suffer for fashion.",
+          "source_id": "nmmcvsg",
+          "kind": "desire",
+          "nl_meaning": "Ik ben gewoon niet meer bereid te lijden voor mode."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Identiteit/stijl: dunne zool in eigen schoenen (hoek 4)."
+    }
+  }
+]

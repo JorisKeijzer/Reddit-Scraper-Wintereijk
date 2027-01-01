@@ -1,0 +1,155 @@
+[
+  {
+    "post_id": "3u7n7d",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Achillesnotch repareren.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Frugal."
+    }
+  },
+  {
+    "post_id": "zywm4t",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hardloopschoenen beheren.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Frugal."
+    }
+  },
+  {
+    "post_id": "16t3g85",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Werkbootdragers delen hoe ze zweet en stank voorkomen: merinosokken, bootdroger, boots in de vriezer tegen bacteriën.",
+      "regions": [
+        "skin"
+      ],
+      "conditions": [
+        "sweaty_feet",
+        "foot_odor"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "odor",
+        "heat_sweat"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "merinosokken",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Advies.",
+          "source_id": "k2curo3"
+        },
+        {
+          "solution": "bootdroger elke nacht",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "9 jaar.",
+          "source_id": "k2do1aa"
+        },
+        {
+          "solution": "boots in de vriezer",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Doodt bacteriën.",
+          "source_id": "k2do1aa"
+        }
+      ],
+      "brands_mentioned": [
+        "People Socks",
+        "Darn Tough"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "putting you boots in a freezer once in a while within a trash bag will help kill bacteria.",
+          "source_id": "k2do1aa",
+          "kind": "copper",
+          "nl_meaning": "Af en toe je boots in een vuilniszak in de vriezer leggen helpt bacteriën te doden."
+        },
+        {
+          "text": "Polyester socks tend to grow microbes and smell more easily",
+          "source_id": "k2cxmcl",
+          "kind": "copper",
+          "nl_meaning": "Op polyester sokken groeien makkelijker microben en ze ruiken sneller."
+        },
+        {
+          "text": "Get a boot dryer and dry your boots every night",
+          "source_id": "k2cyrzt",
+          "kind": "works",
+          "nl_meaning": "Koop een schoenendroger en droog je boots elke nacht."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Bacteriën/microben; vriezertruc (2e keer) — koper (hoek 3)."
+    }
+  }
+]
