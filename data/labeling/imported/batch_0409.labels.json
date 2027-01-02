@@ -1,0 +1,613 @@
+[
+  {
+    "post_id": "6cpyso",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Starbucks-barista is boos dat de districtsmanager de matten bij de koude bar weghaalde; voeten doen pijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "barista",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "antivermoeidheidsmatten",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Dempen.",
+          "source_id": "dhwmoww"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "our DM told my manager to take away the mats from in front of the cold bar and warming station",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Onze districtsmanager liet de matten bij de koude bar en opwarmstation weghalen."
+        },
+        {
+          "text": "You should have thick black mats behind the counter, they help cushion your feet and stuff.",
+          "source_id": "dhwmoww",
+          "kind": "works",
+          "nl_meaning": "Er horen dikke zwarte matten achter de toonbank, die dempen je voeten."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Mat weg → eigen 'mat' in de schoen."
+    }
+  },
+  {
+    "post_id": "qvvqkc",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-packer (dag 3), wat zwaarder, heeft in de derde periode pijn aan voeten en rug.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "standing_work",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Dr. Scholl's heavy duty (>200 lbs)",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Voor zware mensen.",
+          "source_id": "hkz9uc8"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Advies.",
+          "source_id": "hkzo54e"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Motion",
+        "Dr. Scholl's",
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "It’s my third day, and while being a packer is not hard at all, I’m a bit fat and by the third period my feet and back are killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Het is mijn derde dag; inpakken is niet zwaar, maar ik ben wat dik en in de derde periode slopen mijn voeten en rug me."
+        },
+        {
+          "text": "I recently bought a pair of Dr. Scholl’s heavy duty orthotics that are designed for people over 200 pounds.",
+          "source_id": "hkz9uc8",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik kocht onlangs Dr. Scholl's heavy duty-zolen voor mensen boven de 90 kilo."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gewicht-segment."
+    }
+  },
+  {
+    "post_id": "189spb3",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-stower werkt al 5 jaar en heeft nog steeds pijn; zoekt wondermiddel voor 10+ uur staan.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gewicht afwisselen + bewegen",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Advies.",
+          "source_id": "kbt5yea"
+        },
+        {
+          "solution": "paracetamol + ibuprofen",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "kbt4tvi"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have worked at Amazon (stow) on and off for 5ish years and somehow my feet STILL hurt.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk al zo'n 5 jaar bij Amazon en toch doen mijn voeten NOG STEEDS pijn."
+        },
+        {
+          "text": "Does anyone have a miracle cure for standing 10+ hours without pain?",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Heeft iemand een wondermiddel om 10+ uur zonder pijn te staan?"
+        },
+        {
+          "text": "Over the counter pain meds wreck your kidneys and liver over time.",
+          "source_id": "kbuipdz",
+          "kind": "objection",
+          "nl_meaning": "Vrij verkrijgbare pijnstillers slopen op termijn je nieren en lever."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "5 jaar, niet gewend; pijnstillers-bezwaar."
+    }
+  },
+  {
+    "post_id": "1cv54bf",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Tijdelijke Amazon-medewerker (6 maanden) heeft pijnlijke voeten en wil weinig uitgeven aan zolen; collega's waarschuwen voor de gratis Zappos-zolen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "no_effect"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "gratis Amazon/Zappos-zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Slecht.",
+          "source_id": "l4oh25r"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Only here for 6 months don’t wanna spend a lot",
+          "source_id": "post",
+          "kind": "objection",
+          "nl_meaning": "Ik ben hier maar 6 maanden, wil niet veel uitgeven."
+        },
+        {
+          "text": "At the end of the day. These insoles SUCK! DON'T GER THEM!",
+          "source_id": "l4oh25r",
+          "kind": "fails",
+          "nl_meaning": "Uiteindelijk: deze zolen zijn WAARDELOOS! NEEM ZE NIET!"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Gratis werkgeverszool = slecht, kans."
+    }
+  },
+  {
+    "post_id": "1sqjtvd",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerker klaagt dat verplichte veiligheidsschoenen voetpijn geven; collega's: OSHA verplicht, juiste breedte belangrijk, goede zolen helpen.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Airwalk + Airplus Ultra Work-zolen",
+          "category": "otc_insole",
+          "brand_or_product": "Airplus",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "30k stappen geen pijn.",
+          "source_id": "oh8kode"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Airwalk",
+        "Airplus"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "My feet been hurting since they first implemented safety shoes.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn voeten doen pijn sinds ze veiligheidsschoenen invoerden."
+        },
+        {
+          "text": "they're built so sturdily, they're going to pinch you hard if the size is wrong.",
+          "source_id": "oh8uip4",
+          "kind": "objection",
+          "nl_meaning": "Ze zijn zo stevig gebouwd dat ze hard knellen als de maat verkeerd is."
+        },
+        {
+          "text": "I wear airwalks with airplus ultra work insoles.",
+          "source_id": "oh8kode",
+          "kind": "works",
+          "nl_meaning": "Ik draag Airwalks met Airplus Ultra Work-zolen."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Veiligheidsschoen verplicht → zool de enige vrijheid."
+    }
+  },
+  {
+    "post_id": "i82kxd",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-nieuwkomer (week 2) hinkt elke dag naar buiten, neemt 4-6 ibuprofen per dienst; Asics + Spenco helpen niet; gaat Powerstep proberen.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Asics + Spenco",
+          "category": "otc_insole",
+          "brand_or_product": "Spenco",
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Nog steeds hinken.",
+          "source_id": "post"
+        },
+        {
+          "solution": "ibuprofen 4-6 per dienst",
+          "category": "medication_injection",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Nodig.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Asics",
+        "Spenco",
+        "Powerstep"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'm almost done with my second week and my feet hurt so much I limp out of work each day.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Mijn tweede week is bijna voorbij en mijn voeten doen zo'n pijn dat ik elke dag hinkend naar buiten ga."
+        },
+        {
+          "text": "I take 4 to 6 ibuprofen throughout my shift.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik neem 4 tot 6 ibuprofen tijdens mijn dienst."
+        },
+        {
+          "text": "not all insoles are created equal.",
+          "source_id": "g15odm3",
+          "kind": "objection",
+          "nl_meaning": "Niet alle zolen zijn gelijk."
+        },
+        {
+          "text": "I would like to say you will get used to it but that isnt reality.",
+          "source_id": "g15oji6",
+          "kind": "objection",
+          "nl_meaning": "Ik zou willen zeggen dat je eraan went, maar dat is niet de realiteit."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "medical",
+      "marketing_insight_nl": "Ibuprofen als routine; 'wennen' is geen realiteit."
+    }
+  },
+  {
+    "post_id": "sbqozb",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Amazon-medewerker heeft na 4 maanden nog steeds pijn van Zappos-schoenen, al halverwege de eerste dienst.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "made_worse"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Zappos-schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "4 maanden pijn.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Keen halve maat groter + 2 paar sokken",
+          "category": "shoes",
+          "brand_or_product": "Keen",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Het proberen waard.",
+          "source_id": "hu2ucp5"
+        },
+        {
+          "solution": "$11 memory foam-sneakers",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen insert nodig.",
+          "source_id": "hu1nhjk"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Keen",
+        "Timberland",
+        "Reebok"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$11"
+      ],
+      "quotes": [
+        {
+          "text": "I got my shoes from Zappos roughly 4 months ago and they still have not stopped hurting my feet.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik kreeg mijn schoenen van Zappos zo'n 4 maanden geleden en ze blijven pijn doen."
+        },
+        {
+          "text": "Just bite the bullet and buy your own shoes.",
+          "source_id": "hu1hu1w",
+          "kind": "buying_trigger",
+          "nl_meaning": "Bijt door de zure appel en koop je eigen schoenen."
+        },
+        {
+          "text": "Insoles are a huge help",
+          "source_id": "hu1hsxn",
+          "kind": "works",
+          "nl_meaning": "Inlegzolen zijn een enorme hulp."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "4 maanden niet ingelopen."
+    }
+  },
+  {
+    "post_id": "ssc7iv",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-medewerkers over fasciitis: ergste pijn ooit (erger dan bevallen), ochtendpijn; maatzolen $200+ vs juiste insert.",
+      "regions": [
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "too_expensive"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "maatzolen podotherapeut",
+          "category": "custom_orthotic",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Pijnvrij.",
+          "source_id": "hwxjav4"
+        },
+        {
+          "solution": "juiste insert",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "hwxh73m"
+        },
+        {
+          "solution": "PF-schoenen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Tijdelijke verlichting.",
+          "source_id": "hwxjav4"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$200"
+      ],
+      "quotes": [
+        {
+          "text": "It's literally the worst pain. I even had 2 kids too. Waking up in pain....going to bed with pain.",
+          "source_id": "hwwxl6a",
+          "kind": "impact_on_life",
+          "nl_meaning": "Het is letterlijk de ergste pijn. Ik heb ook 2 kinderen gekregen. Wakker worden met pijn... naar bed gaan met pijn."
+        },
+        {
+          "text": "I can barely walk in the morning :(",
+          "source_id": "hwwxu2k",
+          "kind": "pain",
+          "nl_meaning": "Ik kan 's ochtends nauwelijks lopen :("
+        },
+        {
+          "text": "I wasted so much money for tempory relief when I bought shoes made for PF.",
+          "source_id": "hwxjav4",
+          "kind": "fails",
+          "nl_meaning": "Ik heb zoveel geld verspild aan tijdelijke verlichting met schoenen voor fasciitis."
+        },
+        {
+          "text": "It's not magic, but it's the difference between being sore after work and in the morning,  and not",
+          "source_id": "hwxh73m",
+          "kind": "works",
+          "nl_meaning": "Het is geen magie, maar het is het verschil tussen pijn na het werk en 's ochtends, en geen pijn."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Not magic, but the difference' = eerlijke claim."
+    }
+  }
+]

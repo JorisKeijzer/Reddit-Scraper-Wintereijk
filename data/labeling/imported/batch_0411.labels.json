@@ -1,0 +1,76 @@
+[
+  {
+    "post_id": "xgno21",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Postmedewerker klaagt over voeten; reacties: zolen, goed passen, antivermoeidheidsmatten.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "postbode",
+      "situations": [
+        "walking_work",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "inlegzolen (zelfs Dr. Scholl's)",
+          "category": "otc_insole",
+          "brand_or_product": "Dr. Scholl's",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Helpen.",
+          "source_id": "iosunlz"
+        },
+        {
+          "solution": "antivermoeidheidsmat",
+          "category": "lifestyle_other",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Groot verschil.",
+          "source_id": "ioto187"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's",
+        "Nike",
+        "SAS",
+        "Hoka",
+        "Skechers"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Insoles. Even dr scholls help.",
+          "source_id": "iosunlz",
+          "kind": "works",
+          "nl_meaning": "Inlegzolen. Zelfs Dr. Scholl's helpen."
+        },
+        {
+          "text": "an anti fatigue mat is also excellent if you are in the same spot a lot.",
+          "source_id": "iotbcy6",
+          "kind": "works",
+          "nl_meaning": "Een antivermoeidheidsmat is ook uitstekend als je veel op dezelfde plek staat."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Mat-idee (ergo mat voor schoen)."
+    }
+  }
+]

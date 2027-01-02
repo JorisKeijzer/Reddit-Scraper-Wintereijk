@@ -1,0 +1,395 @@
+[
+  {
+    "post_id": "1h8bg07",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw wil haar partner (nieuwe baan als kok, 8 uur staan) kerstcadeau geven: goede schoenen omdat hij klaagt.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Bondi",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Beste keukenschoen.",
+          "source_id": "m0rnm7e"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I'd like to get him some decent footwear for Xmas to support him, as he's been complaining about his",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik wil hem voor kerst goede schoenen geven om hem te steunen, want hij klaagt over zijn voeten."
+        }
+      ],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner-cadeau kerst (8e keer)."
+    }
+  },
+  {
+    "post_id": "1d9qn4p",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Trailrunner-achtige antislipschoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "18tkwac",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Nieuwe serveerster weet niet hoe om te gaan met voetpijn; flats voelen als blootsvoets, laarzen met hak ook slecht.",
+      "regions": [
+        "whole_foot",
+        "toes"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "serveerster",
+      "situations": [
+        "hospitality",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "flats",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "no_effect",
+          "first_hand": true,
+          "reason": "Als blootsvoets.",
+          "source_id": "post"
+        },
+        {
+          "solution": "gescande zolen $100",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Na 2 jaar nog top.",
+          "source_id": "kfete4a"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$50",
+        "100.00"
+      ],
+      "quotes": [
+        {
+          "text": "I’m new to the restaurant industry and I could really use some help from fellow servers.",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik ben nieuw in de horeca en kan hulp van collega's goed gebruiken."
+        },
+        {
+          "text": "I tried flats.. and it felt like I was walking barefoot.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik probeerde flats... het voelde alsof ik blootsvoets liep."
+        },
+        {
+          "text": "I have no problem spending $50 a year on new fancy insoles if it means my feet are happy",
+          "source_id": "kfeiosx",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik heb er geen moeite mee om $50 per jaar aan nieuwe mooie zolen uit te geven als mijn voeten daar blij van worden."
+        },
+        {
+          "text": "Your feet hurt for a few months and then the pain basically goes away.",
+          "source_id": "kff0kj8",
+          "kind": "objection",
+          "nl_meaning": "Je voeten doen een paar maanden pijn en dan gaat het eigenlijk weg."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "$50/jaar = betalingsbereidheid."
+    }
+  },
+  {
+    "post_id": "4e4zxh",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Hippe dresscode serveerschoenen.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Stijl zonder pijn."
+    }
+  },
+  {
+    "post_id": "15msabg",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Klant boos over brede afdeling.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Retail-anekdote."
+    }
+  },
+  {
+    "post_id": "86vyod",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Target-medewerker kreeg een berisping voor knielen bij het vakken vullen; moet de hele tijd staan.",
+      "regions": [
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I was reprimanded for kneeling when trying to zone/push lower shelves.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik kreeg een berisping voor knielen bij het bijvullen van lage schappen."
+        },
+        {
+          "text": "It was the LOD and STL who told me that I need to be on my feet the entire time.",
+          "source_id": "dw89hqa",
+          "kind": "impact_on_life",
+          "nl_meaning": "De leidinggevenden zeiden dat ik de hele tijd moet staan."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Verplicht staan (zoals Amazon 'niet zitten')."
+    }
+  },
+  {
+    "post_id": "m5rfr2",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Bedankje aan team.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Geen voetonderwerp."
+    }
+  },
+  {
+    "post_id": "wo5x3l",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Nieuwe Costco-kassamedewerker (2 weken) heeft de laatste twee dagen flinke voetpijn.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Hoka Clifton 8",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Geen inloop, geen extra zolen.",
+          "source_id": "ik9y0no"
+        },
+        {
+          "solution": "Superfeet",
+          "category": "otc_insole",
+          "brand_or_product": "Superfeet",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "300 mijl.",
+          "source_id": "ikbgv0i"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Keen",
+        "New Balance",
+        "Adidas",
+        "Nike",
+        "Superfeet"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I started working at my local warehouse about two weeks ago and just started experiencing significant foot aches the last two days.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik werk sinds twee weken in mijn lokale Costco en heb de laatste twee dagen flinke voetpijn."
+        },
+        {
+          "text": "Hokas or Keens with a QUALITY insole",
+          "source_id": "ik9u0zd",
+          "kind": "works",
+          "nl_meaning": "Hoka's of Keens met een KWALITEITSzool."
+        },
+        {
+          "text": "yes you will burn through insoles, I think they’re good for like 300 miles?",
+          "source_id": "ikbgv0i",
+          "kind": "objection",
+          "nl_meaning": "Ja, je verslijt zolen; ik denk dat ze zo'n 300 mijl meegaan?"
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Week 2 (hoek 2); zool slijt."
+    }
+  }
+]

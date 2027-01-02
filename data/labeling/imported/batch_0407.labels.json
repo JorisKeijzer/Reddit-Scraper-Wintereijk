@@ -1,0 +1,516 @@
+[
+  {
+    "post_id": "1ajnwt4",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Danner Bull Run soft toe.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "1k3cm15",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Zorgmedewerker met aangeboren platvoeten werkt 100+ uur, 6 dagen per week; raakt op; kan niet minder werken.",
+      "regions": [
+        "arch",
+        "whole_foot"
+      ],
+      "conditions": [
+        "flat_feet"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "compressiekousen",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Grootste hulp.",
+          "source_id": "mo1580q"
+        }
+      ],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "working 100+ hours 6 days a week in healthcare is really starting to wear me down",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "100+ uur, 6 dagen per week in de zorg begint me echt op te breken."
+        },
+        {
+          "text": "Insoles aren't always the answer by themselves.",
+          "source_id": "mo14pxh",
+          "kind": "objection",
+          "nl_meaning": "Inlegzolen zijn niet altijd op zichzelf het antwoord."
+        },
+        {
+          "text": "I’m burning out and I’m young",
+          "source_id": "mo1b0uw",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik raak opgebrand en ik ben jong."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Extreme uren; burn-out."
+    }
+  },
+  {
+    "post_id": "18p82u1",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Ziekenhuisassistent (bijna verpleegkundige) staat 12 uur 3-4x per week; New Balance te puntig aan de tenen; zoekt ruimte + steun voor PF.",
+      "regions": [
+        "toes",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "verpleegkundige",
+      "situations": [
+        "healthcare_shift"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "toe_box_tight"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "New Balance",
+          "category": "shoes",
+          "brand_or_product": "New Balance",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Oké maar te puntig.",
+          "source_id": "post"
+        },
+        {
+          "solution": "Dansko",
+          "category": "shoes",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Godsgeschenk.",
+          "source_id": "kemuwsk"
+        },
+        {
+          "solution": "Hoka Bondi 8",
+          "category": "shoes",
+          "brand_or_product": "Hoka",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Levensredder.",
+          "source_id": "kene2lh"
+        }
+      ],
+      "brands_mentioned": [
+        "New Balance",
+        "Hoka",
+        "Dansko",
+        "Brooks",
+        "Topo",
+        "Xero",
+        "Altra"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I am constantly on my feet for 12 hours 3-4 times a week and my feet are killing me.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik sta 3-4 keer per week 12 uur op mijn voeten en ze slopen me."
+        },
+        {
+          "text": "I basically need a shoe that has room for my toes that also supports my feet and helps the plantar fasciitis.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik heb een schoen nodig met ruimte voor mijn tenen die ook steunt en helpt tegen fasciitis."
+        },
+        {
+          "text": "No one on here is gonna be able to tell you what is going to work for you.",
+          "source_id": "kencwzm",
+          "kind": "objection",
+          "nl_meaning": "Niemand hier kan je vertellen wat voor jou werkt."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Teenruimte + steun."
+    }
+  },
+  {
+    "post_id": "m81xmm",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Aankomend chirurg in opleiding heeft na lange OK-cases pijnlijke voeten, kan nauwelijks lopen en voelt zich uitgeput; wanhopig.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "arts",
+      "situations": [
+        "healthcare_shift",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "voet- en gangbeeldanalyse",
+          "category": "doctor_podiatrist",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Dag en nacht.",
+          "source_id": "greyi89"
+        },
+        {
+          "solution": "Dansko + maatzolen + compressie",
+          "category": "custom_orthotic",
+          "brand_or_product": "Dansko",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Houdt van.",
+          "source_id": "grf7co1"
+        },
+        {
+          "solution": "compressiesokken",
+          "category": "compression_socks",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Leven veranderd.",
+          "source_id": "grf85kb"
+        }
+      ],
+      "brands_mentioned": [
+        "Cole Haan",
+        "Dansko",
+        "Dr. Scholl's",
+        "Hoka",
+        "Brooks",
+        "Nike"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I am desperate to be able to overcome this problem.",
+          "source_id": "post",
+          "kind": "desire",
+          "nl_meaning": "Ik wil wanhopig graag dit probleem overwinnen."
+        },
+        {
+          "text": "After OR cases, I feel like I can barely walk and it makes me feel exhausted even though mentally I am just fine.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Na OK-cases kan ik nauwelijks lopen en voel ik me uitgeput, ook al gaat het mentaal prima."
+        },
+        {
+          "text": "Compression socks! As a neurosurgeon they changed my life.",
+          "source_id": "grf85kb",
+          "kind": "works",
+          "nl_meaning": "Compressiesokken! Als neurochirurg hebben ze mijn leven veranderd."
+        }
+      ],
+      "emotional_intensity": 4,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fysiek op, mentaal fit."
+    }
+  },
+  {
+    "post_id": "g5ah4h",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "recommendation_request",
+      "problem_summary_nl": "Vrouw wil haar man (apotheker, 9-12 uur staan) dure schoenen geven voor zijn verjaardag; zijn $50-60 schoenen gaan maar maanden mee en geven dan voet-, been- en rugklachten.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "apotheker",
+      "situations": [
+        "retail",
+        "standing_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Skechers memory foam $50-60",
+          "category": "shoes",
+          "brand_or_product": "Skechers",
+          "verdict": "partly",
+          "first_hand": true,
+          "reason": "Paar maanden.",
+          "source_id": "post"
+        }
+      ],
+      "brands_mentioned": [
+        "Skechers",
+        "Adidas",
+        "Dansko"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [
+        "$50-60"
+      ],
+      "quotes": [
+        {
+          "text": "He buys $50-60 shoes but they last only a few months and then they start giving him feet/legs/back trouble.",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Hij koopt schoenen van $50-60, maar die gaan maar een paar maanden mee en geven hem dan voet-, been- en rugklachten."
+        },
+        {
+          "text": "So for his birthday, I want to i",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Dus voor zijn verjaardag wil ik ..."
+        },
+        {
+          "text": "Many of the comments on this thread are gold, especially when it comes to rotating shoes.",
+          "source_id": "fo3nmma",
+          "kind": "works",
+          "nl_meaning": "Veel reacties hier zijn goud, vooral over schoenen afwisselen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Partner-cadeau (7e keer)."
+    }
+  },
+  {
+    "post_id": "1uhg3rd",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Dierenartsassistent liep maanden door versleten schoenen; reacties: minstens 2 paar afwisselen, Hoka-korting, Crocs betalen zich later.",
+      "regions": [
+        "whole_foot"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "dierenartsassistent",
+      "situations": [
+        "healthcare_shift",
+        "walking_work"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [
+        "flattened_wore_out"
+      ],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "2+ paar afwisselen",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Ideaal.",
+          "source_id": "ou7n0jk"
+        },
+        {
+          "solution": "Crocs",
+          "category": "shoes",
+          "brand_or_product": "Crocs",
+          "verdict": "made_worse",
+          "first_hand": true,
+          "reason": "Later betalen na 15k stappen.",
+          "source_id": "ou7ppwf"
+        }
+      ],
+      "brands_mentioned": [
+        "Hoka",
+        "Crocs"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "I have given this advice countless times and it's now my turn to follow it",
+          "source_id": "post",
+          "kind": "buying_trigger",
+          "nl_meaning": "Ik heb dit advies talloze keren gegeven en nu moet ik het zelf opvolgen."
+        },
+        {
+          "text": "I walked thru my shoes months ago",
+          "source_id": "post",
+          "kind": "fails",
+          "nl_meaning": "Ik ben maanden geleden al door mijn schoenen heen gelopen."
+        },
+        {
+          "text": "They’re comfy but you pay for it later after 15k+ steps",
+          "source_id": "ou7ppwf",
+          "kind": "objection",
+          "nl_meaning": "Ze zijn comfortabel, maar je betaalt ervoor na 15k+ stappen."
+        }
+      ],
+      "emotional_intensity": 2,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitstel vervangen; wekelijks ritueel."
+    }
+  },
+  {
+    "post_id": "1nrhu4v",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Zwaardere kok heeft al na een paar uur extreme voetpijn en vraagt of ze de enige is; reacties: ochtendpijn, juiste schoenen + orthopedische zolen losten het op.",
+      "regions": [
+        "whole_foot",
+        "heel"
+      ],
+      "conditions": [
+        "plantar_fasciitis"
+      ],
+      "diagnosed_by_professional": null,
+      "occupation": "kok",
+      "situations": [
+        "hospitality",
+        "standing_work",
+        "overweight"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "juiste schoenen + orthopedische zolen",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Opgelost.",
+          "source_id": "ngesjpc"
+        }
+      ],
+      "brands_mentioned": [
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "So I deal with extreme foot pain after just a few hours into my shift.",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Ik heb al na een paar uur in mijn dienst extreme voetpijn."
+        },
+        {
+          "text": "I’m curious if I’m one of few who is suffering.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Ik ben benieuwd of ik een van de weinigen ben die lijdt."
+        },
+        {
+          "text": "the next morning the first steps out of bed are excruciating.",
+          "source_id": "ngesjpc",
+          "kind": "pain",
+          "nl_meaning": "De volgende ochtend zijn de eerste stappen uit bed ondraaglijk."
+        },
+        {
+          "text": "The right shoes and orthotic insoles have solved it in the last, but I got lazy",
+          "source_id": "ngesjpc",
+          "kind": "works",
+          "nl_meaning": "De juiste schoenen en orthopedische zolen hebben het eerder opgelost, maar ik werd lui."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Ben ik de enige?' — herkenning."
+    }
+  }
+]

@@ -1,0 +1,276 @@
+[
+  {
+    "post_id": "vlmd9g",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "rant",
+      "problem_summary_nl": "Amazon-shipdockmedewerker loopt 20 mijl per dag, haat zijn baan door de pijn; geen alternatieven in de buurt.",
+      "regions": [
+        "whole_foot",
+        "legs_knees_back"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [
+        "warehouse_factory",
+        "walking_work",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "Reebok Work",
+          "category": "shoes",
+          "brand_or_product": "Reebok",
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Enige comfortabele.",
+          "source_id": "idx60ut"
+        },
+        {
+          "solution": "Jefferies composiet",
+          "category": "shoes",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Veel demping, geen inloop.",
+          "source_id": "idwby14"
+        }
+      ],
+      "brands_mentioned": [
+        "Zappos",
+        "Reebok",
+        "Jefferies"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "Everyday I wake up I hate going into this bullshit job where I’m in more pain then earning money.",
+          "source_id": "post",
+          "kind": "impact_on_life",
+          "nl_meaning": "Elke dag haat ik het om naar deze rotbaan te gaan waar ik meer pijn heb dan geld verdien."
+        },
+        {
+          "text": "Feet neck back everything lol going to the chiropractor tomorrow and I’m only 25",
+          "source_id": "idw83bt",
+          "kind": "impact_on_life",
+          "nl_meaning": "Voeten, nek, rug, alles; morgen naar de chiropractor en ik ben pas 25."
+        },
+        {
+          "text": "I keep returning them and trying a new pair",
+          "source_id": "idwe0nc",
+          "kind": "fails",
+          "nl_meaning": "Ik blijf ze terugsturen en een nieuw paar proberen."
+        }
+      ],
+      "emotional_intensity": 5,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "'Pas 25' (vgl. 'pas 30')."
+    }
+  },
+  {
+    "post_id": "unebie",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Wat dragen jullie op de bouw.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Korte productantwoorden."
+    }
+  },
+  {
+    "post_id": "1ibsfwr",
+    "label": {
+      "relevant": true,
+      "language": "en",
+      "thread_type": "asking_help",
+      "problem_summary_nl": "Timmerman (1,5 jaar) heeft na werk zo'n pijn achter in de hielen dat hij zijn voeten opzij moet leggen in bed.",
+      "regions": [
+        "heel",
+        "achilles"
+      ],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": "timmerman",
+      "situations": [
+        "construction",
+        "work_boots"
+      ],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [
+        {
+          "solution": "boot-inserts",
+          "category": "otc_insole",
+          "brand_or_product": null,
+          "verdict": "works",
+          "first_hand": true,
+          "reason": "Veel minder erg.",
+          "source_id": "m9l06te"
+        }
+      ],
+      "brands_mentioned": [
+        "JK Boots",
+        "Red Wing",
+        "Dr. Scholl's"
+      ],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [
+        {
+          "text": "the backs of my heels hurt so badly that I have to turn my feet to the side when layin",
+          "source_id": "post",
+          "kind": "pain",
+          "nl_meaning": "Achter in mijn hielen doet het zo'n pijn dat ik mijn voeten opzij moet draaien als ik lig."
+        },
+        {
+          "text": "It's definitely not something that you'll just get used to, that is not normal.",
+          "source_id": "m9l6h7m",
+          "kind": "objection",
+          "nl_meaning": "Dit is niet iets waar je gewoon aan went; dat is niet normaal."
+        },
+        {
+          "text": "The ones that come with the boots are usually garbage.",
+          "source_id": "m9l06te",
+          "kind": "fails",
+          "nl_meaning": "De zolen die bij boots zitten zijn meestal rommel."
+        }
+      ],
+      "emotional_intensity": 3,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Fabriekszool = rommel."
+    }
+  },
+  {
+    "post_id": "n2j9li",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Stalen neus werkboots.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Productvraag."
+    }
+  },
+  {
+    "post_id": "1v57blc",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Cold feet als leraar.",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Uitdrukking."
+    }
+  },
+  {
+    "post_id": "i6bk9b",
+    "label": {
+      "relevant": false,
+      "language": "en",
+      "thread_type": "discussion",
+      "problem_summary_nl": "Uitslag op voet (hitte).",
+      "regions": [],
+      "conditions": [],
+      "diagnosed_by_professional": null,
+      "occupation": null,
+      "situations": [],
+      "duration": null,
+      "previous_fixes": [],
+      "complaints_about_products": [],
+      "desired_outcomes_nl": [],
+      "solutions": [],
+      "brands_mentioned": [],
+      "copper": {
+        "mentioned": false,
+        "sentiment": "not_mentioned",
+        "summary_nl": ""
+      },
+      "price_mentions": [],
+      "quotes": [],
+      "emotional_intensity": 1,
+      "medical_red_flag": false,
+      "claims_risk": "comfort_only",
+      "marketing_insight_nl": "Medisch, huid."
+    }
+  }
+]
